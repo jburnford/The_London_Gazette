@@ -1,0 +1,81 @@
+n	era	start_ok	end_ok	single	type_ok	correct_type_if_wrong	note
+1	1665-1759	TRUE	TRUE	TRUE	TRUE		bankrupt dividend notice, clean
+2	1665-1759	TRUE	TRUE	TRUE	TRUE		bankrupt dividend notice, clean
+3	1665-1759	TRUE	TRUE	TRUE	TRUE		creditors/trustees dividend notice, clean
+4	1665-1759	TRUE	TRUE	TRUE	FALSE	public_office_notice	Navy Office notice to complainant F.G.; not news
+5	1665-1759	FALSE	TRUE	TRUE	FALSE	animal_disease_order	heading 'At a Meeting of the several Justices...Infected Cattle' left in prev; Middlesex justices cattle-fair order, not royal
+6	1665-1759	FALSE	FALSE	TRUE	FALSE	election_return	mid-list chunk of MPs returned; heading 'Members chosen...' in prev, list continues in next
+7	1665-1759	TRUE	TRUE	TRUE	FALSE	commercial_advert	Copper-Miners company call notice (company notice), not news
+8	1665-1759	FALSE	TRUE	TRUE	TRUE		address heading 'To his most Excellent Majesty...' left in prev
+9	1665-1759	TRUE	TRUE	TRUE	TRUE		Whitehall news item, clean
+10	1665-1759	TRUE	TRUE	TRUE	TRUE		bankrupt dividend, clean
+11	1665-1759	TRUE	TRUE	TRUE	TRUE		commission of bankrupt surrender notice, clean
+12	1665-1759	FALSE	FALSE	TRUE	TRUE		Antrim address: its 'humble Address' caption in prev; segment ends with Downe address intro+caption
+13	1665-1759	TRUE	TRUE	TRUE	TRUE		bankrupt dividend, clean
+14	1665-1759	TRUE	TRUE	TRUE	FALSE	company_resolution_meeting	Bank of England General Court notice, not a bank return
+15	1665-1759	TRUE	TRUE	TRUE	FALSE	news_dispatch	Hague news dispatch mislabelled as proclamation
+16	1665-1759	TRUE	TRUE	TRUE	TRUE		stolen horse advert, clean
+17	1665-1759	TRUE	TRUE	TRUE	TRUE		Brussels news, clean
+18	1665-1759	TRUE	TRUE	TRUE	TRUE		Warsaw news, clean
+19	1665-1759	TRUE	TRUE	TRUE	TRUE		Turin news, clean
+20	1665-1759	TRUE	TRUE	TRUE	TRUE		Lisbon news, clean
+21	1760-1849	TRUE	TRUE	TRUE	TRUE		insolvent petition in Court of Bankruptcy; bankruptcy_other acceptable (insolvent_debtor also fits)
+22	1760-1849	FALSE	FALSE	FALSE	FALSE	public_office_notice	Revels Office notice; address line 'To all Mayors...' left in prev; book advert ('Essay on the Art of War') appended and continues into next
+23	1760-1849	TRUE	TRUE	TRUE	TRUE		fiat creditors' meeting, clean
+24	1760-1849	TRUE	TRUE	TRUE	TRUE		fiat audit meeting, clean
+25	1760-1849	TRUE	TRUE	TRUE	TRUE		insolvent debtor with creditor list, clean
+26	1760-1849	TRUE	TRUE	TRUE	TRUE		chancery sale, clean
+27	1760-1849	FALSE	TRUE	TRUE	FALSE	transport_order	City Court of Mayor & Aldermen hackney-stand regulation; 'At a Court...Guildhall...' caption in prev
+28	1760-1849	FALSE	TRUE	TRUE	FALSE	creditors_notice	orphan: trustees' signature belonging to previous Peter Broom trust notice
+29	1760-1849	TRUE	TRUE	TRUE	FALSE	legal_notice_generic	Irish landlord lease-renewal notice; not a bank return
+30	1760-1849	TRUE	TRUE	TRUE	TRUE		bankrupt certificate notice, clean
+31	1760-1849	FALSE	TRUE	TRUE	FALSE	partnership_dissolution	'[Extract from the Edinburgh Gazette...]' lead line in prev (borderline); bank company dissolution, not tender
+32	1760-1849	TRUE	TRUE	TRUE	TRUE		bankrupt dividend, clean
+33	1760-1849	TRUE	TRUE	TRUE	TRUE		bankrupt dividend, clean (page no. trailing)
+34	1760-1849	TRUE	TRUE	TRUE	TRUE		assignees meeting, clean
+35	1760-1849	FALSE	TRUE	TRUE	FALSE	parliamentary_bill	begins with 'Southampton, Sept. 10, 1795.' = date of previous (Southampton) bill notice; canal bill notice, not news
+36	1760-1849	TRUE	TRUE	TRUE	TRUE		Lockwood report within Goojerat despatch, clean
+37	1760-1849	TRUE	TRUE	TRUE	TRUE		insolvent petition final order, clean
+38	1760-1849	TRUE	TRUE	TRUE	TRUE		last examination notice, clean
+39	1760-1849	TRUE	TRUE	TRUE	TRUE		partnership dissolution, clean
+40	1760-1849	TRUE	TRUE	TRUE	TRUE		fiat certificate sitting, clean
+41	1850-1913	TRUE	TRUE	TRUE	TRUE		insolvent petition, clean
+42	1850-1913	TRUE	TRUE	TRUE	TRUE		liquidation by arrangement first meeting, clean
+43	1850-1913	TRUE	FALSE	TRUE	FALSE	company_winding_up	orphan caption 'NOTICE OF RETURN TO CONTRIBUTORIES.'; its table is in next segment
+44	1850-1913	TRUE	TRUE	TRUE	FALSE	insolvent_debtor	Calcutta insolvency discharge entry; legal_notice_generic too vague
+45	1850-1913	TRUE	TRUE	TRUE	TRUE		partnership dissolution, clean
+46	1850-1913	TRUE	TRUE	TRUE	FALSE	public_office_notice	Board of Trade quarantine/cholera notice, not a notice to mariners
+47	1850-1913	TRUE	TRUE	TRUE	FALSE	bankruptcy_other	certificate sitting, not adjudication (subtype error; keyed on 'Petition for adjudication')
+48	1850-1913	TRUE	TRUE	TRUE	TRUE		notice to mariners No.113, clean
+49	1850-1913	FALSE	FALSE	TRUE	TRUE		NtM: own heading 'No. 110...' in prev; ends with next heading 'No. 111...'
+50	1850-1913	FALSE	TRUE	TRUE	FALSE	parliamentary_bill	orphan: parliamentary agents' sign-off of previous bill notice
+51	1850-1913	FALSE	TRUE	TRUE	FALSE	bankruptcy_other	orphan: attorney sign-off of previous liquidation notice
+52	1850-1913	TRUE	TRUE	TRUE	TRUE		Eccl. Commissioners grant, clean
+53	1850-1913	TRUE	TRUE	TRUE	TRUE		deceased estate, clean
+54	1850-1913	TRUE	TRUE	TRUE	TRUE		Order in Council (Eccl. Commissioners scheme), clean
+55	1850-1913	TRUE	TRUE	TRUE	FALSE	bankruptcy_other	certificate sitting, not adjudication (subtype error)
+56	1850-1913	TRUE	FALSE	TRUE	TRUE		swine-fever return heading split from its table (table in next)
+57	1850-1913	TRUE	TRUE	TRUE	TRUE		dividend notice, clean
+58	1850-1913	TRUE	TRUE	TRUE	TRUE		partnership dissolution, clean
+59	1850-1913	TRUE	TRUE	TRUE	FALSE	military_commission	War Office 'Hospital Staff' commissions sub-list
+60	1850-1913	FALSE	TRUE	TRUE	FALSE	animal_disease_order	orphan: SCHEDULE of the previous foot-and-mouth order (after its signature)
+61	1914-1960	TRUE	TRUE	TRUE	TRUE		deceased estate, clean
+62	1914-1960	TRUE	TRUE	TRUE	TRUE		receiving order list entry, clean
+63	1914-1960	FALSE	TRUE	TRUE	FALSE	parliamentary_bill	orphan: parliamentary agents' sign-off of previous bill notice
+64	1914-1960	TRUE	TRUE	TRUE	FALSE	bankruptcy_dividend	dividend list entry labelled receiving_order
+65	1914-1960	TRUE	TRUE	TRUE	TRUE		members' voluntary winding-up creditors notice, clean
+66	1914-1960	TRUE	FALSE	TRUE	TRUE		orphan caption 'X Limited (In Voluntary Liquidation.)'; body in next
+67	1914-1960	TRUE	TRUE	TRUE	TRUE		discharge order entry, clean
+68	1914-1960	TRUE	TRUE	TRUE	TRUE		Whitehall bishop appointment, clean
+69	1914-1960	TRUE	TRUE	TRUE	TRUE		s.293 creditors meeting, clean
+70	1914-1960	TRUE	FALSE	FALSE	TRUE		two deed-poll name changes merged (Truder + Harper)
+71	1914-1960	TRUE	TRUE	TRUE	TRUE		deceased estate, clean
+72	1914-1960	TRUE	TRUE	TRUE	TRUE		masthead postage boilerplate, not a notice; unclassified acceptable
+73	1914-1960	FALSE	TRUE	TRUE	TRUE		caption 'Re the CENTRAL CONFECTIONERY CO...' left at end of prev
+74	1914-1960	TRUE	TRUE	TRUE	FALSE	bankruptcy_dividend	dividend list entry labelled bankruptcy_other (subtype)
+75	1914-1960	TRUE	TRUE	TRUE	TRUE		release of trustee entry, clean
+76	1914-1960	TRUE	TRUE	TRUE	TRUE		RAF Technical Branch commissions list, clean
+77	1914-1960	FALSE	TRUE	TRUE	FALSE	deceased_estate	orphan: solicitors' sign-off of previous deceased-estate notice
+78	1914-1960	TRUE	TRUE	TRUE	TRUE		MoT footpath inquiry notice, clean
+79	1914-1960	TRUE	TRUE	TRUE	FALSE	bankruptcy_dividend	dividend list entry labelled bankruptcy_other (subtype)
+80	1914-1960	FALSE	TRUE	TRUE	FALSE	public_office_notice	'MINISTRY OF AGRICULTURE AND FISHERIES' header left as its own prev segment; draft regulations notice, not commercial advert

@@ -1,0 +1,518 @@
+########## GROUP C00
+   - 26 July 1957:  Richard Bright Marke Esq., C.B.E. | Puisne Judge of the Supreme Court | Sierra Leone | prior post: None
+       text: Richard Bright Marke, Esq., C.B.E., to be a Puisne Judge of the Supreme Court of Sierra Leone.
+   - 6 May 1949:  Richard Bright Marke Esq. | Unofficial Members of the Executive Council | Sierra Leone | prior post: None
+       text: the re-appointment of Richard Bright Marke, Esq., and for the appointment of Paramount Chief Kai Samba as Unofficial Members of the Executive Council of the Colony of Sierra Leone.
+
+########## GROUP C01
+   - 1858-01-05:  William Hepburn Rennie Esq. | Auditor-General | Hong Kong | prior post: None
+       text: William Hepburn Rennie, Esq., to be Auditor-General for the Colony of Hong Kong
+   - 1867-03-20:  William Hepburn Rennie Esq. | Member of the Executive Council | Hong Kong | prior post: None
+       text: William Hepburn Rennie, Esq., to be a Member of the Executive Council of the Colony of Hong Kong
+
+########## GROUP C02
+   - 7 July 1959:  Ernest Bernard Simmons Esq. | Puisne Judge of Her Majesty's High Court | Tanganyika | prior post: Puisne Judge, Mauritius
+       text: Ernest Bernard Simmons, Esq. (Puisne Judge, Mauritius) to be a Puisne Judge of Her Majesty's High Court of Tanganyika. MINISTRY OF LABOUR AND NATIONAL SERVICE H.M. Factory Inspectorate, 19 St. James's Square, London S.W.1. 12th June 1959. H.M. Chief Inspector 
+   - 11 October 1949:  Ernest Bernard Simmons Esq. | of His Majesty's Counsel | Seychelles | prior post: None
+       text: Ernest Bernard Simmons, Esq., Attorney-General, to be of His Majesty's Counsel for the Colony of Seychelles.
+
+########## GROUP C03
+   - 1872-12-02:  Charles Spencer Salmon Esq. | Collector of Customs | Gold Coast | prior post: None
+       text: Charles Spencer Salmon, Esq., to be Collector of Customs for the Settlement on the Gold Coast
+   - 1875-01-06:  Charles Spencer Salmon Esq. | Chief Civil Commissioner | Seychelles | prior post: None
+       text: Charles Spencer Salmon, Esq., to be Chief Civil Commissioner for the Seychelles Islands.
+
+########## GROUP C04
+   - 1858-09-24:  Philip Francis Little  | Assistant Judge of the Supreme Court | Newfoundland | prior post: None
+       text: Philip Francis Little, and Bryan Robinson, Esqrs., to be Assistant Judges of the Supreme Court of the Island of Newfoundland
+   - 1855-09-29:  Philip Francis Little Esq. | Attorney-General | Newfoundland | prior post: None
+       text: Philip Francis Little, Esq., to be Attorney-General
+
+########## GROUP C05
+   - 1859-03-09:  Samuel Mitchell Esq. | Colonial Secretary | Grenada | prior post: None
+       text: Samuel Mitchell, Esq., to be Colonial Secretary for the Island of Grenada
+   - 1868-08-19:  Samuel Mitchell  | Member of the Council | Grenada | prior post: None
+       text: Samuel Mitchell and Daniell Webster, Esqrs., to be Members of the Council of the Island of Grenada. (C. 1062.) Board of Trade, Whitehall, August 20, 1868.
+
+########## GROUP C06
+   - 1909-07-10:  Dudley Henry Semper Esq. | Official Member of the Legislative Council | Saint Christopher and Nevis | prior post: Registrar and Provost Marshal
+       text: Dudley Henry Semper, Esq. (Registrar and Provost Marshal), to be an Official Member of the Legislative Council of the Presidency of Saint Christopher and Nevis.
+   - 1914-05-11:  Dudley Henry Semper  | Official Member of the Legislative Council | Saint Christopher and Nevis | prior post: None
+       text: Ernest Charles Wattley, Esq. (Crown Attorney), Charles Cockage Greaves, Esq. (Magistrate, Nevis), Edward Rutter Jones, Esq. (Treasurer), William Henry Fretz, Esq. (Senior Medical Officer), Dudley Henry Semper, Esq. (Registrar and Provost Marshal), George O'Don
+   - 14 September 1954:  Dudley Henry Semper Esq. | Puisne Judge of the Supreme Court | Jamaica | prior post: Resident Magistrate, Jamaica
+       text: Dudley Henry Semper, Esq. (Resident Magistrate, Jamaica) to be a Puisne Judge of the Supreme Court of Jamaica. LONDON HACKNEY CARRIAGE ACT, 1850. CAB STANDINGS.
+   - 1939-07-24:  Dudley Henry Semper Esq. | Official Member of the Executive Council | St. Christopher and Nevis | prior post: Crown Attorney and Magistrate
+       text: Dudley Henry Semper, Esq. (Crown Attorney and Magistrate) to be an Official Member of the Executive Council of the Presidency of St. Christopher and Nevis.
+
+########## GROUP C07
+   - 1909-07-10:  Dudley Henry Semper Esq. | Official Member of the Legislative Council | Saint Christopher and Nevis | prior post: Registrar and Provost Marshal
+       text: Dudley Henry Semper, Esq. (Registrar and Provost Marshal), to be an Official Member of the Legislative Council of the Presidency of Saint Christopher and Nevis.
+   - 1914-05-11:  Dudley Henry Semper  | Official Member of the Legislative Council | Saint Christopher and Nevis | prior post: None
+       text: Ernest Charles Wattley, Esq. (Crown Attorney), Charles Cockage Greaves, Esq. (Magistrate, Nevis), Edward Rutter Jones, Esq. (Treasurer), William Henry Fretz, Esq. (Senior Medical Officer), Dudley Henry Semper, Esq. (Registrar and Provost Marshal), George O'Don
+   - 14 September 1954:  Dudley Henry Semper Esq. | Puisne Judge of the Supreme Court | Jamaica | prior post: Resident Magistrate, Jamaica
+       text: Dudley Henry Semper, Esq. (Resident Magistrate, Jamaica) to be a Puisne Judge of the Supreme Court of Jamaica. LONDON HACKNEY CARRIAGE ACT, 1850. CAB STANDINGS.
+   - 1939-07-24:  Dudley Henry Semper Esq. | Official Member of the Executive Council | St. Christopher and Nevis | prior post: Crown Attorney and Magistrate
+       text: Dudley Henry Semper, Esq. (Crown Attorney and Magistrate) to be an Official Member of the Executive Council of the Presidency of St. Christopher and Nevis.
+
+########## GROUP C08
+   - 1855-11-16:  Robert Bradshaw Esq. | Colonial Surgeon | Sierra Leone | prior post: None
+       text: Robert Bradshaw, Esq., to be Colonial Surgeon at Sierra Leone.
+   - 1856-11-08:  Robert Bradshaw Esq. | Member of the Council | Sierra Leone | prior post: None
+       text: Robert Bradshaw, Esq., to be a Member of the Council of Sierra Leone
+   - 1857-12-08:  Robert Bradshaw Esq. | Member of the Council | Sierra Leone | prior post: None
+       text: Robert Bradshaw, Esq., to be a Member of the Council of the Colony of Sierra Leone during the absence of the Queen's Advocate
+   - 1859-06-29:  Robert Bradshaw Esq. | Member of the Council | Sierra Leone | prior post: None
+       text: Robert Bradshaw, Esq., to be a Member of the Council of Sierra Leone.
+
+########## GROUP C09
+   - 1860-04-23: Sir George Russell Clerk K.C.B. | Governor | Bombay | prior post: None
+       text: Sir George Russell Clerk, K.C.B., to be Governor of the Presidency of Bombay.
+   - 1863-12-14: Sir George Russell Clerk K.C.B., K.S.I. | Member of the Council | India | prior post: None
+       text: Sir George Russell Clerk, K.C.B., K.S.I., to be a Member of the Council of India.
+   - 1853-04-06: Sir George Russell Clerk K.C.B. | Her Majesty's Special Commissioner for the settling and adjustment of the affairs of the aforesaid territories of the Orange River Sovereignty | Cape of Good Hope | prior post: None
+       text: Sir George Russell Clerk, K.C.B., to be Her Majesty's Special Commissioner for the settling and adjustment of the affairs of the aforesaid territories of the Orange River Sovereignty.
+
+########## GROUP C10
+   - 1875-01-27:  Cornelius Hendericksen Kortright Esq. | Governor and Commander-in-Chief of the West Africa Settlements | None | prior post: Administrator of the Government of the Settlement on the Gambia
+       text: Cornelius Hendericksen Kortright, Esq. (Administrator of the Government of the Settlement on the Gambia), to be Governor and Commander-in-Chief of the West Africa Settlements.
+   - 1864-10-14:  Cornelius Hendericksen Kortright Esq. | Lieutenant-Governor | Tobago | prior post: None
+       text: Cornelius Hendericksen Kortright, Esq., to be Lieutenant-Governor of the Island of Tobago.
+
+########## GROUP C11
+   - 25 April 1950:  William Adrian Date Esq. | Puisne Judge of the Supreme Court of the Windward | Leeward Islands | prior post: Chief Secretary, Windward Islands
+       text: William Adrian Date, Esq., (Chief Secretary, Windward Islands) to be a Puisne Judge of the Supreme Court of the Windward and Leeward Islands.
+   - 14 February 1956:  William Adrian Date Esq. | Puisne Judge of Her Majesty's Supreme Court | British Guiana | prior post: Puisne Judge of the Supreme Court, Windward and Leeward Islands
+       text: William Adrian Date, Esq., (Puisne Judge of the Supreme Court, Windward and Leeward Islands) to be a Puisne Judge of Her Majesty's Supreme Court of British Guiana.
+
+########## GROUP C12
+   - 1897-01-01: Sir Virgile Naz K.C.M.G. | Member of the Council | Mauritius | prior post: None
+       text: Sir Virgile Naz, K.C.M.G., to be a Member of the Council of Government of the Colony of Mauritius.
+   - 1901-05-29: Sir Virgile Naz K.C.M.G. | Member of the Council | Mauritius | prior post: None
+       text: Ambrose Povah Ambrose, Esq., Louis Seide Rathier du Vergé, Esq. (Storekeeper-General), William Thomas Alder Emtage, Esq. (Director of Public Instruction), Henri Lorans, Esq. (Medical Inspector in the Medical and Health Department), Frederick William Llewellyn 
+
+########## GROUP C13
+   - 26 July 1957:  Richard Bright Marke Esq., C.B.E. | Puisne Judge of the Supreme Court | Sierra Leone | prior post: None
+       text: Richard Bright Marke, Esq., C.B.E., to be a Puisne Judge of the Supreme Court of Sierra Leone.
+   - 1946-04-24:  Richard Bright Marke Esq. | Unofficial Member of the Executive Council | Sierra Leone | prior post: None
+       text: Richard Bright Marke, Esq., and Paramount Chief Gegba Meama-Kajue, Paramount Chief of Dase, to be Unofficial Members of the Executive Council of the Colony of Sierra Leone.
+
+########## GROUP C14
+   - 1861-10-28:  John Stephen Hampton Esq. | Governor and Commander-in-Chief | Western Australia | prior post: None
+       text: John Stephen Hampton, Esq., to be Governor and Commander-in-Chief in and over the colony of Western Australia.
+   - 1846-05-25:  John Stephen Hampton  | Comptroller General of Convicts | Van Diemen's Land | prior post: None
+       text: John Stephen Hampton, Esq. Surgeon in the Navy, to be Comptroller General of Convicts for the island of Van Diemen's Land.
+
+########## GROUP C15
+   - 1904-07-16:  John Alexander Strachey Bucknill Esq., M.A. | Member of the Legislative Council | Transvaal | prior post: Commissioner of Patents
+       text: John Alexander Strachey Bucknill, Esq., M.A. (Commissioner of Patents), to be a Member of the Legislative Council of the Colony of the Transvaal.
+   - 1912-07-08:  John Alexander Strachey Bucknill Esq. | Attorney-General | Hong Kong | prior post: King's Advocate, Cyprus
+       text: John Alexander Strachey Bucknill, Esq. (King's Advocate, Cyprus), to be Attorney-General of the Colony of Hong Kong.
+   - 1913-04-14:  John Alexander Strachey Bucknill  | of His Majesty's Counsel | Hong Kong | prior post: None
+       text: John Alexander Strachey Bucknill, Esq. (Attorney-General), to be of His Majesty's Counsel for the Colony of Hong Kong.
+   - 1914-10-02:  John Alexander Strachey Bucknill Esq. | Chief Justice | Straits Settlements | prior post: Attorney-General, Hong Kong
+       text: John Alexander Strachey Bucknill, Esq. (Attorney-General, Hong Kong), to be the Chief Justice of the Straits Settlements.
+   - 1920-06-16: Sir John Alexander Strachey Bucknill K.C. | puisne judge of the High Court of Judicature | Patna | prior post: Chief Justice in the Straits Settlements
+       text: Sir John Alexander Strachey Bucknill, K.C., Chief Justice in the Straits Settlements, to be a puisne judge of the High Court of Judicature at Patna, in the place of Mr. Justice Atkinson (deceased). ,6897ORDER OF THE MINISTER OF AGRICULTURE AND FISHERIES. (DATE
+
+########## GROUP C16
+   - 1883-10-27: General Sir Henry Wylie Norman K.C.B., C.I.E. | Captain-General and Governor-in-Chief | Jamaica | prior post: None
+       text: General Sir Henry Wylie Norman, K.C.B., C.I.E., to be Captain-General and Governor-in-Chief of the Island of Jamaica and its Dependencies.
+   - 1870-05-27: Major-General Henry Wylie Norman C.B. | Ordinary Member of the Council of the Governor-General | India | prior post: Bengal Staff Corps
+       text: Major-General Henry Wylie Norman, C.B., Bengal Staff Corps, to be an Ordinary Member of the Council of the Governor-General of India, vice Major-General Sir Henry Marion Durand, K.C.S.I., C.B.
+   - 1896-12-29: General Sir Henry Wylie Norman G.C.B., G.C.M.G. | Commissioner to enquire into the conditions and prospects of the West Sugar-growing Colonies | India | prior post: None
+       text: General Sir Henry Wylie Norman, G.C.B., G.C.M.G., C.I.E. (Chairman), Sir Edward Grey, Bart., M.P., and Sir David Barbour, K.C.S.I., to be Commissioners to enquire into the conditions and prospects of the West India Sugar-growing Colonies
+
+########## GROUP C17
+   - 1865-11-13:  Isaac Farrington Esq. | Non-Elective Member of the Legislative Council | Virgin Islands | prior post: None
+       text: Isaac Farrington, Esq., to be a Non-Elective Member of the Legislative Council of the Virgin Islands.
+   - 21 May 1858:  Isaac Farrington  | non-elective Member of the Legislative Council | Virgin Islands | prior post: None
+       text: Isaac Farrington, Augustus Benners, and Abram Charlevill Hill Smith, Esqrs., to be non-elective Members of the Legislative Council of the Virgin Islands.
+
+########## GROUP C18
+   - 1893-03-29:  Francis Spencer Wigley Esq. | Member of the Executive Council | Saint Christopher and Nevis | prior post: Police Magistrate at Basseterre
+       text: Francis Spencer Wigley, Esq. (Police Magistrate at Basseterre), to be a Member of the Executive Council of the Presidency of Saint Christopher and Nevis.
+   - 1860-07-11:  Francis Spencer Wigley Esq. | Attorney-General | Saint Christopher | prior post: None
+       text: Francis Spencer Wigley, Esq., to be Attorney-General for the Island of Saint Christopher
+   - 1861-02-11:  Francis Spencer Wigley  | one of Her Majesty's Counsel | Virgin Islands | prior post: None
+       text: Francis Spencer Wigley to be one of Her Majesty's Counsel for the Virgin Islands.
+
+########## GROUP C19
+   - 1936-04-02:  William Fairley  | Nominated Official Member of the Legislative Council | Northern Rhodesia | prior post: None
+       text: Harold Francis Cartmel-Robinson, Esq., O.B.E. (Provincial Commissioner, Southern Province), Launcelot William Gregory Eccles, Esq., M.C. (Commissioner for Lands and Mines), Claude John Lewin, Esq., M.C. (Director of Agriculture), and William Fairley, Esq. (Chi
+   - 1936-08-27:  William Fairley  | Nominated Official Member of the Legislative Council | Northern Rhodesia | prior post: None
+       text: Harold Francis Cartmel-Robinson, Esq., O.B.E. (Provincial Commissioner, Southern Province), Eric Stanley Marillier, Esq., O.B.E. (Controller of Customs), Claud John Lewin, Esq., M.C. (Director of Agriculture), and William Fairley, Esq. (Chief Engineer, Public 
+   - 1937-06-11:  William Fairley  | Nominated Official Member of the Legislative Council | Northern Rhodesia | prior post: None
+       text: Launcelot William Gregory Eccles, Esq. (Commissioner of Lands, Mines and Surveys), Claude John Lewin, Esq., M.C. (Director of Agriculture), William Fairley, Esq. (Chief Engineer, Public Works Department), and Edward Humphrey Lane Poole, Esq. (Provisional Commi
+   - 1937-11-24:  William Fairley  | Nominated Official Member of the Legislative Council | Northern Rhodesia | prior post: None
+       text: the appointments of Harold Francis Cartmel-Robinson, Esq., O.B.E. (Provincial Commissioner), Claude John Lewin, Esq., M.C. (Director of Agriculture), William Fairley, Esq. (Chief Engineer, Public Works Department), and Lieutenant-Colonel William Alfred Dinolin
+   - 1938-04-28:  William Fairley  | Nominated Official Member of the Legislative Council | Northern Rhodesia | prior post: None
+       text: the appointments of Harold Francis Cartmel-Robinson, Esq., O.B.E. (Provincial Commissioner), William Fairley, Esq. (Chief Engineer), Public Works Department), Lieutenant-Colonel William Alfred Dimoline, M.C. (Commandant of the Northern Rhodesia Regiment) and W
+   - 1940-11-13:  William Fairley  | Nominated Official Member of the Legislative Council | Northern Rhodesia | prior post: None
+       text: Harold Francis Cartmel-Robinson, Esq., O.B.E. (Provincial Commissioner, Western Province), Claude John Lewin, Esq. (Director of Agriculture) and William Fairley, Esq. (Director of Public Works) to be Nominated Official Members of the Legislative Council of Nor
+
+########## GROUP C20
+   - 20 April 1954:  Keith Lyndell Gordon Esq. | Puisne Judge of the Supreme Court of the Windward | Leeward Islands | prior post: Magistrate, Trinidad
+       text: Keith Lyndell Gordon, Esq. (Magistrate, Trinidad), to be a Puisne Judge of the Supreme Court of the Windward and Leeward Islands. Ministry of Labour and National Service. Factory Department,
+   - 4 August 1959:  Keith Lyndell Gordon Esq. | Puisne Judge of Her Majesty's Supreme Court | British Guiana | prior post: Puisne Judge, Windward and Leeward Islands
+       text: Keith Lyndell Gordon, Esq., (Puisne Judge, Windward and Leeward Islands) to be Puisne Judge of Her Majesty's Supreme Court of British Guiana. August 1959.
+
+########## GROUP C21
+   - 1913-01-09: Major-General Sir Harry Barron K.C.M.G., C.V.O. | Governor | Commonwealth of Australia | prior post: Governor of Tasmania
+       text: Major-General Sir Harry Barron, K.C.M.G., C.V.O. (Governor of Tasmania), to be Governor of the State of Western Australia and its Dependencies, in the Commonwealth of Australia
+   - 1909-07-31: Major-General Sir Harry Barron K.C.M.G., C.V.O. | Governor | Commonwealth of Australia | prior post: None
+       text: Major-General Sir Harry Barron, K.C.M.G., C.V.O., to be Governor of the State of Tasmania and its Dependencies, in the Commonwealth of Australia.
+
+########## GROUP C22
+   - 1890-03-12: Sir Arthur Elibank Havelock K.C.M.G. | Governor and Commander-in-Chief | Ceylon | prior post: late Governor of Natal
+       text: Sir Arthur Elibank Havelock, K.C.M.G. (late Governor of Natal), to be Governor and Commander-in-Chief of the Island of Ceylon and its Dependencies.
+   - 1901-05-25: Sir Arthur Elibank Havelock G.C.S.I., G.C.M.G., G.C.I.E. | Governor | Tasmania | prior post: late Governor of Madras
+       text: Sir Arthur Elibank Havelock, G.C.S.I., G.C.M.G., G.C.I.E. (late Governor of Madras), to be Governor of the State of Tasmania and its Dependencies.
+   - 1881-01-26:  Arthur Elibank Havelock Esq., C.M.G. | Governor and Commander-in-Chief of the West Africa Settlements | Seychelles | prior post: late Chief Civil Commissioner of the Seychelles Islands
+       text: Arthur Elibank Havelock, Esq., C.M.G. (late Chief Civil Commissioner of the Seychelles Islands), to be Governor and Commander-in-Chief of the West Africa Settlements.
+   - 1884-12-04: Sir Arthur Elibank Havelock K.C.M.G. | Governor and Commander-in-Chief | Trinidad | prior post: Governor and Commander-in-Chief of the West Africa Settlements
+       text: Sir Arthur Elibank Havelock, K.C.M.G. (Governor and Commander-in-Chief of the West Africa Settlements), to be Governor and Commander-in-Chief of the Colony of Trinidad, and its Dependencies.
+   - 1875-05-27: Captain Arthur Elibank Havelock  | Member of the Executive and Legislative Councils | Fiji | prior post: None
+       text: Captain Arthur Elibank Havelock to be a Member of the Executive and Legislative Councils of the Colony of Fiji.
+   - 1877-08-06: Captain Arthur Elibank Havelock  | Member of the Executive Council | Leeward Islands | prior post: President of the Island Nevis
+       text: Captain Arthur Elibank Havelock (President of the Island Nevis), to be a Member of the Executive Council of the Leeward Islands.
+   - 1879-10-07: Captain Arthur Elibank Havelock  | Chief Civil Commissioner | Seychelles | prior post: late President of the Island of Nevis
+       text: Captain Arthur Elibank Havelock (late President of the Island of Nevis) to be Chief Civil Commissioner for the Seychelles Islands.
+   - 1895-11-25: Sir Arthur Elibank Havelock G.C.M.G. | Governor | None | prior post: None
+       text: Sir Arthur Elibank Havelock, G.C.M.G., to be Governor of the Presidency of Fort St. George, at Madras.
+
+########## GROUP C23
+   - 1865-11-13:  Isaac Farrington Esq. | Non-Elective Member of the Legislative Council | Virgin Islands | prior post: None
+       text: Isaac Farrington, Esq., to be a Non-Elective Member of the Legislative Council of the Virgin Islands.
+   - 1856-08-20:  Isaac Farrington Esq. | non-elective Member of the Legislative Council | Virgin Islands | prior post: None
+       text: Isaac Farrington, Esq., to be a non-elective Member of the Legislative Council of the Virgin Islands
+
+########## GROUP C24
+   - 1904-07-04:  James Thomas Manchester Esq. | Member of the Executive Council | Saint Christopher and Nevis | prior post: None
+       text: James Thomas Manchester, Esq., to be a Member of the Executive Council of the Presidency of Saint Christopher and Nevis
+   - 1893-04-17:  James Thomas Manchester Esqrs. | Unofficial Member of the Legislative Council | Saint Christopher and Nevis | prior post: None
+       text: Samuel Lamarine Horsford and James Thomas Manchester, Esqrs., to be Unofficial Members of the Legislative Council of the Presidency of Saint Christopher and Nevis. Education Department, Whitehall, April 14, 1893.
+
+########## GROUP C25
+   - 24 April 1903: General Sir Charles Mansfield Clarke Bart., G.C.B. | Governor and Commander-in-Chief | Malta | prior post: None
+       text: General Sir Charles Mansfield Clarke, Bart., G.C.B., to be Governor and Commander-in-Chief of the Island of Malta and its Dependencies.
+   - 1893-08-08: Major-General Charles Mansfield Clarke C.B. | Member of the Council of the Governor | None | prior post: None
+       text: Major-General Charles Mansfield Clarke, C.B., to be a Member of the Council of the Governor of Fort St. George, at Madras, in succession to Lieutenant-General the Honourable Sir J. C. Dormer, K.C.B., deceased. (H. 6027.)
+
+########## GROUP C26
+   - 1893-03-29:  Francis Spencer Wigley Esq. | Member of the Executive Council | Saint Christopher and Nevis | prior post: Police Magistrate at Basseterre
+       text: Francis Spencer Wigley, Esq. (Police Magistrate at Basseterre), to be a Member of the Executive Council of the Presidency of Saint Christopher and Nevis.
+   - 1860-07-11:  Francis Spencer Wigley Esq. | Attorney-General | Saint Christopher | prior post: None
+       text: Francis Spencer Wigley, Esq., to be Attorney-General for the Island of Saint Christopher
+   - 1861-02-11:  Francis Spencer Wigley  | one of Her Majesty's Counsel | Virgin Islands | prior post: None
+       text: Francis Spencer Wigley to be one of Her Majesty's Counsel for the Virgin Islands.
+
+########## GROUP C27
+   - 18 August 1950:  Kenneth William Blackburne Esq., C.M.G., O.B.E. | Governor and Commander-in-Chief | Leeward Islands | prior post: None
+       text: Kenneth William Blackburne, Esq., C.M.G., O.B.E., to be Governor and Commander-in-Chief of the Leeward Islands. Board of Trade, Millbank, London, S.W.1. 15th August, 1950
+   - 27 December 1957: Sir Kenneth William Blackburne K.C.M.G., O.B.E. | Captain-General and Governor-in-Chief | Jamaica | prior post: None
+       text: Sir Kenneth William Blackburne, K.C.M.G., O.B.E., to be Captain-General and Governor-in-Chief of the Island of Jamaica and its Dependencies
+   - 29 June 1956: Sir Kenneth William Blackburne K.C.M.G., O.B.E. | Governor and Commander-in-Chief | Leeward Islands | prior post: None
+       text: Sir Kenneth William Blackburne, K.C.M.G., O.B.E., to be Governor and Commander-in-Chief of the Leeward Islands with effect from the 1st July, 1956.
+
+########## GROUP C28
+   - 1882-01-23:  Hugh Riley Semper Esq. | Chief Justice | Gibraltar | prior post: a Puisne Judge of the Colony of British Guiana
+       text: Hugh Riley Semper, Esq. (a Puisne Judge of the Colony of British Guiana), to be the Chief Justice of Gibraltar.
+   - 1872-06-17:  Hugh Riley Semper Esq. | Attorney-General | Leeward Islands | prior post: None
+       text: Hugh Riley Semper, Esq., to be Attorney-General
+   - 1875-01-18:  Hugh Riley Semper Esq. | Attorney-General | Barbados | prior post: None
+       text: Hugh Riley Semper, Esq., to be Attorney-General for the Island of Barbados.
+   - 1878-01-23:  Hugh Riley Semper Esq. | Puisne Judge | British Guiana | prior post: Attorney-General of Barbados
+       text: Hugh Riley Semper, Esq. (Attorney-General of Barbados), to be a Puisne Judge of the Colony of British Guiana. Admiralty, 22nd January, 1878. In accordance with the provisions of Her Majesty's Order in Council of the 22nd February, 1870— Lieutenant George Geral
+   - 1867-09-04:  Hugh Riley Semper  | Member of the Legislative Council | Montserrat | prior post: None
+       text: Robert Saunders, James Meade, John Francis Kirwan, Hugh Riley Semper, and John Edmund Sturge, Esqrs., to be Members of the Legislative Council of the Island of Montserrat. (C. 1281).
+
+########## GROUP C29
+   - 1893-03-29:  Francis Spencer Wigley Esq. | Member of the Executive Council | Saint Christopher and Nevis | prior post: Police Magistrate at Basseterre
+       text: Francis Spencer Wigley, Esq. (Police Magistrate at Basseterre), to be a Member of the Executive Council of the Presidency of Saint Christopher and Nevis.
+   - 1860-07-11:  Francis Spencer Wigley Esq. | Attorney-General | Saint Christopher | prior post: None
+       text: Francis Spencer Wigley, Esq., to be Attorney-General for the Island of Saint Christopher
+   - 1859-03-16:  Francis Spencer Wigley  | Member of the Executive Council | None | prior post: None
+       text: Francis Spencer Wigley, James S. Berridge, John E. Tudor, James D. Roger, Stewart L. Davis, Archibald P. Burt, Richard Challenger, Charles McMahon, William Clukies, and Richard E. Semper, Esqrs., to be Members of the Executive Council of the Islands of St. Chr
+
+########## GROUP P00
+   - 29 May 1951:  Richard Wildman Kettlewell Esq. | Official Member of the Legislative Council Protectorate | Nyasaland | prior post: None
+       text: Richard Wildman Kettlewell, Esq., to be an Official Member of the Legislative Council of the Nyasaland Protectorate.
+   - 29 May 1951:  Richard Wildman Kettlewell Esq. | Nominated Member of the Executive Council Protectorate | Nyasaland | prior post: None
+       text: Richard Wildman Kettlewell, Esq., to be a Nominated Member of the Executive Council of the Nyasaland Protectorate.
+
+########## GROUP P01
+   - 1928-01-26:  Arnold Percy Robinson Esq. | Unofficial Member of the Executive Council | Straits Settlements | prior post: None
+       text: Arnold Percy Robinson, Esq., to be an Unofficial Member of the Executive Council of the Straits Settlements, and to confirm his appointment to be a Nominated Unofficial Member of the Legislative Council of the Straits Settlements.
+   - 1930-01-16:  Arnold Percy Robinson Esq. | Unofficial Member of the Executive Council | Straits Settlements | prior post: None
+       text: Arnold Percy Robinson, Esq., to be an Unofficial Member of the Executive Council of the Straits Settlements.
+   - 1931-02-18:  Arnold Percy Robinson Esq. | Nominated Unofficial Member of the said Legislative Council | Straits Settlements | prior post: None
+       text: Arnold Percy Robinson, Esq., to be a Nominated Unofficial Member of the said Legislative Council. Ministry of Labour, Whitehall, S.W. 1. 19th February, 1931.
+   - 1932-01-29:  Arnold Percy Robinson Esq. | Unofficial Member of the Executive Council | Straits Settlements | prior post: None
+       text: Arnold Percy Robinson, Esq., to be an Unofficial Member of the Executive Council of the Straits Settlements.
+   - 21 November 1933:  Arnold Percy Robinson Esq. | Unofficial Member of the Executive Council | Straits Settlements | prior post: None
+       text: Arnold Percy Robinson, Esq., to be an Unofficial Member of the Executive Council of the Straits Settlements. Mr. Ernest Brown, M.C., M.P., Secretary for Mines,
+   - 1934-01-30:  Arnold Percy Robinson Esq. | Nominated Unofficial Members of the Legislative Council | Straits Settlements | prior post: None
+       text: Arnold Percy Robinson, Esq., to be Nominated Unofficial Members of the Legislative Council of the Straits Settlements
+
+########## GROUP P02
+   - 1880-11-30:  Henry Arrindell Hazell Esq. | Member of the Legislative Council | Saint Vincent | prior post: None
+       text: Henry Arrindell Hazell, Esq., to be a Member of the Legislative Council of the Island of Saint Vincent.
+   - 1886-11-06:  Henry Arrindell Hazell  | Unofficial Member of the Legislative Council | Saint Vincent | prior post: None
+       text: William Edwin Hughes, Alexander Porter, Henry Arrindell Hazell, and George Smith, Esqrs., to be Unofficial Members of the Legislative Council of the Island of Saint Vincent.
+
+########## GROUP P03
+   - 1925-11-30:  James Edward Wilkinson Georges Esq. | Unofficial Member of the Executive Council | Virgin Islands | prior post: None
+       text: James Edward Wilkinson Georges, Esq., to be an Unofficial Member of the Executive Council of the Presidency of the Virgin Islands.
+   - 1933-09-05:  James Edward Wilkinson Georges Esq. | Unofficial Member of the Executive Council | Virgin Islands | prior post: None
+       text: James Edward Wilkinson Georges, Esq., to be an Unofficial Member of the Executive Council of the Presidency of the Virgin Islands for a further period.
+   - 1936-08-28:  James Edward Wilkinson Georges Esq. | Unofficial Member of the Executive Council | Virgin Islands | prior post: None
+       text: James Edward Wilkinson Georges, Esq., to be an Unofficial Member of the Executive Council of the Presidency of the Virgin Islands for a further period.
+
+########## GROUP P04
+   - 1939-02-09:  Harold George Christie Esq. | Unofficial Member of the Executive Council | Bahama Islands | prior post: None
+       text: Harold George Christie, Esq., to be an Unofficial Member of the Executive Council of the Bahama Islands.
+   - 1947-02-24:  Harold George Christie Esq. | Unofficial Member of the Executive Council | Bahama Islands | prior post: None
+       text: Harold George Christie, Esq., to be an Unofficial Member of the Executive Council of the Bahama Islands for a further period.
+
+########## GROUP P05
+   - 1877-07-18:  John Frederick Wyld Esq. | Member of the Executive Council | Dominica | prior post: None
+       text: John Frederick Wyld, Esq., to be a Member of the Executive Council of the Island of Dominica.
+   - 1878-07-11:  John Frederick Wyld Esq. | Member of the Executive Council | Nevis | prior post: None
+       text: John Frederick Wyld, Esq., to be a Member of the Executive Council of the Island of Nevis.
+
+########## GROUP P06
+   - 1903-04-02:  John Ferguson Esq. | Unofficial Member of the Legislative Council | Ceylon | prior post: None
+       text: John Ferguson, Esq., to be an Unofficial Member of the Legislative Council of the Island of Ceylon.
+   - 1908-02-17:  John Ferguson Esq., C.M.G. | Unofficial Member of the Legislative Council | Ceylon | prior post: None
+       text: John Ferguson, Esq., C.M.G., to be an Unofficial Member of the Legislative Council of the Island of Ceylon.
+
+########## GROUP P07
+   - 1933-07-28:  James Robertson Esq. | Nominated Unofficial Member of the Legislative Council | Straits Settlements | prior post: None
+       text: James Robertson, Esq., to be a Nominated Unofficial Member of the Legislative Council of the Straits Settlements
+   - 1936-03-19:  James Robertson Esq. | Nominated Unofficial Member of the Legislative Council | Straits Settlements | prior post: None
+       text: James Robertson, Esq., to be a Nominated Unofficial Member of the Legislative Council of the Straits Settlements.
+
+########## GROUP P08
+   - 1908-04-25:  Joseph Edward Godfrey Esq., M.B. | Member of the Executive Council of that Colony | British Guiana | prior post: Surgeon-General, and Chairman of the Local Government Board of British Guiana
+       text: Joseph Edward Godfrey, Esq., M.B., Surgeon-General, and Chairman of the Local Government Board of British Guiana, to be a Member of the Executive Council of that Colony.
+   - 1913-05-31:  Joseph Edward Godfrey Esq., M.B. | Member of the Executive Council of that Colony | British Guiana | prior post: Surgeon General, and Chairman of the Local Government Board of British Guiana
+       text: the reappointment of Joseph Edward Godfrey, Esq., M.B., Surgeon General, and Chairman of the Local Government Board of British Guiana, to be a Member of the Executive Council of that Colony.
+
+########## GROUP P09
+   - 1944-12-27:  Alfred Vincent Esq. | Unofficial Member of the said Executive Council | Kenya | prior post: None
+       text: Alfred Vincent, Esq., to be an Unofficial Member of the said Executive Council. Board of Trade, Millbank, London, S.W.1. 3rd January, 1945
+   - 15 March 1957: Sir Alfred Vincent  | Nominated Member of the Legislative Council | Kenya | prior post: None
+       text: Sir Alfred Vincent, Colonel Bruce Royal Mackenzie, D.S.O., D.F.C., and Philip James Rogers, Esq., C.B.E., to be Nominated Members of the Legislative Council of the Colony of Kenya.
+
+########## GROUP P10
+   - 1915-06-11:  Pierre Adam Esq. | Nominated Member of the Council | Mauritius | prior post: None
+       text: Pierre Adam, Esq., to be a Nominated Member of the Council of Government of the Colony of Mauritius.
+   - 1916-04-15:  Pierre Adam Esq. | Nominated Member of the Council | Mauritius | prior post: None
+       text: Pierre Adam, Esq., William Thomas Alder Emtage, Esq., M.A. (Director of Public Instruction), Edward Cleather Fraser, Esq., C.M.G., Robert Balfour Graham, Esq., Louis Henry Alexis Noël, Esq., Martial Louis Auguste Noël, Esq. (Registrar-General), Léon Emile Pito
+   - 1921-05-31:  Pierre Adam Esq. | Nominated Member of the Council | Mauritius | prior post: None
+       text: Pierre Adam, Esq., Ramkhelawon Boodhun, Esq., James Marie Brodie, Esq., Arthur John Dykes, Esq. (General Manager and Engineer of Railways), Edward Cleather Fraser, Esq., C.M.G., Austin Charles Godfrey, Esq. (Inspector-General of Police and Superintendent of Pr
+
+########## GROUP P11
+   - 1932-04-06:  Henry Bertram Wilson Esq., Barrister-at-Law | Unofficial Member of the Legislative Council Protectorate | Nyasaland | prior post: None
+       text: Henry Bertram Wilson, Esq., Barrister-at-Law, to be an Unofficial Member of the Legislative Council of the Nyasaland Protectorate.
+   - 1935-04-15:  Henry Bertram Wilson Esq. | Unofficial Member of the Legislative Council Protectorate | Nyasaland | prior post: None
+       text: Henry Bertram Wilson, Esq., to be an Unofficial Member of the Legislative Council of the Nyasaland Protectorate.
+   - 15 April 1938:  Henry Bertram Wilson Esq. | Unofficial Member of the Legislative Council Protectorate | Nyasaland | prior post: None
+       text: Henry Bertram Wilson, Esq., to be an Unofficial Member of the Legislative Council of the Nyasaland Protectorate. Board of Trade, Great George Street, London, S.W.1. 14th April, 1938. MERCHANDISE MARKS ACT, 1926. Reference to the Standing Committee. In accordan
+   - 1940-02-08:  Henry Bertram Wilson Esq. | Members of the Executive Council Protectorate | Nyasaland | prior post: None
+       text: Henry Bertram Wilson, Esq., to be Members of the Executive Council of the Nyasaland Protectorate.
+   - 1941-04-25:  Henry Bertram Wilson Esq. | Unofficial Member of the Legislative Council Protectorate for a further period | Nyasaland | prior post: None
+       text: Henry Bertram Wilson, Esq., to be an Unofficial Member of the Legislative Council of the Nyasaland Protectorate for a further period.
+
+########## GROUP P12
+   - 1780-02-16:  James Cuninghame Esquire | Captain General and Governor in Chief | Barbados | prior post: Major-General of His Majesty's Forces
+       text: James Cuninghame, Esquire, Major-General of His Majesty's Forces, to be Captain General and Governor in Chief of His Majesty's Island of Barbados in America, he this Day in Council took the Oaths appointed to be taken by the Governors of His Majesty's Plantati
+   - 1780-02-19: Major-General James Cuninghame Esq. | Captain-General and Governor in Chief | Barbados | prior post: None
+       text: Major-General James Cuninghame, Esq., to be Captain-General and Governor in Chief of His Majesty's Island of Barbados, in America, in the Room of the Hon. Edward Hay, deceased.
+
+########## GROUP P13
+   - 1850-05-14:  Charles McGarel  | Her Majesty's Commissioner in England for borrowing, raising, managing, and expending the funds to be borrowed and raised by them in pursuance of an Ordinance of the Governor and Court of Policy | British Guiana | prior post: None
+       text: Andrew Colville, James Cavan, William King, Charles McGarel, Charles Cave, and Michael McChlery, Esqrs. to be Her Majesty's Commissioners in England for borrowing, raising, managing, and expending the funds to be borrowed and raised by them in pursuance of an 
+   - 1862-09-23:  Charles McGarel  | Her Majesty's Commissioner in England for borrowing, raising, managing, and expending the funds to be borrowed and raised by them, in pursuance of an Ordinance of the Governor and Court of Policy | British Guiana | prior post: None
+       text: Charles McGarel, Charles Cave, Henry Bruce, and Thomas Daniel Hill, Esqrs., to be Her Majesty's Commissioners in England for borrowing, raising, managing, and expending the funds to be borrowed and raised by them, in pursuance of an Ordinance of the Governor a
+
+########## GROUP P14
+   - 1891-02-19:  John Burkinshaw Esqrs. | Unofficial Member of the Legislative Council | Straits Settlements | prior post: None
+       text: James Montague Bent, Vermont and John Burkinshaw, Esqrs., to be Unofficial Members of the Legislative Council of the Straits Settlements. (H. 1317.)
+   - 1895-09-23:  John Burkinshaw Esqrs. | Unofficial Member of the Legislative Council | Straits Settlements | prior post: None
+       text: Theodoor Cornelis Bogaardt and John Burkinshaw, Esqrs., to be Unofficial Members of the Legislative Council of the Straits Settlements. (H. 7530.) Board of Trade (Harbour Department), London, September 21, 1895.
+   - 1898-10-01:  John Burkinshaw Esq. | Unofficial Member of the Legislative Council | Straits Settlements | prior post: None
+       text: John Burkinshaw, Esq., to be an Unofficial Member of the Legislative Council of the Straits Settlements.
+   - 1886-12-22:  John Burkinshaw Esq. | Unofficial Member of the Legislative Council | Straits Settlements | prior post: None
+       text: John Burkinshaw, Esq., to be an Unofficial Member of the Legislative Council of the Straits Settlements. (H. 8414.)
+
+########## GROUP P15
+   - 1927-08-18:  Reginald Claude St. Julian Fitt Esq. | Nominated Member of the Legislative Council | Grenada | prior post: None
+       text: Reginald Claude St. Julian Fitt, Esq., to be a Nominated Member of the Legislative Council of Grenada
+   - 1928-05-25:  Reginald Claude St. Julian Fitt Esq. | Nominated Members of the Legislative Council | Grenada | prior post: None
+       text: Reginald Claude St. Julian Fitt, Esq., to be Nominated Members of the Legislative Council of Grenada
+
+########## GROUP P16
+   - 28 November 1947:  Yacobo Inyoin Esq. | Unofficial Member and of Sir Douglas Harris, K.B.E., C.S.I., C.I.E., to be an Official Member of the said Legislative Council | Uganda | prior post: None
+       text: Hosiya Nkojo, Esq., Yacobo Inyoin, Esq. and Matayo Lamot, Esq., to be Unofficial Members and of Sir Douglas Harris, K.B.E., C.S.I., C.I.E., to be an Official Member of the said Legislative Council.
+   - 30 November 1948:  Yacobo Inyoin Esq. | Unofficial Member of the Legislative Council Protectorate | Uganda | prior post: None
+       text: the re-appointment of Lieutenant Michael Ernest Kawalya-Kagwa and Yacobo Inyoin, Esq., to be Unofficial Members of the Legislative Council of the Uganda Protectorate
+   - 10 November 1950:  Yacobo Inyoin Esq. | Unofficial Member of the said Legislative Council | Uganda | prior post: None
+       text: the re-appointment of Yacobo Inyoin, Esq., to be an Unofficial Member of the said Legislative Council. Board of Trade, Millbank, London, S.W.1. November 7, 1950
+
+########## GROUP P17
+   - 1913-04-22:  John Dewar McKay Esq. | Unofficial Member of the Legislative Council Colony | Gold Coast | prior post: None
+       text: John Dewar McKay, Esq., to be an Unofficial Member of the Legislative Council of the Gold Coast Colony.
+   - 1918-03-14:  John Dewar McKay Esq. | Unofficial Member of the Legislative Council Colony | Gold Coast | prior post: None
+       text: John Dewar McKay, Esq., to be an Unofficial Member of the Legislative Council of the Gold Coast Colony.
+   - 1923-02-26:  John Dewar McKay Esq. | Unofficial Member of the Legislative Council Colony | Gold Coast | prior post: None
+       text: John Dewar McKay, Esq., to be an Unofficial Member of the Legislative Council of the Gold Coast Colony. TRADE BOARDS ACTS, 1909 AND 1918. R. (35).
+   - 1924-08-22:  John Dewar McKay Esquire | Unofficial Member of the Legislative Council Colony | Gold Coast | prior post: None
+       text: John Dewar McKay, Esquire, to be an Unofficial Member of the Legislative Council of the Gold Coast Colony.
+   - 1925-08-04:  John Dewar McKay Esq. | Unofficial Member of the Legislative Council Colony | Gold Coast | prior post: None
+       text: John Dewar McKay, Esq., to be an Unofficial Member of the Legislative Council of the Gold Coast Colony.
+   - 1934-08-03:  John Dewar McKay Esq., O.B.E. | Nominated European Unofficial Member (the Mining Member) of the Legislative Council Colony | Gold Coast | prior post: None
+       text: the re-appointment of John Dewar McKay, Esq., O.B.E., to be a Nominated European Unofficial Member (the Mining Member) of the Legislative Council of the Gold Coast Colony.
+
+########## GROUP P18
+   - 6 October 1922:  Louis Murray De Grasse Esq. | Unofficial Member of the Executive Council | Saint Christopher and Nevis | prior post: None
+       text: Louis Murray De Grasse, Esq., to be an Unofficial Member of the Executive Council of the Presidency of Saint Christopher and Nevis.
+   - 1925-07-29:  Louis Murray De Grasse Esq. | Unofficial Member of the Executive Council | Saint Christopher and Nevis | prior post: None
+       text: Louis Murray De Grasse, Esq., to be an Unofficial Member of the Executive Council of the Presidency of Saint Christopher and Nevis.
+
+########## GROUP P19
+   - 1936-02-22:  Henry Llewellyn Gabourel Esq. | nominated unofficial members of the Legislative Council | British Honduras | prior post: None
+       text: Henry Llewellyn Gabourel, Esq., to be nominated unofficial members of the Legislative Council of the Colony of British Honduras
+   - 1939-03-21:  Henry Llewellyn Gabourel Esq. | Nominated Unofficial Members of the Legislative Council | British Honduras | prior post: None
+       text: Henry Llewellyn Gabourel, Esq., to be Nominated Unofficial Members of the Legislative Council of the Colony of British Honduras.
+
+########## GROUP P20
+   - 1875-12-20:  Robert Gordon  | Member of the Privy Council | Tobago | prior post: None
+       text: Robert Gordon, Charles FitzWilliam Cadiz, and William McCall, Esqrs., to be Members of the Privy Council of the Island of Tobago.
+   - 1878-05-06:  Robert Gordon  | Member of the Legislative Council | Tobago | prior post: None
+       text: James Henry Keens, C.M.G., Robert Gordon, and John McCall, Esqrs., to be Members of the Legislative Council of the Island of Tobago. (S. & C. 1176.) Board of Trade, 1, Whitehall, May 6, 1878.
+
+########## GROUP P21
+   - 1890-12-29:  Charles Messervy Esq. | Official Member of the Legislative Councils respectively, so long as they shall continue to hold the said offices | Saint Lucia | prior post: None
+       text: Charles Messervy, Esq., Director of Works, and Henry Reeve, Esq., Director of Surveys, in the Windward Islands, to be Official Members of the Legislative Councils of the Islands of Grenada and Saint Lucia, respectively, so long as they shall continue to hold t
+   - 1895-02-21:  Charles Messervy Esq. | Official Member of the Legislative Council | Saint Lucia | prior post: Director of Public Works in the Windward Islands and Colonial Surveyor of the Island of Saint Lucia
+       text: Charles Messervy, Esq. (Director of Public Works in the Windward Islands and Colonial Surveyor of the Island of Saint Lucia), to be an Official Member of the Legislative Council of the Island of Saint Lucia.
+
+########## GROUP P22
+   - 1856-09-05:  Adams G. Archibald Esq. | Solicitor-General | Nova Scotia | prior post: None
+       text: Adams G. Archibald, Esq., to be Solicitor-General for the Province of Nova Scotia.
+   - 1856-11-08:  Adams G. Archibald Esq. | Member of the Executive Council | Nova Scotia | prior post: None
+       text: Adams G. Archibald, Esq., to be a Member of the Executive Council of Nova Scotia
+
+########## GROUP P23
+   - 1911-06-28:  John Charles Newton Esq. | Unofficial Member of the Legislative Council | Sierra Leone | prior post: None
+       text: John Charles Newton, Esq., to be an Unofficial Member of the Legislative Council of the Colony of Sierra Leone.
+   - 1916-05-03:  John Charles Newton Esq. | Unofficial Member of the Legislative Council | Sierra Leone | prior post: None
+       text: John Charles Newton, Esq., to be an Unofficial Member of the Legislative Council of the Colony of Sierra Leone.
+
+########## GROUP P24
+   - 1919-08-20:  Sheikh Ali bin Salim  | Official Members, and Vaman Vishnu Phadke, Esq., Barrister-at-Law, and Abdulrasul Allidina, Visram, Esq., to be Unofficial Members of the Legislative Council | East Africa Protectorate | prior post: None
+       text: Arthur Dawson Milne, Esq., C.M.G. (Principal Medical Officer), and Sheikh Ali bin Salim, C.B.E. (Assistant Liwali, Mombasa) to be Official Members, and Vaman Vishnu Phadke, Esq., Barrister-at-Law, and Abdulrasul Allidina, Visram, Esq., to be Unofficial Members
+   - 1920-04-26:  Sheikh Ali bin Salim  | nominated Official Member of the Legislative Council | East Africa Protectorate | prior post: None
+       text: Charles William Hobley, Esq., C.M.G. (Provincial Commissioner), Ivon Llewellyn Owen Gower, Esq. (Solicitor-General), Sheikh Ali bin Salim, C.B.E. (Assistant Liwali, Mombasa), Kenneth James Muir Mackenzie, Esq. (Crown Counsel), William Kilmister Notley, Esq., D
+
+########## GROUP P25
+   - 1868-01-04:  William Keswick Esq. | Member of the Legislative Council | Hong Kong | prior post: None
+       text: William Keswick, Esq., to be a Member of the Legislative Council of the Colony of Hong Kong.
+   - 1876-04-27:  William Keswick Esq. | Member of the Legislative Council | Hong Kong | prior post: None
+       text: William Keswick, Esq., to be a Member of the Legislative Council of the Colony of Hong Kong
+
+########## GROUP P26
+   - 1908-01-08:  Field Marshal His Royal Highness The Duke of Connaught and Strathearn K.G., K.T., K.P., G.C.B., G.C.S.I., G.C.M.G., G.C.I.E., G.C.V.O. | High Commissioner in the Mediterranean | None | prior post: None
+       text: Field Marshal His Royal Highness The Duke of Connaught and Strathearn, K.G., K.T., K.P., G.C.B., G.C.S.I., G.C.M.G., G.C.I.E., G.C.V.O., to be High Commissioner in the Mediterranean.
+   - 1911-03-21:  Field Marshal His Royal Highness the Duke of Connaught and Strathearn K.G., K.T., K.P., G.C.B., G.C.S.I., G.C.M.G., G.C.I.E., G.C.V.O. | Governor-General and Commander-in-Chief | Dominion of Canada | prior post: None
+       text: Field Marshal His Royal Highness the Duke of Connaught and Strathearn, K.G., K.T., K.P., G.C.B., G.C.S.I., G.C.M.G., G.C.I.E., G.C.V.O., to be Governor-General and Commander-in-Chief of the Dominion of Canada.
+
+########## GROUP P27
+   - 1933-03-28:  John Bagnall Esq. | Unofficial Member of the Executive Council | Straits Settlements | prior post: None
+       text: John Bagnall, Esq., to be an Unofficial Member of the Executive Council of the Straits Settlements.
+   - 1935-04-25:  John Bagnall Esq. | Unofficial Member of the Executive Council | Straits Settlements | prior post: None
+       text: John Bagnall, Esq., to be an Unofficial Member of the Executive Council of the Straits Settlements.
+   - 1937-03-08: Sir John Bagnall  | Unofficial Member of the Executive Council | Straits Settlements | prior post: None
+       text: Sir John Bagnall to be an Unofficial Member of the Executive Council of the Straits Settlements. Scottish Office, Whitehall, S.W.1. 11th March, 1937.
+   - 1939-02-03: Sir John Bagnall  | Unofficial Member of the Executive Council | Straits Settlements | prior post: None
+       text: Sir John Bagnall to be an Unofficial Member of the Executive Council of the Straits Settlements
+   - 1941-05-14: Sir John Bagnall  | Unofficial Member of the Executive Council | Straits Settlements | prior post: None
+       text: Sir John Bagnall to be an Unofficial Member of the Executive Council of the Straits Settlements for a further period.
+
+########## GROUP P28
+   - 1915-02-26:  Southern Provinces)  | Member of the Executive Council | Nigeria | prior post: None
+       text: Horace Bedwell, Esq., C.M.G. (First Class Commissioner, Southern Provinces), and Major Harry Claude Mcorhouse, C.M.G., D.S.O. (Secretary, Southern Provinces), to be Members of the Executive Council of Nigeria. Scottish Office
+   - 1915-02-26:  Southern Provinces)  | Member of the Executive Council | Nigeria | prior post: None
+       text: Horace Bedwell, Esq., C.M.G. (First Class Commissioner, Southern Provinces), and Major Harry Claude Mcorhouse, C.M.G., D.S.O. (Secretary, Southern Provinces), to be Members of the Executive Council of Nigeria. Scottish Office
+
+########## GROUP P29
+   - 1808-01-16: Sir George Prevost Bart. | Lieutenant-Governor | Nova Scotia | prior post: None
+       text: Sir George Prevost, Bart. to be Lieutenant-Governor of the Province of Nova Scotia, in the Room of Sir John Wentworth, Bart.
+   - 12 January 1808: Major-General Sir George Prevost Bart. | Commander of the Forces, with the local Rank of Lieutenant-General only | Nova Scotia | prior post: None
+       text: Major-General Sir George Prevost, Bart. to be Commander of the Forces, with the local Rank of Lieutenant-General in Nova Scotia only.
+
+########## GROUP P30
+   - 1838-05-10: Major John Longley  | Governor | Dominica | prior post: None
+       text: Major John Longley, to be Governor of the Island of Dominica.
+   - 1838-05-10: Major John Longley  | Lieutenant Governor | Dominica | prior post: None
+       text: Major John Longley to be Lieutenant Governor of the Island of Dominica.
+
+########## GROUP P31
+   - 1937-01-01:  Walter Moore Esq., C.B.E. | Unofficial Member of the Executive Council | Bahama Islands | prior post: None
+       text: Walter Moore, Esq., C.B.E., to be an Unofficial Member of the Executive Council of the Bahama Islands
+   - 1937-02-20:  Walter Moore Esq. | Member of the Legislative Council | Bahama Islands | prior post: None
+       text: Walter Moore, Esq., to be a Member of the Legislative Council of the Bahama Islands.
+   - 1937-12-18:  Walter Moore Esq., C.B.E. | Unofficial Member of the Executive Council | Bahama Islands | prior post: None
+       text: Walter Moore, Esq., C.B.E., to be an Unofficial Member of the Executive Council of the Bahama Islands.
+
+########## GROUP P32
+   - 13 October 1950:  Sadanand Maharaj  | Member of the Executive Council | Fiji | prior post: None
+       text: , the appointment of Alport Barker, Esq. and Sadanand Maharaj, and the re-appointment of Sir Hugh Ragg and Ratu Edward Cakobau, M.C., as Members of the Executive Council of the Colony of Fiji. Board of Trade, Millbank, London, S.W.1. October 10, 1950
+   - 3 July 1953:  Sadanand Maharaj  | Member of the Executive Council | Fiji | prior post: None
+       text: Sir Hugh Ragg, Sadanand Maharaj, Ratu George Cokanauto Tuisawau and Sir Alport Barker as Members of the Executive Council of the Colony of Fiji. Board of Trade, Horse Guards Avenue, London, S.W.1. June 30th, 1953
+
+########## GROUP P33
+   - 1893-02-09:  Charles Chastanet  | Unofficial Member of the Legislative Council | Saint Lucia | prior post: None
+       text: Alexander Lloyd, Charles Chastanet, and Emmanuel Du Boulay, Esqrs., as Unofficial Members of the Legislative Council of the Island of Saint Lucia.
+   - 1879-07-17:  Charles Chastanet Esq. | Member of the Legislative Council | Saint Lucia | prior post: None
+       text: Charles Chastanet, Esq., to be a Member of the Legislative Council of the Island of Saint Lucia.
+
+########## GROUP P34
+   - 1922-05-19:  Lee Choon Guan Esq. | Unofficial Member of the Legislative Council | Straits Settlements | prior post: None
+       text: Lee Choon Guan, Esq., to be an Unofficial Member of the Legislative Council of the Straits Settlements.
+   - 25 May 1923:  Lee Choon Guan Esq. | Unofficial Member of the Legislative Council | Straits Settlements | prior post: None
+       text: Lee Choon Guan, Esq., to be an Unofficial Member of the Legislative Council of the Straits Settlements. TRADE BOARDS ACTS, 1909 AND 1918. W. (15.) LAUNDRY TRADE BOARD (GREAT BRITAIN).
+
+########## GROUP P35
+   - 1915-08-28:  William Charles Frederick Stuart Esq. | Unofficial Member of the Legislative Council | British Honduras | prior post: None
+       text: William Charles Frederick Stuart, Esq., to be an Unofficial Member of the Legislative Council of the Colony of British Honduras.
+   - 1920-09-02:  William Charles Frederick Stuart Esq. | Unofficial Member of the Legislative Council | British Honduras | prior post: None
+       text: the re-appointment of William Charles Frederick Stuart, Esq., to be an Unofficial Member of the Legislative Council of the Colony of British Honduras. Mines Department, Victoria Street, S.W. 1, 2nd September, 1920.
+
+########## GROUP P36
+   - 1920-10-19:  William Campbell Roy Esq. | Unofficial Member of the Executive Council | Virgin Islands | prior post: None
+       text: William Campbell Roy, Esq., to be an Unofficial Member of the Executive Council of the Presidency of the Virgin Islands
+   - 1925-11-30:  William Campbell Roy Esq. | Unofficial Member of the Executive Council | Virgin Islands | prior post: None
+       text: William Campbell Roy, Esq., to be an Unofficial Member of the Executive Council of the Presidency of the Virgin Islands.
+   - 1930-09-17:  William Campbell Roy Esq. | Unofficial Members of the Executive Council | Virgin Islands | prior post: None
+       text: William Campbell Roy, Esq., to be Unofficial Members of the Executive Council of the Presidency of the Virgin Islands for a further period.
+
+########## GROUP P37
+   - 1837-03-29:  James Alexander Stewart Mackenzie Esq. | Governor and Commander in Chief | Ceylon | prior post: None
+       text: James Alexander Stewart Mackenzie, Esq. to be Governor and Commander in Chief of the Island of Ceylon.
+   - 1840-11-16: the Right Honourable James Alexander Stewart MacKenzie  | Lord High Commissioner in and to the United States | Ionian Islands | prior post: None
+       text: the Right Honourable James Alexander Stewart MacKenzie to be Lord High Commissioner in and to the United States of the Ionian Islands.
+
+########## GROUP P38
+   - 1793-06-22:  Knight of the Illustrious Order of St. Patrick  | Commissioner for executing the Office of Treasurer of His Majesty's Exchequer | India | prior post: None
+       text: the Right Honorable William Pitt, the Right Honorable Richard Earl of Mornington of the Kingdom of Ireland, Knight of the Illustrious Order of St. Patrick, the Right Honorable John Jefferies Pratt, (commonly called Lord Viscount Bayham,) Richard Hopkins, Esqui
+   - 1806-09-30:  Knight of the Illustrious Order of St. Patrick  | His Majesty's Commissioner for the Management of the Affairs | India | prior post: None
+       text: the Right Honorable John Sullivan, and the Right Honorable John Joshua Earl of Carysfort, Knight of the Illustrious Order of St. Patrick, to be His Majesty's Commissioners for the Management of the Affairs of India.
+
+########## GROUP P39
+   - 1854-11-10:  John Yeedon Lloyd  | Member of the Legislative Council | New Zealand | prior post: None
+       text: William Swainson, William Henry Kenny, Frederick Whitaker, John Salmon, Henry William Petre (commonly called the Honourable Henry William Petre), Henry St. Hill, John Yeedon Lloyd, Mathew Richmond, Henry Seymour, Ralph Richardson, Edmund Hook Wilson Bellairs, 
+   - 1856-03-01:  John Yeedon Lloyd Esq. | Member of the Legislative Council | New Zealand | prior post: None
+       text: John Yeedon Lloyd, Esq., and Sir Samuel Osborne Gibbes, Bart., to be Members of the Legislative Council of New Zealand.
+

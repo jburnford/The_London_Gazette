@@ -1,0 +1,18 @@
+== test: 100 notices, 78 gold records
+  ALL                    P 0.89  R 0.85  F1 0.87  (tp 66, fp 8, fn 12)
+  1700-1799              P 0.43  R 0.38  F1 0.40  (tp 3, fp 4, fn 5)
+  1800-1861              P 0.71  R 0.62  F1 0.67  (tp 5, fp 2, fn 3)
+  1862-1913              P 0.96  R 0.90  F1 0.93  (tp 27, fp 1, fn 3)
+  1914-1960              P 0.97  R 0.97  F1 0.97  (tp 31, fp 1, fn 1)
+  sub:imperial           P 0.74  R 0.62  F1 0.68  (tp 20, fp 7, fn 12)
+  sub:foreign_consular   P 0.98  R 1.00  F1 0.99  (tp 46, fp 1, fn 0)
+  field accuracy on matched records:
+    name           62/66 = 0.94   [00xx 3/3  00xx 5/5  62xx 23/27  14xx 31/31]
+    office         35/66 = 0.53   [00xx 2/3  00xx 4/5  62xx 22/27  14xx 7/31]
+    territory      61/66 = 0.92   [00xx 3/3  00xx 5/5  62xx 23/27  14xx 30/31]
+    kind           66/66 = 1.00   [00xx 3/3  00xx 5/5  62xx 27/27  14xx 31/31]
+    predecessor    65/66 = 0.98   [00xx 3/3  00xx 5/5  62xx 27/27  14xx 30/31]
+    dateline_date  62/66 = 0.94   [00xx 3/3  00xx 5/5  62xx 27/27  14xx 27/31]
+    prior_post     60/66 = 0.91   [00xx 3/3  00xx 5/5  62xx 23/27  14xx 29/31]
+    postnominals   64/66 = 0.97   [00xx 3/3  00xx 5/5  62xx 27/27  14xx 29/31]
+    title          62/66 = 0.94   [00xx 3/3  00xx 5/5  62xx 23/27  14xx 31/31]

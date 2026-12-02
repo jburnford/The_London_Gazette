@@ -1,0 +1,161 @@
+"""Split a London Gazette issue (Chandra 2 markdown) into notices.
+
+A notice starts at:
+  - a markdown heading (also updates the running section context)
+  - a paragraph whose first word is set in capitals/bold, the Gazette's convention for a notice opening
+    ("NOTICE is hereby given", "WHEREAS a Commission", "**T**HE Creditors", "THE Bankruptcy Act")
+  - an italic dateline / office line ("*Whitehall, May 3.*", "*Hamburg, July 14.* Our last Letters ...")
+  - a numbered record line in list notices ("No. 88. COURIAN, W. E., 165, Fenchurch-street ...")
+  - an HTML table (its own segment)
+Everything else (continuation paragraphs, "And notice is hereby given ...", field lines such as
+"Court—HIGH COURT OF JUSTICE.", signatures such as "R. BREMNER, Registrar.") is attached to the
+current notice. Page furniture (mastheads, running heads, page numbers, printer lines) is split out.
+
+Each notice keeps (issue, seq, char start/end in the original md) for provenance.
+"""
+import re
+from dataclasses import dataclass, field
+
+RUNNING_HEAD = re.compile(
+    r"(?:[A-Z]?\s?\d{1,5}\s*)?THE\s+LONDON\s+GAZETTE,?\s+(?:[A-Z]+DAY,?\s+)?\d{0,2}\s*[A-Z]+\.?,?\s*\d{0,2},?\s*\d{4}\.?\s*\d{0,5}", re.I)
+PAGE_NO = re.compile(r"^\s*\[?\s*\d{1,5}\s*\]?\s*$")
+FURNITURE = re.compile(
+    r"^(?:#+\s*)?(?:\*\*)?(?:The\s+London\s+Gazett?e?\.?|Published\s+by\s+Authority\.?|(?:[NQR]u[mo]?m?b\.?|Number)\s*\d+\.?\s*(?:\*\*)?$|!\[[^\]]*\]\([^)]*\)\s*$|No\.\s*\d{3,5}\.?$|"
+    r"Printed\s+(?:by|and\s+Published)|This\s+page\s+has\s+been|For\s+Table\s+of\s+Contents|"
+    r"(?:MON|TUES|WEDNES|THURS|FRI|SATUR|SUN)DAY,?\s+\d{1,2}\s+[A-Z]+,?\s+\d{4}|"
+    r"From\s+(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day,?\s+.{0,40}to\s+(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day)",
+    re.I)
+HEADING = re.compile(r"^(#{1,6})\s+(.*)$")
+# first word in capitals (>=2 letters) followed by lower-case or more capitals, optionally bold / drop-cap
+CAPS_OPEN = re.compile(r"^(?:\*\*)?(?:[A-Z]\*\*)?(?:[A-Z]{2,}|[A-Z]\*\*[A-Z]+)(?:\*\*)?[\s,.]")
+DROP_CAP = re.compile(r"^\*\*[A-Z]{1,}\*\*")
+ITALIC_LINE = re.compile(r"^\*[^*\n]{3,120}\*\s*$")
+ITALIC_PARA = re.compile(r"^\*[^*]{3,600}\*\s*$", re.S)
+ITALIC_DATELINE_LEAD = re.compile(r"^\*[A-Z][^*\n]{1,60}?,\s*(?:\d{1,2}(?:st|nd|rd|th|d)?\s+)?(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s*\d{0,2}[^*\n]{0,20}\*")
+RECORD = re.compile(r"^No\.\s*\d{1,5}\.\s+[A-Z][A-Za-z'’\-]+,")
+OPENERS = re.compile(
+    r"^(?:\*\*)?(?:NOTICE|Notice is hereby|WHEREAS|Whereas|Pursuant to|PURSUANT|In the (?:Matter|County Court|High Court|London Bankruptcy|Court)|"
+    r"The (?:Bankruptcy|Companies|Trustee|Deeds of Arrangement) Act|AT an Extraordinary|At an Extraordinary|ALL persons|All persons having|"
+    r"TO be (?:sold|lett?|peremptorily)|These are to give|By the King|By the Queen|At the Court at|PRESENT|The King has been|The Queen has been|"
+    r"His Majesty has been|Her Majesty has been|The KING has been|The QUEEN has been)")
+CONTINUATION = re.compile(r"^(?:\*\*)?(?:And\b|AND\b|Dated\b|DATED\b|Court—|Date of|No\. of|Whether|Act of Bankruptcy|Name of|Address|Trustee|Last Day|First or Final|Amount|By whom|Nature of)")
+CAPTION = re.compile(r"^(?:\*\*)?(?:Re\.?\s+|In the Estate of\s+|In re\s+)?(?:\*\*)?(?:Mr\.|Mrs\.|Miss|Lady|Sir|Dr\.|The Rev(?:erend|d)?\.?|Rev\.)?\s*[A-Z][A-Za-z .,'’\-]{2,90}?(?:\*\*)?,?\s*(?:Deceased|deceased|Dec'd)\.?\s*(?:\*\*)?\s*$")
+SOLICITOR = re.compile(r"Solicitors?\s+for\b|Solicitors?\.?\s*$|Solicitor to the|Agents? for\b", re.I)
+SIGNATURE = re.compile(r"^[A-Z][A-Z.\-'’ ,&]{2,80}(?:,\s*[A-Za-z .]{2,40})?\.?\s*$")
+
+
+@dataclass
+class Notice:
+    issue: int
+    seq: int
+    start: int
+    end: int
+    section: str
+    kind: str              # "notice" | "table" | "furniture"
+    text: str = ""
+    cue: str = ""          # which rule opened it (for diagnostics)
+    has_body: bool = False # has any non-italic, non-heading paragraph
+
+
+def _paragraphs(md):
+    """Yield (start, end, text) for blank-line separated paragraphs, keeping tables whole and
+    splitting paragraphs at internal headings / record lines."""
+    pos = 0
+    for m in re.finditer(r"(<table.*?</table>)|((?:[^\n]*\S[^\n]*\n?)+)", md, re.S):
+        if m.group(1):
+            yield m.start(), m.end(), m.group(1)
+            continue
+        block, base = m.group(2), m.start()
+        lines = block.splitlines(keepends=True)
+        cur, cur_start, off = [], base, base
+        for ln in lines:
+            s = ln.strip()
+            split_here = cur and (HEADING.match(s) or RECORD.match(s) or CAPTION.match(s) or ITALIC_LINE.match(s) and len(s) < 90
+                                  or (OPENERS.match(s) and not CONTINUATION.match(s) and cur[-1].rstrip().endswith((".", ":", "—"))))
+            if split_here:
+                yield cur_start, off, "".join(cur)
+                cur, cur_start = [], off
+            cur.append(ln); off += len(ln)
+        if cur:
+            yield cur_start, off, "".join(cur)
+
+
+def _clean(t):
+    t = RUNNING_HEAD.sub(" ", t)
+    return t.strip()
+
+
+def opens_notice(t):
+    """Return the cue name if paragraph text t starts a new notice, else ''."""
+    if CONTINUATION.match(t):
+        return ""
+    first = t.split("\n", 1)[0]
+    if SOLICITOR.search(first) and len(first) < 300:
+        return ""
+    if CAPTION.match(first.strip()):
+        return "caption"
+    if RECORD.match(t):
+        return "record"
+    if ITALIC_DATELINE_LEAD.match(t) or (ITALIC_LINE.match(t) and len(t) < 120):
+        return "italic"
+    if OPENERS.match(t):
+        return "opener"
+    if DROP_CAP.match(t):
+        return "dropcap"
+    if CAPS_OPEN.match(t) and not SIGNATURE.match(first) and len(t) > 60:
+        return "caps"
+    return ""
+
+
+def segment(md, issue=0):
+    notices, section, cur = [], "", None
+    seq = 0
+
+    def close():
+        nonlocal cur
+        if cur and cur.text.strip():
+            notices.append(cur)
+        cur = None
+
+    for start, end, raw in _paragraphs(md):
+        t = _clean(raw)
+        if not t:
+            continue
+        if raw.lstrip().startswith("<table"):
+            close(); seq += 1
+            notices.append(Notice(issue, seq, start, end, section, "table", raw, "table"))
+            continue
+        first = t.split("\n", 1)[0].strip()
+        if FURNITURE.match(first) or PAGE_NO.match(t) or len(t) < 4:
+            # furniture paragraphs are recorded but do not break a running notice
+            notices.append(Notice(issue, -1, start, end, section, "furniture", t, "furniture"))
+            continue
+        h = HEADING.match(first)
+        if h:
+            close(); seq += 1
+            htxt = h.group(2).strip(" *#")
+            if len(htxt) < 120:
+                section = htxt
+            cur = Notice(issue, seq, start, end, section, "notice", t, "heading")
+            continue
+        cue = opens_notice(t)
+        # a short italic dateline/office line or a per-notice heading ("The Bankruptcy Act, 1869.")
+        # followed by its notice: keep them together (but list records never merge into a heading)
+        lead_only = cur and cur.cue.split("+")[0] in ("italic", "heading", "caption") and not cur.has_body and len(cur.text) < 600 and cue != "record"
+        if cue and not lead_only:
+            close(); seq += 1
+            cur = Notice(issue, seq, start, end, section, "notice", t, cue)
+            cur.has_body = cue not in ("italic", "caption")
+        elif cur is None:
+            seq += 1
+            cur = Notice(issue, seq, start, end, section, "notice", t, "orphan")
+        else:
+            cur.text += "\n\n" + t
+            cur.end = end
+            if not ITALIC_PARA.match(t):
+                cur.has_body = True
+            if cue and cur.cue.count("+") < 2:
+                cur.cue = cur.cue + "+" + cue
+    close()
+    notices.sort(key=lambda n: n.start)
+    return notices

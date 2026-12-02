@@ -1,0 +1,23 @@
+== test2 (parse_colonial.frozen_v0.9): 200 notices, 38 gold records
+  ALL                    P 1.00  R 0.66  F1 0.79  (tp 25, fp 0, fn 13)
+  1700-1799              P 0.00  R 0.00  F1 0.00  (tp 0, fp 0, fn 1)
+  1800-1861              P 1.00  R 0.93  F1 0.96  (tp 13, fp 0, fn 1)
+  1862-1913              P 1.00  R 0.25  F1 0.40  (tp 3, fp 0, fn 9)
+  1914-1960              P 1.00  R 0.82  F1 0.90  (tp 9, fp 0, fn 2)
+  sub:imperial           P 1.00  R 0.69  F1 0.82  (tp 20, fp 0, fn 9)
+  sub:foreign_consular   P 1.00  R 0.83  F1 0.91  (tp 5, fp 0, fn 1)
+  sub:honour_order       P 0.00  R 0.00  F1 0.00  (tp 0, fp 0, fn 3)
+  stratum A              P 1.00  R 0.33  F1 0.50  (tp 5, fp 0, fn 10)
+  stratum A imperial     P 1.00  R 0.12  F1 0.22  (tp 1, fp 0, fn 7)
+  stratum B              P 1.00  R 0.87  F1 0.93  (tp 20, fp 0, fn 3)
+  stratum B imperial     P 1.00  R 0.90  F1 0.95  (tp 19, fp 0, fn 2)
+  field accuracy on matched records:
+    name           24/25 = 0.96   [00xx 13/13  62xx 3/3  14xx 8/9]
+    office         22/25 = 0.88   [00xx 13/13  62xx 2/3  14xx 7/9]
+    territory      15/25 = 0.60   [00xx 3/13  62xx 3/3  14xx 9/9]
+    kind           24/25 = 0.96   [00xx 13/13  62xx 3/3  14xx 8/9]
+    predecessor    23/25 = 0.92   [00xx 13/13  62xx 3/3  14xx 7/9]
+    dateline_date  25/25 = 1.00   [00xx 13/13  62xx 3/3  14xx 9/9]
+    prior_post     23/25 = 0.92   [00xx 12/13  62xx 2/3  14xx 9/9]
+    postnominals   24/25 = 0.96   [00xx 12/13  62xx 3/3  14xx 9/9]
+    title          23/25 = 0.92   [00xx 12/13  62xx 3/3  14xx 8/9]

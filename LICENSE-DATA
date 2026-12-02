@@ -1,0 +1,44 @@
+Data license: Creative Commons CC0 1.0 Universal (Public Domain Dedication)
+
+This license covers the DATA in this repository: everything under `data/`, the
+annotation and evaluation files under `kg/*/eval*/` and `kg/step0/`, and any
+dataset derived and published from them, including a future data deposit of
+the OCR text and segmented notices. The source code is licensed separately
+under the MIT License; see LICENSE.
+
+To the extent possible under law, Jim Clifford has waived all copyright and
+related or neighbouring rights to this data. The data is dedicated to the
+public domain. You can copy, modify, distribute, and use the data, even for
+commercial purposes, all without asking permission.
+
+Full legal text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+Summary:         https://creativecommons.org/publicdomain/zero/1.0/
+
+The underlying source
+---------------------
+The London Gazette is Crown copyright. Crown copyright in a published work
+lasts 50 years from the end of the year of publication (Copyright, Designs and
+Patents Act 1988, s.163(3)(b)). Every issue used here (1665-1960) is
+therefore out of copyright. The Gazette also makes its content available under
+the Open Government Licence v3.0, whose attribution statement we reproduce:
+
+    Source: The London Gazette (thegazette.co.uk). Contains public sector
+    information licensed under the Open Government Licence v3.0.
+
+This project is not endorsed by or affiliated with The Gazette, The Stationery
+Office or the Crown.
+
+Personal data
+-------------
+Neither CC0 nor the OGL covers personal data. The records name historical
+public office-holders, taken from the official record of their appointment.
+The latest are from 1960, so a few of the people named may still be living.
+To have a record corrected or removed, open an issue on this repository.
+
+Attribution is requested but NOT required
+-----------------------------------------
+CC0 places no legal conditions on reuse. As a courtesy, we ask (but do not
+require) that you cite the dataset when you use it in research or teaching:
+
+    Jim Clifford, "The London Gazette, 1665-1960: OCR and structured records."
+    Dataset. https://github.com/jburnford/The_London_Gazette

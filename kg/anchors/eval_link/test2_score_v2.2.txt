@@ -1,0 +1,4 @@
+== test2: 120 judged (0 no longer parsed as imperial records); gold match 86, none 34, unsure 0
+  strong links: 67  correct 67, wrong 0, on unsure 0
+  strong precision 1.00   strong recall 0.78   strong+possible recall 0.94
+  possible: right person 14, wrong 1, on unsure 0;  ambiguous 0

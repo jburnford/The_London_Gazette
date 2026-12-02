@@ -1,0 +1,1490 @@
+[
+{
+"issue": 30,
+"date": "22 February 1665",
+"year": 1665,
+"decade": 1660
+},
+{
+"issue": 72,
+"date": "19 July 1666",
+"year": 1666,
+"decade": 1660
+},
+{
+"issue": 154,
+"date": "6 May 1667",
+"year": 1667,
+"decade": 1660
+},
+{
+"issue": 171,
+"date": "4 July 1667",
+"year": 1667,
+"decade": 1660
+},
+{
+"issue": 179,
+"date": "1 August 1667",
+"year": 1667,
+"decade": 1660
+},
+{
+"issue": 300,
+"date": "28 September 1668",
+"year": 1668,
+"decade": 1660
+},
+{
+"issue": 390,
+"date": "9 August 1669",
+"year": 1669,
+"decade": 1660
+},
+{
+"issue": 450,
+"date": "7 March 1669",
+"year": 1669,
+"decade": 1660
+},
+{
+"issue": 458,
+"date": "4 April 1670",
+"year": 1670,
+"decade": 1670
+},
+{
+"issue": 640,
+"date": "1 January 1671",
+"year": 1671,
+"decade": 1670
+},
+{
+"issue": 657,
+"date": "28 February 1671",
+"year": 1671,
+"decade": 1670
+},
+{
+"issue": 801,
+"date": "21 July 1673",
+"year": 1673,
+"decade": 1670
+},
+{
+"issue": 877,
+"date": "16 April 1674",
+"year": 1674,
+"decade": 1670
+},
+{
+"issue": 935,
+"date": "5 November 1674",
+"year": 1674,
+"decade": 1670
+},
+{
+"issue": 1094,
+"date": "11 May 1676",
+"year": 1676,
+"decade": 1670
+},
+{
+"issue": 1156,
+"date": "14 December 1676",
+"year": 1676,
+"decade": 1670
+},
+{
+"issue": 1548,
+"date": "16 September 1680",
+"year": 1680,
+"decade": 1680
+},
+{
+"issue": 1644,
+"date": "18 August 1681",
+"year": 1681,
+"decade": 1680
+},
+{
+"issue": 1647,
+"date": "29 August 1681",
+"year": 1681,
+"decade": 1680
+},
+{
+"issue": 1908,
+"date": "28 February 1683",
+"year": 1683,
+"decade": 1680
+},
+{
+"issue": 2039,
+"date": "1 June 1685",
+"year": 1685,
+"decade": 1680
+},
+{
+"issue": 2167,
+"date": "23 August 1686",
+"year": 1686,
+"decade": 1680
+},
+{
+"issue": 2270,
+"date": "18 August 1687",
+"year": 1687,
+"decade": 1680
+},
+{
+"issue": 2307,
+"date": "26 December 1687",
+"year": 1687,
+"decade": 1680
+},
+{
+"issue": 2677,
+"date": "6 July 1691",
+"year": 1691,
+"decade": 1690
+},
+{
+"issue": 2732,
+"date": "14 January 1691",
+"year": 1691,
+"decade": 1690
+},
+{
+"issue": 2926,
+"date": "23 November 1693",
+"year": 1693,
+"decade": 1690
+},
+{
+"issue": 2954,
+"date": "1 March 1693",
+"year": 1693,
+"decade": 1690
+},
+{
+"issue": 2958,
+"date": "15 March 1693",
+"year": 1693,
+"decade": 1690
+},
+{
+"issue": 2985,
+"date": "18 June 1694",
+"year": 1694,
+"decade": 1690
+},
+{
+"issue": 3075,
+"date": "29 April 1695",
+"year": 1695,
+"decade": 1690
+},
+{
+"issue": 3256,
+"date": "21 January 1696",
+"year": 1696,
+"decade": 1690
+},
+{
+"issue": 3727,
+"date": "28 July 1701",
+"year": 1701,
+"decade": 1700
+},
+{
+"issue": 3857,
+"date": "26 October 1702",
+"year": 1702,
+"decade": 1700
+},
+{
+"issue": 3868,
+"date": "3 December 1702",
+"year": 1702,
+"decade": 1700
+},
+{
+"issue": 4165,
+"date": "8 October 1705",
+"year": 1705,
+"decade": 1700
+},
+{
+"issue": 4167,
+"date": "15 October 1705",
+"year": 1705,
+"decade": 1700
+},
+{
+"issue": 4242,
+"date": "4 July 1706",
+"year": 1706,
+"decade": 1700
+},
+{
+"issue": 4268,
+"date": "3 October 1706",
+"year": 1706,
+"decade": 1700
+},
+{
+"issue": 4531,
+"date": "11 April 1709",
+"year": 1709,
+"decade": 1700
+},
+{
+"issue": 4755,
+"date": "10 October 1710",
+"year": 1710,
+"decade": 1710
+},
+{
+"issue": 4779,
+"date": "5 December 1710",
+"year": 1710,
+"decade": 1710
+},
+{
+"issue": 5086,
+"date": "13 January 1712",
+"year": 1712,
+"decade": 1710
+},
+{
+"issue": 5252,
+"date": "17 August 1714",
+"year": 1714,
+"decade": 1710
+},
+{
+"issue": 5422,
+"date": "3 April 1716",
+"year": 1716,
+"decade": 1710
+},
+{
+"issue": 5621,
+"date": "1 March 1718",
+"year": 1718,
+"decade": 1710
+},
+{
+"issue": 5798,
+"date": "10 November 1719",
+"year": 1719,
+"decade": 1710
+},
+{
+"issue": 5807,
+"date": "12 December 1719",
+"year": 1719,
+"decade": 1710
+},
+{
+"issue": 5972,
+"date": "11 July 1721",
+"year": 1721,
+"decade": 1720
+},
+{
+"issue": 6024,
+"date": "9 January 1722",
+"year": 1722,
+"decade": 1720
+},
+{
+"issue": 6119,
+"date": "8 December 1722",
+"year": 1722,
+"decade": 1720
+},
+{
+"issue": 6185,
+"date": "27 July 1723",
+"year": 1723,
+"decade": 1720
+},
+{
+"issue": 6287,
+"date": "18 July 1724",
+"year": 1724,
+"decade": 1720
+},
+{
+"issue": 6663,
+"date": "6 April 1728",
+"year": 1728,
+"decade": 1720
+},
+{
+"issue": 6667,
+"date": "20 April 1728",
+"year": 1728,
+"decade": 1720
+},
+{
+"issue": 6853,
+"date": "31 January 1729",
+"year": 1729,
+"decade": 1720
+},
+{
+"issue": 6876,
+"date": "21 April 1730",
+"year": 1730,
+"decade": 1730
+},
+{
+"issue": 6997,
+"date": "19 June 1731",
+"year": 1731,
+"decade": 1730
+},
+{
+"issue": 7171,
+"date": "17 February 1732",
+"year": 1732,
+"decade": 1730
+},
+{
+"issue": 7301,
+"date": "25 May 1734",
+"year": 1734,
+"decade": 1730
+},
+{
+"issue": 7407,
+"date": "31 May 1735",
+"year": 1735,
+"decade": 1730
+},
+{
+"issue": 7689,
+"date": "1 April 1738",
+"year": 1738,
+"decade": 1730
+},
+{
+"issue": 7813,
+"date": "9 June 1739",
+"year": 1739,
+"decade": 1730
+},
+{
+"issue": 7845,
+"date": "29 September 1739",
+"year": 1739,
+"decade": 1730
+},
+{
+"issue": 8003,
+"date": "4 April 1741",
+"year": 1741,
+"decade": 1740
+},
+{
+"issue": 8027,
+"date": "27 June 1741",
+"year": 1741,
+"decade": 1740
+},
+{
+"issue": 8270,
+"date": "25 October 1743",
+"year": 1743,
+"decade": 1740
+},
+{
+"issue": 8295,
+"date": "21 January 1743",
+"year": 1743,
+"decade": 1740
+},
+{
+"issue": 8305,
+"date": "25 February 1743",
+"year": 1743,
+"decade": 1740
+},
+{
+"issue": 8379,
+"date": "10 November 1744",
+"year": 1744,
+"decade": 1740
+},
+{
+"issue": 8483,
+"date": "9 November 1745",
+"year": 1745,
+"decade": 1740
+},
+{
+"issue": 8579,
+"date": "11 October 1746",
+"year": 1746,
+"decade": 1740
+},
+{
+"issue": 8960,
+"date": "5 June 1750",
+"year": 1750,
+"decade": 1750
+},
+{
+"issue": 9076,
+"date": "16 July 1751",
+"year": 1751,
+"decade": 1750
+},
+{
+"issue": 9191,
+"date": "8 August 1752",
+"year": 1752,
+"decade": 1750
+},
+{
+"issue": 9222,
+"date": "5 December 1752",
+"year": 1752,
+"decade": 1750
+},
+{
+"issue": 9313,
+"date": "20 October 1753",
+"year": 1753,
+"decade": 1750
+},
+{
+"issue": 9317,
+"date": "3 November 1753",
+"year": 1753,
+"decade": 1750
+},
+{
+"issue": 9385,
+"date": "29 June 1754",
+"year": 1754,
+"decade": 1750
+},
+{
+"issue": 9846,
+"date": "21 November 1758",
+"year": 1758,
+"decade": 1750
+},
+{
+"issue": 10014,
+"date": "1 July 1760",
+"year": 1760,
+"decade": 1760
+},
+{
+"issue": 10455,
+"date": "22 September 1764",
+"year": 1764,
+"decade": 1760
+},
+{
+"issue": 10530,
+"date": "11 June 1765",
+"year": 1765,
+"decade": 1760
+},
+{
+"issue": 10852,
+"date": "19 July 1768",
+"year": 1768,
+"decade": 1760
+},
+{
+"issue": 10853,
+"date": "23 July 1768",
+"year": 1768,
+"decade": 1760
+},
+{
+"issue": 10892,
+"date": "6 December 1768",
+"year": 1768,
+"decade": 1760
+},
+{
+"issue": 10899,
+"date": "31 December 1769",
+"year": 1769,
+"decade": 1760
+},
+{
+"issue": 10975,
+"date": "16 September 1769",
+"year": 1769,
+"decade": 1760
+},
+{
+"issue": 11176,
+"date": "3 September 1771",
+"year": 1771,
+"decade": 1770
+},
+{
+"issue": 11640,
+"date": "13 February 1776",
+"year": 1776,
+"decade": 1770
+},
+{
+"issue": 11760,
+"date": "8 April 1777",
+"year": 1777,
+"decade": 1770
+},
+{
+"issue": 11841,
+"date": "17 January 1778",
+"year": 1778,
+"decade": 1770
+},
+{
+"issue": 11883,
+"date": "13 June 1778",
+"year": 1778,
+"decade": 1770
+},
+{
+"issue": 12000,
+"date": "27 July 1779",
+"year": 1779,
+"decade": 1770
+},
+{
+"issue": 12015,
+"date": "18 September 1779",
+"year": 1779,
+"decade": 1770
+},
+{
+"issue": 12035,
+"date": "27 November 1779",
+"year": 1779,
+"decade": 1770
+},
+{
+"issue": 12054,
+"date": "1 February 1780",
+"year": 1780,
+"decade": 1780
+},
+{
+"issue": 12686,
+"date": "27 September 1785",
+"year": 1785,
+"decade": 1780
+},
+{
+"issue": 12748,
+"date": "2 May 1786",
+"year": 1786,
+"decade": 1780
+},
+{
+"issue": 12769,
+"date": "15 July 1786",
+"year": 1786,
+"decade": 1780
+},
+{
+"issue": 12906,
+"date": "24 July 1787",
+"year": 1787,
+"decade": 1780
+},
+{
+"issue": 12977,
+"date": "29 March 1788",
+"year": 1788,
+"decade": 1780
+},
+{
+"issue": 12997,
+"date": "7 June 1788",
+"year": 1788,
+"decade": 1780
+},
+{
+"issue": 13028,
+"date": "23 September 1788",
+"year": 1788,
+"decade": 1780
+},
+{
+"issue": 13349,
+"date": "6 October 1791",
+"year": 1791,
+"decade": 1790
+},
+{
+"issue": 13815,
+"date": "19 September 1795",
+"year": 1795,
+"decade": 1790
+},
+{
+"issue": 13904,
+"date": "25 June 1796",
+"year": 1796,
+"decade": 1790
+},
+{
+"issue": 15051,
+"date": "18 April 1798",
+"year": 1798,
+"decade": 1790
+},
+{
+"issue": 15083,
+"date": "24 November 1798",
+"year": 1798,
+"decade": 1790
+},
+{
+"issue": 15107,
+"date": "12 February 1799",
+"year": 1799,
+"decade": 1790
+},
+{
+"issue": 15161,
+"date": "20 July 1799",
+"year": 1799,
+"decade": 1790
+},
+{
+"issue": 15195,
+"date": "15 October 1799",
+"year": 1799,
+"decade": 1790
+},
+{
+"issue": 15286,
+"date": "19 August 1800",
+"year": 1800,
+"decade": 1800
+},
+{
+"issue": 15540,
+"date": "11 December 1802",
+"year": 1802,
+"decade": 1800
+},
+{
+"issue": 15632,
+"date": "18 October 1803",
+"year": 1803,
+"decade": 1800
+},
+{
+"issue": 15633,
+"date": "20 October 1803",
+"year": 1803,
+"decade": 1800
+},
+{
+"issue": 15861,
+"date": "9 November 1805",
+"year": 1805,
+"decade": 1800
+},
+{
+"issue": 15932,
+"date": "28 June 1806",
+"year": 1806,
+"decade": 1800
+},
+{
+"issue": 15972,
+"date": "4 November 1806",
+"year": 1806,
+"decade": 1800
+},
+{
+"issue": 16200,
+"date": "12 November 1808",
+"year": 1808,
+"decade": 1800
+},
+{
+"issue": 16500,
+"date": "29 June 1811",
+"year": 1811,
+"decade": 1810
+},
+{
+"issue": 16614,
+"date": "16 June 1812",
+"year": 1812,
+"decade": 1810
+},
+{
+"issue": 16734,
+"date": "1 June 1813",
+"year": 1813,
+"decade": 1810
+},
+{
+"issue": 16784,
+"date": "7 October 1813",
+"year": 1813,
+"decade": 1810
+},
+{
+"issue": 16896,
+"date": "9 May 1814",
+"year": 1814,
+"decade": 1810
+},
+{
+"issue": 16981,
+"date": "4 February 1815",
+"year": 1815,
+"decade": 1810
+},
+{
+"issue": 17010,
+"date": "9 May 1815",
+"year": 1815,
+"decade": 1810
+},
+{
+"issue": 17431,
+"date": "15 December 1818",
+"year": 1818,
+"decade": 1810
+},
+{
+"issue": 17738,
+"date": "18 August 1821",
+"year": 1821,
+"decade": 1820
+},
+{
+"issue": 17744,
+"date": "8 September 1821",
+"year": 1821,
+"decade": 1820
+},
+{
+"issue": 18003,
+"date": "21 February 1824",
+"year": 1824,
+"decade": 1820
+},
+{
+"issue": 18017,
+"date": "10 April 1824",
+"year": 1824,
+"decade": 1820
+},
+{
+"issue": 18038,
+"date": "22 June 1824",
+"year": 1824,
+"decade": 1820
+},
+{
+"issue": 18270,
+"date": "21 July 1826",
+"year": 1826,
+"decade": 1820
+},
+{
+"issue": 18551,
+"date": "17 February 1829",
+"year": 1829,
+"decade": 1820
+},
+{
+"issue": 18616,
+"date": "2 October 1829",
+"year": 1829,
+"decade": 1820
+},
+{
+"issue": 18688,
+"date": "8 June 1830",
+"year": 1830,
+"decade": 1830
+},
+{
+"issue": 18725,
+"date": "10 September 1830",
+"year": 1830,
+"decade": 1830
+},
+{
+"issue": 19020,
+"date": "8 February 1833",
+"year": 1833,
+"decade": 1830
+},
+{
+"issue": 19046,
+"date": "10 May 1833",
+"year": 1833,
+"decade": 1830
+},
+{
+"issue": 19110,
+"date": "13 December 1833",
+"year": 1833,
+"decade": 1830
+},
+{
+"issue": 19524,
+"date": "21 July 1837",
+"year": 1837,
+"decade": 1830
+},
+{
+"issue": 19635,
+"date": "13 July 1838",
+"year": 1838,
+"decade": 1830
+},
+{
+"issue": 19809,
+"date": "31 December 1839",
+"year": 1839,
+"decade": 1830
+},
+{
+"issue": 20285,
+"date": "22 November 1843",
+"year": 1843,
+"decade": 1840
+},
+{
+"issue": 20325,
+"date": "15 March 1844",
+"year": 1844,
+"decade": 1840
+},
+{
+"issue": 20657,
+"date": "6 November 1846",
+"year": 1846,
+"decade": 1840
+},
+{
+"issue": 20662,
+"date": "12 November 1846",
+"year": 1846,
+"decade": 1840
+},
+{
+"issue": 20773,
+"date": "14 September 1847",
+"year": 1847,
+"decade": 1840
+},
+{
+"issue": 20826,
+"date": "15 February 1848",
+"year": 1848,
+"decade": 1840
+},
+{
+"issue": 20922,
+"date": "1 December 1848",
+"year": 1848,
+"decade": 1840
+},
+{
+"issue": 20969,
+"date": "19 April 1849",
+"year": 1849,
+"decade": 1840
+},
+{
+"issue": 21121,
+"date": "26 July 1850",
+"year": 1850,
+"decade": 1850
+},
+{
+"issue": 21554,
+"date": "19 May 1854",
+"year": 1854,
+"decade": 1850
+},
+{
+"issue": 21741,
+"date": "6 July 1855",
+"year": 1855,
+"decade": 1850
+},
+{
+"issue": 21859,
+"date": "11 March 1856",
+"year": 1856,
+"decade": 1850
+},
+{
+"issue": 21879,
+"date": "2 May 1856",
+"year": 1856,
+"decade": 1850
+},
+{
+"issue": 22155,
+"date": "22 June 1858",
+"year": 1858,
+"decade": 1850
+},
+{
+"issue": 22205,
+"date": "30 November 1858",
+"year": 1858,
+"decade": 1850
+},
+{
+"issue": 22292,
+"date": "26 July 1859",
+"year": 1859,
+"decade": 1850
+},
+{
+"issue": 22375,
+"date": "10 April 1860",
+"year": 1860,
+"decade": 1860
+},
+{
+"issue": 22714,
+"date": "6 March 1863",
+"year": 1863,
+"decade": 1860
+},
+{
+"issue": 22980,
+"date": "14 June 1865",
+"year": 1865,
+"decade": 1860
+},
+{
+"issue": 22994,
+"date": "25 July 1865",
+"year": 1865,
+"decade": 1860
+},
+{
+"issue": 23214,
+"date": "1 February 1867",
+"year": 1867,
+"decade": 1860
+},
+{
+"issue": 23363,
+"date": "20 March 1868",
+"year": 1868,
+"decade": 1860
+},
+{
+"issue": 23485,
+"date": "6 April 1869",
+"year": 1869,
+"decade": 1860
+},
+{
+"issue": 23503,
+"date": "2 June 1869",
+"year": 1869,
+"decade": 1860
+},
+{
+"issue": 23771,
+"date": "29 August 1871",
+"year": 1871,
+"decade": 1870
+},
+{
+"issue": 23916,
+"date": "5 November 1872",
+"year": 1872,
+"decade": 1870
+},
+{
+"issue": 23941,
+"date": "24 January 1873",
+"year": 1873,
+"decade": 1870
+},
+{
+"issue": 23984,
+"date": "6 June 1873",
+"year": 1873,
+"decade": 1870
+},
+{
+"issue": 24162,
+"date": "15 December 1874",
+"year": 1874,
+"decade": 1870
+},
+{
+"issue": 24310,
+"date": "31 March 1876",
+"year": 1876,
+"decade": 1870
+},
+{
+"issue": 24367,
+"date": "26 September 1876",
+"year": 1876,
+"decade": 1870
+},
+{
+"issue": 24646,
+"date": "19 November 1878",
+"year": 1878,
+"decade": 1870
+},
+{
+"issue": 24839,
+"date": "29 April 1880",
+"year": 1880,
+"decade": 1880
+},
+{
+"issue": 24887,
+"date": "1 October 1880",
+"year": 1880,
+"decade": 1880
+},
+{
+"issue": 25036,
+"date": "11 November 1881",
+"year": 1881,
+"decade": 1880
+},
+{
+"issue": 25190,
+"date": "19 January 1883",
+"year": 1883,
+"decade": 1880
+},
+{
+"issue": 25412,
+"date": "7 November 1884",
+"year": 1884,
+"decade": 1880
+},
+{
+"issue": 25548,
+"date": "12 January 1886",
+"year": 1886,
+"decade": 1880
+},
+{
+"issue": 25667,
+"date": "25 January 1887",
+"year": 1887,
+"decade": 1880
+},
+{
+"issue": 25819,
+"date": "24 May 1888",
+"year": 1888,
+"decade": 1880
+},
+{
+"issue": 26023,
+"date": "14 February 1890",
+"year": 1890,
+"decade": 1890
+},
+{
+"issue": 26587,
+"date": "8 January 1895",
+"year": 1895,
+"decade": 1890
+},
+{
+"issue": 26621,
+"date": "3 May 1895",
+"year": 1895,
+"decade": 1890
+},
+{
+"issue": 26717,
+"date": "3 March 1896",
+"year": 1896,
+"decade": 1890
+},
+{
+"issue": 26806,
+"date": "25 December 1896",
+"year": 1896,
+"decade": 1890
+},
+{
+"issue": 26856,
+"date": "25 May 1897",
+"year": 1897,
+"decade": 1890
+},
+{
+"issue": 27060,
+"date": "7 March 1899",
+"year": 1899,
+"decade": 1890
+},
+{
+"issue": 27100,
+"date": "18 July 1899",
+"year": 1899,
+"decade": 1890
+},
+{
+"issue": 27170,
+"date": "2 March 1900",
+"year": 1900,
+"decade": 1900
+},
+{
+"issue": 27366,
+"date": "18 October 1901",
+"year": 1901,
+"decade": 1900
+},
+{
+"issue": 27509,
+"date": "26 December 1902",
+"year": 1902,
+"decade": 1900
+},
+{
+"issue": 27737,
+"date": "22 November 1904",
+"year": 1904,
+"decade": 1900
+},
+{
+"issue": 27797,
+"date": "23 May 1905",
+"year": 1905,
+"decade": 1900
+},
+{
+"issue": 27975,
+"date": "11 December 1906",
+"year": 1906,
+"decade": 1900
+},
+{
+"issue": 28050,
+"date": "13 August 1907",
+"year": 1907,
+"decade": 1900
+},
+{
+"issue": 28287,
+"date": "10 September 1909",
+"year": 1909,
+"decade": 1900
+},
+{
+"issue": 28479,
+"date": "24 March 1911",
+"year": 1911,
+"decade": 1910
+},
+{
+"issue": 28683,
+"date": "21 January 1913",
+"year": 1913,
+"decade": 1910
+},
+{
+"issue": 28697,
+"date": "7 March 1913",
+"year": 1913,
+"decade": 1910
+},
+{
+"issue": 28791,
+"date": "9 January 1914",
+"year": 1914,
+"decade": 1910
+},
+{
+"issue": 29127,
+"date": "13 April 1915",
+"year": 1915,
+"decade": 1910
+},
+{
+"issue": 29328,
+"date": "15 October 1915",
+"year": 1915,
+"decade": 1910
+},
+{
+"issue": 31336,
+"date": "13 May 1919",
+"year": 1919,
+"decade": 1910
+},
+{
+"issue": 31522,
+"date": "26 August 1919",
+"year": 1919,
+"decade": 1910
+},
+{
+"issue": 32196,
+"date": "18 January 1921",
+"year": 1921,
+"decade": 1920
+},
+{
+"issue": 32858,
+"date": "31 August 1923",
+"year": 1923,
+"decade": 1920
+},
+{
+"issue": 32868,
+"date": "5 October 1923",
+"year": 1923,
+"decade": 1920
+},
+{
+"issue": 32929,
+"date": "22 April 1924",
+"year": 1924,
+"decade": 1920
+},
+{
+"issue": 32934,
+"date": "9 May 1924",
+"year": 1924,
+"decade": 1920
+},
+{
+"issue": 33033,
+"date": "27 March 1925",
+"year": 1925,
+"decade": 1920
+},
+{
+"issue": 33081,
+"date": "4 September 1925",
+"year": 1925,
+"decade": 1920
+},
+{
+"issue": 33488,
+"date": "23 April 1929",
+"year": 1929,
+"decade": 1920
+},
+{
+"issue": 33602,
+"date": "2 May 1930",
+"year": 1930,
+"decade": 1930
+},
+{
+"issue": 33621,
+"date": "1 July 1930",
+"year": 1930,
+"decade": 1930
+},
+{
+"issue": 33704,
+"date": "3 April 1931",
+"year": 1931,
+"decade": 1930
+},
+{
+"issue": 33710,
+"date": "24 April 1931",
+"year": 1931,
+"decade": 1930
+},
+{
+"issue": 33754,
+"date": "18 September 1931",
+"year": 1931,
+"decade": 1930
+},
+{
+"issue": 34074,
+"date": "31 July 1934",
+"year": 1934,
+"decade": 1930
+},
+{
+"issue": 34295,
+"date": "19 June 1936",
+"year": 1936,
+"decade": 1930
+},
+{
+"issue": 34653,
+"date": "11 August 1939",
+"year": 1939,
+"decade": 1930
+},
+{
+"issue": 34824,
+"date": "5 April 1940",
+"year": 1940,
+"decade": 1940
+},
+{
+"issue": 35283,
+"date": "23 September 1941",
+"year": 1941,
+"decade": 1940
+},
+{
+"issue": 35707,
+"date": "15 September 1942",
+"year": 1942,
+"decade": 1940
+},
+{
+"issue": 35892,
+"date": "5 February 1943",
+"year": 1943,
+"decade": 1940
+},
+{
+"issue": 37193,
+"date": "24 July 1945",
+"year": 1945,
+"decade": 1940
+},
+{
+"issue": 38262,
+"date": "16 April 1948",
+"year": 1948,
+"decade": 1940
+},
+{
+"issue": 38283,
+"date": "7 May 1948",
+"year": 1948,
+"decade": 1940
+},
+{
+"issue": 38311,
+"date": "4 June 1948",
+"year": 1948,
+"decade": 1940
+},
+{
+"issue": 38979,
+"date": "28 July 1950",
+"year": 1950,
+"decade": 1950
+},
+{
+"issue": 39307,
+"date": "10 August 1951",
+"year": 1951,
+"decade": 1950
+},
+{
+"issue": 39540,
+"date": "13 May 1952",
+"year": 1952,
+"decade": 1950
+},
+{
+"issue": 39643,
+"date": "12 September 1952",
+"year": 1952,
+"decade": 1950
+},
+{
+"issue": 39714,
+"date": "9 December 1952",
+"year": 1952,
+"decade": 1950
+},
+{
+"issue": 39743,
+"date": "2 January 1953",
+"year": 1953,
+"decade": 1950
+},
+{
+"issue": 41032,
+"date": "26 March 1957",
+"year": 1957,
+"decade": 1950
+},
+{
+"issue": 41219,
+"date": "5 November 1957",
+"year": 1957,
+"decade": 1950
+},
+{
+"issue": 41951,
+"date": "19 February 1960",
+"year": 1960,
+"decade": 1960
+},
+{
+"issue": 42039,
+"date": "20 May 1960",
+"year": 1960,
+"decade": 1960
+},
+{
+"issue": 42087,
+"date": "8 July 1960",
+"year": 1960,
+"decade": 1960
+},
+{
+"issue": 42097,
+"date": "19 July 1960",
+"year": 1960,
+"decade": 1960
+},
+{
+"issue": 42133,
+"date": "2 September 1960",
+"year": 1960,
+"decade": 1960
+},
+{
+"issue": 42153,
+"date": "27 September 1960",
+"year": 1960,
+"decade": 1960
+},
+{
+"issue": 42174,
+"date": "21 October 1960",
+"year": 1960,
+"decade": 1960
+},
+{
+"issue": 42207,
+"date": "29 November 1960",
+"year": 1960,
+"decade": 1960
+}
+]

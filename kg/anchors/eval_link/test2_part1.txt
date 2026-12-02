@@ -1,0 +1,1816 @@
+########## RECORD 37768-13798#0
+GAZETTE: John Noble Kennedy | title: Major-General Sir | postnominals: K.B.E., C.B., M.C. | prior post: None
+  office: Governor and Commander-in-Chief | territory: Southern Rhodesia | date: 1946-10-22
+  text: Major-General Sir John Noble Kennedy, K.B.E., C.B., M.C., to be Governor and Commander-in-Chief of the Colony of Southern Rhodesia.
+CANDIDATES (2 found, 2 shown):
+  [A] JOHN SINCLAIR KENNEDY | born 1891 | Colonial Office List editions 1937-1937
+        1935: director irrigation [Ceylon]
+  [B] John Reid KENNEDY | born 1910 | Colonial Office List editions 1951-1962
+        1939: military service, maj.
+        1946: senior lands officer [Palestine]
+        1947: customs of state domain [Palestine]
+        1948: assistant land officer [Tanganyika Territory]
+        1948: custodian, state domain [Palestine]
+        1953: admin.gen.
+
+########## RECORD 25707-2918#0
+GAZETTE: William Taylor | title: Surgeon-Major | postnominals: M.D. | prior post: None
+  office: Surgeon to His Excellency the Commander-in-Chief | territory: India | date: 1887-06-07
+  text: Surgeon-Major William Taylor, M.D., has been seconded on appointment as Surgeon to His Excellency the Commander-in-Chief in India. Dated 26th December, 1885
+CANDIDATES (2 found, 2 shown):
+  [A] W. F. TAYLOR | born None | Colonial Office List editions 1883-1886
+        1882: Chief collector of customs [Cyprus]
+  [B] W. T. TAYLOR | born 1848 | Colonial Office List editions 1888-1931
+        1879: collector of customs and excise [Cyprus]
+        1879: collr. of customs and excise [Cyprus]
+        1882: chief collector of customs [Cyprus]
+        1883: acting commissioner [Cyprus]
+        1883: acting commissioner [Cyprus]
+        1883: acting recvr.-gen. [Cyprus]
+        1885: acting commissioner [Cyprus]
+        1885: acting commissioner [Cyprus]
+        1887: acting recvr.-gen. [Cyprus]
+        1891: recvr.-gen. and chief collector of customs and excise [Cyprus]
+        1895: acting colonial secretary [Ceylon]
+        1895: audr.-gen. [Ceylon]
+        1896: acting colonial secretary [Ceylon]
+        1899: acting colonial secretary [Ceylon]
+        1900: acting colonial secretary [Ceylon]
+        1901: colonial secretary [Straits Settlements]
+        1903: admntl. government of S. S. [Straits Settlements]
+        1904: acting res.-gen. [Federated Malay States]
+        1905: confirmed [Federated Malay States]
+        1910: in charge of F.M.S. development agency [United Kingdom (metropole)]
+        1910: ret. [Federated Malay States]
+        1912: member
+
+########## RECORD 26714-14624#0
+GAZETTE: Ralph Sillery Benson | title: Mr. | postnominals: None | prior post: of the Indian Civil Service, Barrister-at-Law
+  office: Judge of the High Court of Judicature | territory: Madras | date: 1896-02-13
+  text: Mr. Ralph Sillery Benson, of the Indian Civil Service, Barrister-at-Law, to be a Judge of the High Court of Judicature at Madras, in the place of Mr. Francis Brandt, retired.
+CANDIDATES (2 found, 2 shown):
+  [A] RALPH SILLERY BENSON | born None | India Office List editions 1889-1889
+        ?: officer for the settlement of lands [Indian Empire (British Raj)]
+        1873: assistant colonial secretary [Madras Presidency]
+        1873: assistant collector and magistrate [Indian Empire (British Raj)]
+        1876: acting head assistant collector and magistrate [Indian Empire (British Raj)]
+        1878: acting assistant commissioner [Indian Empire (British Raj)]
+        1878: acting collector and magistrate [Indian Empire (British Raj)]
+        1882: head assistant to the collector and magistrate [Madras Presidency]
+        1882: secretary to the local self-government committee [Madras Presidency]
+        1883: forest settlement officer [Madras Presidency]
+        1883: secretary to the committee for drafting new municipal and local board bills [Madras Presidency]
+        1885: acting registrar, high court [Madras Presidency]
+        1885: acting under-secretary to government [Madras Presidency]
+        1887: acting secretary to the commissioners of land revenue [Madras Presidency]
+        1887: acting under-secretary to government [Madras Presidency]
+        1888: acting district and sessions judge [Madras Presidency]
+        1888: sub-collector and joint magistrate [Madras Presidency]
+  [B] RALPH SILLERY BENSON | born None | India Office List editions 1886-1920
+        ?: acting assistant commissioner [Indian Empire (British Raj)]
+        ?: acting collector and magistrate [Indian Empire (British Raj)]
+        ?: acting commissioner [Indian Empire (British Raj)]
+        ?: officer for the settlement of lands in the Nilgiri districts [Indian Empire (British Raj)]
+        1873: assistant collector and magistrate [Indian Empire (British Raj)]
+        1873: assistant collector and magistrate [Madras Presidency]
+        1876: acting head assistant collector and magistrate of Cuddapah [Indian Empire (British Raj)]
+        1878: acting assistant commissioner [Indian Empire (British Raj)]
+        1878: acting collector and magistrate [Indian Empire (British Raj)]
+        1881: specially appointed officer for the settlement of lands in the Nilgiri districts [Indian Empire (British Raj)]
+        1882: head assistant to the collector and magistrate [Madras Presidency]
+        1882: head assistant [Madras Presidency]
+        1882: secretary to the local self-government committee [Madras Presidency]
+        1882: secretary to the local self-govt. committee [Madras Presidency]
+        1883: forest settlement officer [Madras Presidency]
+        1883: forest settlement officer [Madras Presidency]
+        1883: secretary to the committee for drafting new municipal and local board bills [Madras Presidency]
+        1885: acting registrar, high court [Madras Presidency]
+        1885: acting under secretary to government in the chief secretary's department [Madras Presidency]
+        1885: acting under secretary to govt. [Madras Presidency]
+        1887: acting secretary to the commissioners of land revenue [Madras Presidency]
+        1887: acting secretary to the commrs. of land rev. [Madras Presidency]
+        1887: acting under-secretary to government in the chief secretary's department [Madras Presidency]
+        1887: acting under secretary to govt. [Madras Presidency]
+        1887: secretary to commissioner of salt and abkari [Madras Presidency]
+        1887: sub-collr. and joint magistrate [Madras Presidency]
+        1888: sub-collector and joint magistrate and acting district and sessions judge [Madras Presidency]
+        1889: district and sessions judge [Madras Presidency]
+        1889: district and sessions judge [Madras Presidency]
+        1895: collector and magistrate [Madras Presidency]
+
+########## RECORD 33189-50811#1
+GAZETTE: Harold Kenworthy | title: Major | postnominals: O.B.E. | prior post: Superintendent of Public Works
+  office: Official Member of the Legislative Council | territory: Seychelles | date: 1926-08-03
+  text: Major Harold Kenworthy, O.B.E. (Superintendent of Public Works), to be a Member of the Executive Council and an Official Member of the Legislative Council of the Colony of Seychelles.
+CANDIDATES (1 found, 1 shown):
+  [A] H. KENWORTHY | born 1873 | Colonial Office List editions 1922-1932
+        ?: C.R.E. [Ontario]
+        ?: lent to Italian Genio Marina for anti-malarial reclamation and drainage [Ontario]
+        ?: tech. adviser, disposal board [Ontario]
+        1915: service in France, Belgium and Italy
+        1921: superintendent, public works department [Seychelles]
+
+########## RECORD 34122-6892#0
+GAZETTE: Herbert Ralph Hone | title: None | postnominals: Esq., M.C. | prior post: Attorney General
+  office: of His Majesty's Counsel | territory: Gibraltar | date: 1934-12-29
+  text: Herbert Ralph Hone, Esq., M.C. (Attorney General), to be of His Majesty's Counsel for Gibraltar
+CANDIDATES (1 found, 1 shown):
+  [A] (Herbert) Ralph HONE | born 1896 | Colonial Office List editions 1930-1963
+        ?: acting chief justice
+        ?: Governor and Commander-in-Chief
+        ?: ret.
+        ?: went S. Eastern Circuit
+        1915: attd. H.Q. 60th Divn.
+        1915: attd. H.Q. 60th Divn.
+        1915: military service (capt.)
+        1915: enlisted
+        1915: enlisted, Inns of Court O.T.C.
+        1915: 2nd lieut.
+        1915: 2nd lieut., 18th Lond. regiment
+        1916: adjt. 1/18 Lond. regiment
+        1916: adjt. 1/18 Lond. regiment
+        1916: lieut.
+        1916: lieut.
+        1916: served twice B.E.F., France
+        1918: appointment minister of munitions
+        1918: capt.
+        1918: capt.
+        1920: assistant treasurer [Uganda]
+        1920: assistant treasurer [Uganda]
+        1922: capt. R. of O. (T.A.)
+        1922: capt. R. of O. (T.A.)
+        1923: called to bar, Middle Temple, prac. S.E. circ.
+        1923: prac. S.E. circ.
+        1924: called to bar, Middle Temple
+        1925: official recr. in bankcy. and regisr., H.B.M.'s high court [Zanzibar]
+        1925: regisr., high court [Zanzibar]
+        1926: acting res. magistrate [Zanzibar]
+        1928: res. magistrate [Zanzibar]
+
+########## RECORD 34507-11849#0
+GAZETTE: William Fairley | title: None | postnominals: Esq. | prior post: Chief Engineer, Public Works Department)
+  office: Nominated Official Member of the Legislative Council | territory: Northern Rhodesia | date: 1938-04-28
+  text: the appointments of Harold Francis Cartmel-Robinson, Esq., O.B.E. (Provincial Commissioner), William Fairley, Esq. (Chief Engineer), Public Works Department), Lieutenant-Colonel William Alfred Dimoline, M.C. (Commandant of the Northern Rhodesia Regiment) and William Allan, Esq. (Acting Director of Agriculture) to be Nominated Official Members of the Legislative Council of Northern Rhodesia. UNEMPLOYMENT INSURANCE ACTS, 1935-1936
+CANDIDATES (1 found, 1 shown):
+  [A] WILLIAM FAIRLEY | born 1891 | Colonial Office List editions 1925-1956
+        1914: 6th battalion E. Surrey regiment
+        1917: 1st K.A.R.
+        1919: assistant engineer, public works department [Kenya, Colony & Protectorate of]
+        1919: assistant engineer, public works department [Kenya, Colony & Protectorate of]
+        1920: acting executive engineer [Kenya, Colony & Protectorate of]
+        1922: executive engineer, public works department [Zanzibar]
+        1922: district engineer [Zanzibar]
+        1923: acting assistant D.P.W. [Zanzibar]
+        1924: acting assistant D.P.W. [Zanzibar]
+        1925: executive engineer, public works department [Kenya, Colony & Protectorate of]
+        1925: executive engineer [Kenya, Colony & Protectorate of]
+        1935: chief engineer, public works department [Northern Rhodesia]
+        1935: chief engineer [Northern Rhodesia]
+        1936: M.L.C. [Northern Rhodesia]
+        1941: D.P.W. [Tanganyika Territory]
+        1945: military service
+        1946: D.P.W. [Federated Malay States]
+        1948: senior temporary tech. officer
+        1949: deputy chief civil engineer
+        1955: chief civil engineer
+
+########## RECORD 26489-5447#0
+GAZETTE: Frederick Cardew | title: Colonel | postnominals: None | prior post: None
+  office: administer temporarily | territory: Sierra Leone | date: 1894-02-24
+  text: Colonel Frederick Cardew to administer temporarily the Government of the Colony of Sierra Leone.
+CANDIDATES (1 found, 1 shown):
+  [A] FRED. CARDEW | born 1839 | Colonial Office List editions 1896-1922
+        ?: resident magistrate [Zululand]
+        ?: res. magistrate [Zululand]
+        1863: engaged in N.W. Frontier of India campaign [Punjab Province]
+        1879: D.A.Q.M.G.
+        1879: engaged in Zulu and Transvaal campaigns
+        1882: assistant military secretary
+        1884: sub-comsnr. [Zululand]
+        1890: A.A.G.
+        1890: res. commissioner [Zululand]
+        1894: Gov. [Sierra Leone Colony and Protectorate]
+        1894: governor [Sierra Leone Colony and Protectorate]
+
+########## RECORD 33596-13711#0
+GAZETTE: Thomas William Savile Garraway | title: None | postnominals: Esq. | prior post: Police Magistrate, Southern District, Grenada
+  office: Chief Justice | territory: Saint Lucia | date: 11 April 1930
+  text: Thomas William Savile Garraway, Esq. (Police Magistrate, Southern District, Grenada), to be Chief Justice of Saint Lucia.
+CANDIDATES (1 found, 1 shown):
+  [A] THOMAS WILLIAM SAVILLE GARRAWAY | born None | Colonial Office List editions 1930-1934
+        ?: acting attorney-general [St. Vincent Colony]
+        ?: acting chief justice [Grenada Colony]
+        1916: magistrate [St. Vincent Colony]
+        1918: acting chief of police and superintendent, prisons [St. Vincent Colony]
+        1919: chairman, education commission [St. Vincent Colony]
+        1920: magistrate [Grenada Colony]
+        1922: magistrate [Grenada Colony]
+        1926: acting attorney-general [Grenada Colony]
+        1927: magistrate [Grenada Colony]
+        1930: acting chief justice [Saint Lucia Colony]
+        1930: chief justice and magistrate [Saint Lucia Colony]
+
+########## RECORD 34889-50627#0
+GAZETTE: Alexander Cameron Badenoch | title: None | postnominals: Esq., C.S.I., C.I.E. | prior post: Indian Civil Service
+  office: Auditor- General | territory: India | date: 1940-06-24
+  text: Alexander Cameron Badenoch, Esq., C.S.I., C.I.E., Indian Civil Service, to be Auditor- General of India upon the retirement of Sir Ernest Burdon, K.C.I.E., C.S.I. NATIONAL HEALTH INSURANCE ACT, 1936.
+CANDIDATES (1 found, 1 shown):
+  [A] ALEXANDER CAMERON BADENOCH | born 1889 | India Office List editions 1914-1947
+        1912: assistant commissioner [Punjab Province]
+        1917: secretary, municipal commee. [Indian Empire (British Raj)]
+        1918: confirmed
+        1918: officiating under-sec. to govt., financial department
+        1918: officiating under-sec. to govt., financial department [Punjab Province]
+        1918: spl. duty
+        1919: deputy acctnt.-gen. [Punjab Province]
+        1919: officiating acct.-genl. [Central Provinces]
+        1919: officiating acctnt.-gen.
+        1923: officiating acct.-genl. [Indian Empire (British Raj)]
+        1926: acct.-genl., post and tels. [Indian Empire (British Raj)]
+        1926: acct.-genl., post and tels. [Indian Empire (British Raj)]
+        1928: acct.-genl., central revenues [Indian Empire (British Raj)]
+        1929: officiating director of comml. audit [Indian Empire (British Raj)]
+        1930: director, railway audit [Indian Empire (British Raj)]
+        1931: officiating deputy auditor-genl. in India [Indian Empire (British Raj)]
+        1932: confirmed [Indian Empire (British Raj)]
+        1933: officiating deputy auditor-genl. in India [Indian Empire (British Raj)]
+        1935: officiating auditor-genl. in India [Indian Empire (British Raj)]
+        1938: aud. general in India (subst.) [Indian Empire (British Raj)]
+        1938: deputy auditor general in India [Indian Empire (British Raj)]
+        1940: auditor general of India [Indian Empire (British Raj)]
+
+########## RECORD 33993-27010#0
+GAZETTE: Ralph Gregory Collins | title: None | postnominals: Esq. | prior post: None
+  office: Unofficial Member of the Executive Council | territory: Bahama Islands | date: 7 November 1933
+  text: Ralph Gregory Collins, Esq., to be an Unofficial Member of the Executive Council of the Bahama Islands. TRADE BOARDS ACTS, 1909 AND 1918
+CANDIDATES (4 found, 4 shown):
+  [A] ROBERT JOSEPH COLLINS | born None | Colonial Office List editions 1908-1922
+        1865: clerk, militia office [New Zealand]
+        1865: sub-storekeeper [New Zealand]
+        1871: sub-storekeeper, public works department [New Zealand]
+        1877: store audit [New Zealand]
+        1878: clerk in treasury [New Zealand]
+        1879: executive officer, N.Z. rifle assoc. [New Zealand]
+        1879: 1st clerk, treasury [New Zealand]
+        1885: clerk in-charge [New Zealand]
+        1885: clk.-in-charge [New Zealand]
+        1886: stat. officer, ditto [New Zealand]
+        1886: stat. officer, N.Z. rifle assoc. [New Zealand]
+        1890: accountant to treasury [New Zealand]
+        1902: lieut.-col., N.Z. militia [New Zealand]
+        1903: assistant secretary [New Zealand]
+        1904: chief executive officer, N.Z. rifle assoc. [New Zealand]
+        1904: commdt., N.Z. Bisley rifle team [New Zealand]
+        1904: J.P. [New Zealand]
+        1906: finance member, N.Z. council of defence [New Zealand]
+        1906: secretary to treasury, paymaster-gen. and recrr.-gen. [New Zealand]
+        1906: recr.-gen. [New Zealand]
+        1907: colonel [New Zealand]
+        1910: contr. and audr.-gen. for N.Z. [New Zealand]
+        1911: honorary A.D.C. to governor [New Zealand]
+  [B] ROBT. HENRY MUIRHEAD COLLINS | born 1852 | Colonial Office List editions 1898-1927
+        ?: late official secretary in Great Britain for the C. of A. [United Kingdom (metropole)]
+        ?: retired lieut. R.N.
+        ?: served on Channel and Australian stations
+        1866: entered R.N.
+        1868: served in flying squadrons
+        1872: sub-lieut.
+        1876: lieut.
+        1878: appointed to Victorian naval forces [Victoria (Colony)]
+        1884: comdr. Victorian naval forces [Victoria (Colony)]
+        1888: secretary for defence for Victoria [Victoria (Colony)]
+        1901: secretary to department of defence, Commonwealth of Aust. [Commonwealth of Australia]
+  [C] Reginald Leonard COLLINS | born 1922 | Colonial Office List editions 1951-1951
+        1940: cadet examination officer
+        1943: junior examination officer
+        1947: examination officer
+        1949: collector
+  [D] R. L. COLLINS | born 1922 | Colonial Office List editions 1957-1964
+        1940: examination officer cadet
+        1947: examination officer
+        1949: collector, customs
+        1955: senior collector
+        1957: principal collector
+        1962: regl. commissioner
+
+########## RECORD 30759-4059#0
+GAZETTE: William Henry Manning | title: Brigadier-General Sir | postnominals: K.C.M.G., K.B.E., C.B. | prior post: None
+  office: Governor and Commander-in-Chief | territory: Ceylon | date: 1918-06-20
+  text: Brigadier-General Sir William Henry Manning, K.C.M.G., K.B.E., C.B., to be Governor and Commander-in-Chief of the Island of Ceylon and its Dependencies.
+CANDIDATES (2 found, 2 shown):
+  [A] WM. HENRY MANNING | born 1863 | Colonial Office List editions 1908-1931
+        ?: 2nd Burmese war
+        ?: raised, and comdd. C. Africa regiment
+        ?: Somaliland campaign [British Somaliland]
+        1886: lieut., 2nd battalion, S. Wales Bord., 24th Foot
+        1888: joined Indian army
+        1891: Samana and Hazara expedns., N.W. frontier of India [Punjab Province]
+        1891: 51st Sikhs, frontier force
+        1893: C. Africa
+        1894: C. Africa and Rhodesia
+        1897: deputy commissioner and cons.-gen. for B.C. Africa [British Central Africa Protectorate]
+        1897: capt.
+        1898: brevet-major
+        1899: brevet-lieut.-col.
+        1900: acted as commissioner and cons.-gen. [British Central Africa Protectorate]
+        1901: inspr.-gen., K.A.R.
+        1902: comdd. Somaliland field force [British Somaliland]
+        1903: comdd. 1st brig., Somaliland field force [British Somaliland]
+        1904: brevet-col.
+        1907: acting governor of Nyassaland protectorate [Nyasaland]
+        1910: governor Nyassaland protectorate [Nyasaland]
+        1910: governor, Somaliland protectorate [British Somaliland]
+        1913: governor, Jamaica [Jamaica]
+        1918: assumed government [Ceylon]
+        1918: governor, Ceylon [Ceylon]
+  [B] WILLIAM MANNING | born 1892 | Colonial Office List editions 1929-1940
+        1914: on active service
+        1919: inspector, police [Zanzibar]
+        1924: superintendent [Zanzibar]
+        1925: acting deputy commissioner [Zanzibar]
+
+########## RECORD 40170-5558#0
+GAZETTE: Charles Edward Cousins | title: None | postnominals: Esq. | prior post: None
+  office: Nominated Official Member of the Legislative Council | territory: Northern Rhodesia | date: 11 May 1954
+  text: Charles Edward Cousins, Esq., to be a Nominated Official Member of the Legislative Council of Northern Rhodesia.
+CANDIDATES (1 found, 1 shown):
+  [A] C. E. COUSINS | born 1906 | Colonial Office List editions 1948-1963
+        ?: H.M. inspector, factories, H.O.
+        1936: M. of L. and N.S.
+        1942: inspector labr. [Palestine]
+        1945: chief inspector [Palestine]
+        1947: deputy director [Palestine]
+        1948: commissioner, labr. and mines [Northern Rhodesia]
+        1948: labr. commissioner [Northern Rhodesia]
+        1954: labr. commissioner [Northern Rhodesia]
+        1959: permanent secretary, labr. and mines [Northern Rhodesia]
+        1962: minister, labr. and mines, M.E.C. [Northern Rhodesia]
+
+########## RECORD 41372-16671#0
+GAZETTE: Charles Frederic Keightley | title: General Sir | postnominals: G.C.B., G.B.E., D.S.O. | prior post: None
+  office: Governor and Commander-in-Chief of the City and Garrison | territory: Gibraltar | date: 25 April 1958
+  text: General Sir Charles Frederic Keightley, G.C.B., G.B.E., D.S.O., to be Governor and Commander-in-Chief of the City and Garrison of Gibraltar with effect from the 21st May 1958.
+CANDIDATES (1 found, 1 shown):
+  [A] Charles KEIGHTLEY | born 1901 | Colonial Office List editions 1958-1964
+        1921: comsnd. 5th Dragoon Guards
+        1921: military service
+        1946: D.M.T., W.O.
+        1948: c.in-c., B.A.O.R.
+        1948: military secretary, S. of S.
+        1951: F.A.R.E.L.F.
+        1953: A.D.C. general to H.M.
+        1953: M.E.L.F.
+        1958: governor and c.-in-c., (desig.) Gib. [Gibraltar]
+
+########## RECORD 21920-21987#3
+GAZETTE: Lewis Morris Wilkins | title: None | postnominals: Esq. | prior post: None
+  office: Puisne Judge of the Supreme Court, William A. Henry, Esq., to be Provincial Secretary | territory: Nova Scotia | date: 1856-09-05
+  text: Lewis Morris Wilkins, Esq., to be a Puisne Judge of the Supreme Court, William A. Henry, Esq., to be Provincial Secretary
+CANDIDATES (1 found, 1 shown):
+  [A] L. M. WILKINS | born None | Colonial Office List editions 1867-1878
+        ?: One of the puisne judges [Nova Scotia (Province)]
+
+########## RECORD 28841-73192#0
+GAZETTE: William Russell | title: None | postnominals: Esq., M.A., LL.M., Barrister-at-Law | prior post: None
+  office: of His Majesty's Counsel | territory: Southern Rhodesia | date: 1914-06-18
+  text: William Russell, Esq., M.A., LL.M., Barrister-at-Law, to be of His Majesty's Counsel in Southern Rhodesia.
+CANDIDATES (10 found, 10 shown):
+  [A] WESTERN F. RUSSELL | born None | Colonial Office List editions 1888-1900
+        1886: professor of mathematics [Mauritius]
+  [B] WILLIAM RUSSELL | born 1838 | Colonial Office List editions 1914-1914
+        1875: member H. of R. [New Zealand]
+        1884: postmr.-gen. [New Zealand]
+        1889: colonial secretary, minister of defence and minister of justice [New Zealand]
+        1890: represented New Zealand at Federation conference [Victoria (Colony)]
+        1891: represented New Zealand at Australasian National Convention [New South Wales]
+        1913: M.L.C. [New Zealand]
+  [C] WESTERN FRANCOIS RUSSELL | born None | Colonial Office List editions 1905-1920
+        1894: acting senior prof. [Mauritius]
+        1901: acting senior prof. [Mauritius]
+        1902: acting rector [Mauritius]
+        1903: acting senior prof. [Mauritius]
+        1904: acting assistant colonial secretary [Mauritius]
+        1909: acting rector [Mauritius]
+        1912: rector [Mauritius]
+  [D] WILLIAM EAST RUSSELL | born None | Colonial Office List editions 1911-1925
+        1891: joined Fiji police [Fiji]
+        1897: inspector of imigrts. [Fiji]
+        1901: J.P. [Fiji]
+        1902: acting commissioner, Colo N. and E.
+        1902: stipendiary magistrate [Fiji]
+        1904: acting stipendiary magistrate [Fiji]
+        1905: acting commissioner, Colo N. and E.
+        1905: acting stipendiary magistrate
+        1908: assistant commissioner and stipendiary magistrate
+        1910: commissioner and stipendiary magistrate
+        1910: commissioner and stipendiary magistrate
+        1915: 1st grade district commissioner
+  [E] WILLIAM RUSSELL | born 1888 | Colonial Office List editions 1933-1940
+        1913: Union of S. Africa mental hosp. service
+        1932: commissioner, mental hygiene
+  [F] WILLIAM ALISON RUSSELL | born 1875 | Colonial Office List editions 1910-1948
+        1906: attorney-general [Uganda]
+        1906: Crown advoc., public proscr., admstr.-gen., principal registrar of docmts., registrar of companies [Uganda]
+        1909: acting chief secretary to government [Uganda]
+        1909: Crown advoc. and public proscr. [Uganda]
+        1910: acting chief secretary to government [Uganda]
+        1910: acting chief secretary [Uganda]
+        1910: Crown advoc. and public proscr. [Uganda]
+        1911: Crown advoc. and public proscr. [Uganda]
+        1912: attorney-general [Cyprus]
+        1912: King's advoc. [Cyprus]
+        1912: member of executive and legislative couns. [Cyprus]
+        1913: joint commissioner under Reprint of Statutes Law [Cyprus]
+        1924: chief justice [Tanganyika Territory]
+        1924: chief justice [Tanganyika Territory]
+        1934: legal adv. [Malta]
+        1934: legal advr. to government of Malta [Malta]
+        1934: reptd. on language and procedure of law courts [Malta]
+        1935: chairman, commission of inquiry into disturbances
+        1935: chairman, committee of enquiry into disturbances in copper belt [Northern Rhodesia]
+        1938: member, Pal. Part. comtee
+        1941: minister of Inf. (Comm. Relations) [Tanganyika Territory]
+        1942: chairman, commission of enquiry [Bahamas Colony]
+        1943: assistant legislative adv.
+        1945: chairman, commission of enquiry
+  [G] WILLIAM HAYWORTH RUSSELL | born 1894 | Colonial Office List editions 1929-1940
+        1915: clerk
+        1920: dt. treasury [Swaziland]
+        1922: assistant accountant and assistant collector of tax [Swaziland]
+        1928: accountant [Swaziland]
+        1930: acting finan. secretary [Swaziland]
+        1933: finan. secretary [Bechuanaland Protectorate]
+  [H] Wilfred Joseph RUSSELL | born 1891 | Colonial Office List editions 1950-1951
+        1916: military service
+        1916: permanent way inspector
+        1919: senior permanent way inspector
+        1945: class of works
+        1947: assistant engineer
+  [I] W. J. RUSSELL | born None | Colonial Office List editions 1931-1937
+        1914: assistant inspector, mines [Colony and Protectorate of Nigeria]
+        1919: inspector, mines [Colony and Protectorate of Nigeria]
+        1919: temporary [Colony and Protectorate of Nigeria]
+        1923: acting deputy chief inspector [Colony and Protectorate of Nigeria]
+        1925: acting deputy chief inspector [Colony and Protectorate of Nigeria]
+        1926: acting deputy chief inspector [Colony and Protectorate of Nigeria]
+        1928: acting deputy chief inspector [Colony and Protectorate of Nigeria]
+        1929: deputy chief inspector, mines [Colony and Protectorate of Nigeria]
+        1930: acting chief inspector, mines [Colony and Protectorate of Nigeria]
+        1934: chief inspector, mines [Colony and Protectorate of Nigeria]
+  [J] WILLIAM KELSON RUSSELL | born None | India Office List editions 1915-1937
+        1896: assistant engineer, state railways
+        1906: executive engineer
+        1913: junior govt. inspector and superintendent of local manufactures [Bombay Presidency (Company)]
+        1914: deputy assistant director of railway transport
+        1915: assistant director of railway transport
+        1921: suptg. engineer
+
+########## RECORD 24348-99407#0
+GAZETTE: William Henry Macleod Read | title: None | postnominals: None | prior post: None
+  office: Member of the Legislative Council | territory: Straits Settlements | date: 1876-07-24
+  text: William Henry Macleod Read and William Adamson, Esqrs., to be Members of the Legislative Council of the Straits Settlements.
+CANDIDATES (1 found, 1 shown):
+  [A] WILLIAM HENRY MACLEOD READ | born None | Colonial Office List editions 1888-1909
+        1867: Member of legislative council [Straits Settlements]
+        1867: M.L.C. [Straits Settlements]
+
+########## RECORD 28687-3772#0
+GAZETTE: Edwin Richard Hallifax | title: None | postnominals: Esq. | prior post: None
+  office: Member of the Executive Council | territory: Hong Kong | date: 1913-02-01
+  text: Edwin Richard Hallifax, Esq., to be a Member of the Executive Council and an Official Member of the Legislative Council of the Colony of Hong Kong for so long as he shall hold the office of Registrar-General of that Colony.
+CANDIDATES (1 found, 1 shown):
+  [A] EDWIN RICHARD HALLIFAX | born None | Colonial Office List editions 1905-1933
+        1897: cadet [Hong Kong]
+        1899: acting police magistrate [Hong Kong]
+        1899: police magistrate [Hong Kong]
+        1900: assistant superintendent of police
+        1900: J.P. [Hong Kong]
+        1900: passed cadet [Hong Kong]
+        1900: police magistrate
+        1902: acted as deputy superintendent of police, assistant superintendent of fire brigade, capt. superintendent of police, etc. [Hong Kong]
+        1902: acting registr.-gen. [Hong Kong]
+        1905: seconded as Transvaal immigr. agent [China]
+        1905: Transvaal emigrn. agent at Chinwangtao [China]
+        1906: Transvaal emigrn. agent [China]
+        1907: acted as assistant land officer
+        1907: district officer
+        1908: acted as assistant land officer
+        1909: acting 1st police magistrate [Hong Kong]
+        1911: acting assistant superintendent of fire brig. [Hong Kong]
+        1911: acting deputy superintendent of police [Hong Kong]
+        1911: acting registr.-gen. [Hong Kong]
+        1911: M.L.C. [Hong Kong]
+        1912: M.E.C. [Hong Kong]
+        1912: M.E.C.
+        1912: registr.-gen. [Hong Kong]
+        1912: registr.-gen.
+        1913: secretary for Chinese affairs [Hong Kong]
+        1913: secretary for Chinese affairs
+        1914: priv. secretary to governor [Hong Kong]
+        1914: priv. secretary to governor
+        1924: commissioner, Hong Kong secretary, Br. Empire Exhibn. [Hong Kong]
+        1926: acting colonial secretary [Hong Kong]
+
+########## RECORD 37984-13530#0
+GAZETTE: Thomas Megarry | title: None | postnominals: Esq. | prior post: None
+  office: Official Member of the Executive Council | territory: Hong Kong | date: 1947-03-31
+  text: Thomas Megarry, Esq., to be an Official Member of the Executive Council of the Colony of Hong Kong
+CANDIDATES (1 found, 1 shown):
+  [A] THOMAS MEGARRY | born 1898 | Colonial Office List editions 1924-1951
+        1922: cadet [Hong Kong]
+        1924: passed cadet [Hong Kong]
+        1925: assistant to secretary Chinese affrs. [Hong Kong]
+        1928: assistant head, sany. department [Hong Kong]
+        1928: 3rd assistant colonial secretary [Hong Kong]
+        1930: secretary, currency committee in addn. [Hong Kong]
+        1931: magistrate and district officer
+        1933: head, sany. department and president, sany. board [Hong Kong]
+        1934: district officer
+        1936: 2nd assistant colonial secretary and deputy clerk, couns. [Hong Kong]
+        1937: principal assistant colonial secretary and clerk, couns. [Hong Kong]
+        1937: superintendent, impts. and expts. [Hong Kong]
+
+########## RECORD 38469-20930#0
+GAZETTE: Michael Ernest Kawalya-Kagwa | title: Lieutenant | postnominals: None | prior post: None
+  office: Unofficial Member of the Legislative Council Protectorate | territory: Uganda | date: 30 November 1948
+  text: the re-appointment of Lieutenant Michael Ernest Kawalya-Kagwa and Yacobo Inyoin, Esq., to be Unofficial Members of the Legislative Council of the Uganda Protectorate
+CANDIDATES (1 found, 1 shown):
+  [A] A. KAGWA | born 1915 | Colonial Office List editions 1961-1964
+        1944: capt. R.A.M.C.
+        1944: military service
+        1951: M.O. [Uganda]
+
+########## RECORD 28113-931#0
+GAZETTE: Saiyid Sharafuddin | title: Mr. | postnominals: None | prior post: None
+  office: Judge of the High Court of Judicature | territory: Fort William | date: 1908-02-20
+  text: Mr. Saiyid Sharafuddin to be a Judge of the High Court of Judicature at Fort William in Bengal, in the place of Mr. Justice Sale, who has retired.
+CANDIDATES (1 found, 1 shown):
+  [A] Saiyid Barr SHARAF UD DIN | born None | India Office List editions 1908-1915
+        1907: officiating judge [Indian Empire (British Raj)]
+        1908: judge [Indian Empire (British Raj)]
+
+########## RECORD 34059-7060#0
+GAZETTE: George Roberts | title: None | postnominals: Esq. | prior post: Director of Public Works
+  office: Member of the Legislative Council | territory: Falkland Islands | date: 1934-05-24
+  text: George Roberts, Esq. (Director of Public Works), and Leonard William Hamilton Young, Esq., to be Members of the Legislative Council of the Colony of the Falkland Islands for a further period.
+CANDIDATES (5 found, 5 shown):
+  [A] GEORGE ROBERTS | born 1885 | Colonial Office List editions 1930-1940
+        1902: ent. Admy.
+        1925: executive engineer [Falkland Islands]
+        1928: colonial engineer [Falkland Islands]
+        1929: member, legislative council [Falkland Islands]
+        1931: director, public works [Falkland Islands]
+        1933: member, executive council [Falkland Islands]
+  [B] GEORGE DOUGLAS ROBERTS | born 1869 | Colonial Office List editions 1925-1931
+        1901: served in Anglo-Boer war
+        1904: S. African constabulary
+        1907: sub-inspector [Swaziland]
+        1914: adjt. [United Kingdom (metropole)]
+        1918: inspector [United Kingdom (metropole)]
+        1923: staff officer, police [United Kingdom (metropole)]
+  [C] GEORGE WILLIAM PEARSON ROBERTS | born 1893 | Colonial Office List editions 1936-1940
+        1915: capt.
+        1920: engineer inspector
+        1926: assistant engineer
+        1935: deputy to chief inspector engineer
+  [D] GEORGE FURSE ROBERTS | born 1881 | Colonial Office List editions 1911-1937
+        1897: telegraphist
+        1900: 2nd division clerk
+        1905: cadet
+        1907: officer assistant to government agent [Ceylon]
+        1909: police magistrate [Ceylon]
+        1909: police magistrate [Ceylon]
+        1911: assistant government agent [Ceylon]
+        1912: commissioner of requests and police magistrate [Ceylon]
+        1912: district judge [Ceylon]
+        1915: police magistrate [Ceylon]
+        1916: police magistrate [Ceylon]
+        1918: tea commissioner [Ceylon]
+        1919: contr., estate supplies [Ceylon]
+        1921: commissioner, requests [Ceylon]
+        1922: rubber contr. [Ceylon]
+        1925: district judge [Ceylon]
+        1926: district judge [Ceylon]
+        1928: regisr.-gen. and regisr., motor cars [Ceylon]
+        1931: addnl. district judge [Ceylon]
+        1931: commissioner, requests [Ceylon]
+        1935: district judge [Ceylon]
+  [E] A. ROBERTS | born 1906 | Colonial Office List editions 1962-1965
+        1928: w. and s. department
+        1942: military service
+        1946: inspector Bah. police [Bahamas Colony]
+        1950: assistant superintendent [Bahamas Colony]
+        1954: superintendent [Bahamas Colony]
+        1958: deputy. commissioner [Bahamas Colony]
+
+########## RECORD 25748-5555#0
+GAZETTE: William Sayers Comissiong | title: None | postnominals: Esq. | prior post: None
+  office: one of Her Majesty's Counsel | territory: Grenada | date: 1887-10-15
+  text: William Sayers Comissiong, Esq., to be one of Her Majesty's Counsel for the Island of Grenada.
+CANDIDATES (2 found, 2 shown):
+  [A] WM. S. COMISSIONG | born None | Colonial Office List editions 1878-1878
+        ?: acted as attorney-general [Grenada Colony]
+        ?: member of the executive committee [Grenada Colony]
+        ?: member of the legislative assembly [Grenada Colony]
+        1867: Called to the bar [Grenada Colony]
+        1873: escheator-general [Grenada Colony]
+  [B] WILLIAM SAYER COMISSIONG | born None | Colonial Office List editions 1888-1922
+        ?: attorney-general [Grenada Colony]
+        ?: chief justice [Grenada Colony]
+        ?: unofficial member of legislative council [Grenada Colony]
+        1867: Admitted to the bar [Grenada Colony]
+        1872: escheator-gen. [Grenada Colony]
+
+########## RECORD 25373-63738#1
+GAZETTE: E. L. Wright | title: Lieutenant | postnominals: None | prior post: Bengal Staff Corps
+  office: Aide-de-Camp to Major-General T. Wright, C.B., Commanding a Division Army | territory: Bengal | date: 1884-07-04
+  text: Lieutenant E. L. Wright, Bengal Staff Corps, to be Aide-de-Camp to Major-General T. Wright, C.B., Commanding a Division of the Bengal Army. Dated 15th March, 1884
+CANDIDATES (3 found, 3 shown):
+  [A] EDWARD FORTESCUE WRIGHT | born None | Colonial Office List editions 1897-1900
+        1880: Inspr. of police [British Guiana]
+        1892: acting inspr.-gen. [British Guiana]
+        1892: deputy inspr.-gen. [British Guiana]
+        1892: superintendent Georgetown Fire Brigade [British Guiana]
+        1893: acting inspr.-gen. [British Guiana]
+        1895: acting inspr.-gen. [British Guiana]
+        1897: acting inspr.-gen. [British Guiana]
+        1898: acting inspr.-gen. [British Guiana]
+  [B] EDWARD JAMES WRIGHT | born 1855 | Colonial Office List editions 1911-1918
+        1866: served in N.W. mounted police [Canada]
+        1895: secretary, department of education [Dominion of Canada]
+        1901: deputy territorial secretary [Dominion of Canada]
+        1905: deputy prov. secretary [Saskatchewan]
+        1905: regisar. of joint stock companies [Saskatchewan]
+  [C] EDMUND HASSELLE WRIGHT | born None | India Office List editions 1911-1934
+        1890: First commission
+        1890: regtal. duty
+        1905: district medical and sany. offir., and superintendent of jail [Madras Presidency]
+        1906: ditto and superintendent of medical school [Indian Empire (British Raj)]
+        1916: civil surgeon, and superintendent
+
+########## RECORD 33084-1979#0
+GAZETTE: Reginald Edward Stubbs | title: Sir | postnominals: K.C.M.G. | prior post: None
+  office: Captain-General and Governor-in-Chief | territory: Jamaica | date: 1925-09-14
+  text: Sir Reginald Edward Stubbs, K.C.M.G., to be Captain-General and Governor-in-Chief of the Island of Jamaica and its Dependencies.
+CANDIDATES (1 found, 1 shown):
+  [A] REGINALD EDWARD STUBBS | born 1876 | Colonial Office List editions 1905-1940
+        1900: 2nd class clerk, C.O.
+        1907: acting 1st class clerk
+        1910: joint editor of C.O. List
+        1910: 1st class clerk
+        1910: visited S. Sttlmts., F.M.S. and Hong Kong to inquire into question of revision of civil service salaries
+        1912: member of West African lands committee
+        1913: colonial secretary [Ceylon]
+        1913: col. secretary [Ceylon]
+        1913: O.A.G. [Ceylon]
+        1913: officer administering the govt. [Ceylon]
+        1915: O.A.G. [Ceylon]
+        1915: officer administering the govt. [Ceylon]
+        1918: O.A.G. [Ceylon]
+        1918: officer administering the govt. [Ceylon]
+        1919: assumed government [Hong Kong]
+        1919: assumed govt. [Hong Kong]
+        1919: gov. [Hong Kong]
+        1919: governor [Hong Kong]
+        1926: capt.-gen. and governor in chief [Jamaica]
+        1932: governor and commdr.-in-ch. [Cyprus]
+        1933: governor and commdr.-in-ch. [Ceylon]
+
+########## RECORD 34454-168818#0
+GAZETTE: Kamalakanta Verma | title: Mr. | postnominals: None | prior post: None
+  office: Judge of the High Court upon the retirement of Mr | territory: Allahabad | date: 12 November 1937
+  text: Mr. Kamalakanta Verma, to be a Judge of the High Court at Allahabad upon the retirement of Mr. Chaudhri Niamat Ullah.
+CANDIDATES (2 found, 2 shown):
+  [A] KRISHNA PRASAD VERMA | born 1882 | India Office List editions 1927-1947
+        ?: Income Tax department [Central Provinces]
+        1906: extra assistant commissioner [Central Provinces]
+        1925: assistant commissioner of income tax [Central Provinces]
+        1936: commissioner [Central Provinces]
+  [B] KAMALAKANTA VERMA | born None | India Office List editions 1938-1947
+        1937: judge, high court, Allahabad [Indian Empire (British Raj)]
+        1946: chief justice, high court, Allahabad [Indian Empire (British Raj)]
+
+########## RECORD 38756-4095#0
+GAZETTE: Percy Wyn Harris | title: None | postnominals: Esq., C.M.G., M.B.E. | prior post: None
+  office: Governor and Commander-in-Chief | territory: the Gambia | date: 8 November 1949
+  text: Percy Wyn Harris, Esq., C.M.G., M.B.E., to be Governor and Commander-in-Chief of the Colony of the Gambia
+CANDIDATES (2 found, 2 shown):
+  [A] PERCY GRAHAM HARRIS | born 1894 | Colonial Office List editions 1935-1940
+        1914: war service with King's (L'pool) regiment
+        1915: war service
+        1919: admstve. officer, class IV [Colony and Protectorate of Nigeria]
+        1933: deputy res. [Colony and Protectorate of Nigeria]
+        1934: officiating secretary [Northern Nigeria]
+        1934: res. [Colony and Protectorate of Nigeria]
+        1938: admstve. officer, staff gde. [Northern Nigeria]
+  [B] Phillip Godfrey HARRIS | born 1913 | Colonial Office List editions 1950-1960
+        1930: appointed inland rev. department
+        1942: on military service
+        1949: chief inland rev. officer [Seychelles]
+
+########## RECORD 22540-231436#0
+GAZETTE: Edward Desborough Man | title: None | postnominals: None | prior post: new Assignee, William Smythe, late Assignee, removed. Alfred Kuschke, late of Eglantine Cottage, Holly-street, Dalston, Middlesex, General Commission Agent and Dealer in Fancy Goods.—In the Debtors' Prison for London and Middlesex. Mark Howard John Morgan, late of No. 6, Beauchamp-terrace, Willow-walk, Bermondsey, Surrey, Comedian.—In the Gaol of Surrey. Thomas Remnant, late of No. 20, Pembroke-place, Vauxhall Bridge-road, Middlesex, out of business.—In the Queen's Prison. George Tebbutt Cunningham, late of No. 11, Green-street, Pelus-road, Mile End-road, Middlesex, in no business or occupation.—In the Debtors' Prison for London and Middlesex. John Fisher, late of No. 1, Shepperton-terrace, Islington, Middlesex, Baker's Journeyman.—In the Debtors' Prison for London and Middlesex. Thomas Batten, late of No. 23, High-street, Poplar, Middlesex, Corn and Flour Dealer, also employed
+  office: Foreman by the West Dock Company.—In the Debtors' Prison for London and Middlesex | territory: India | date: 20 August 1861
+  text: Edward Desborough Man, new Assignee, William Smythe, late Assignee, removed. Alfred Kuschke, late of Eglantine Cottage, Holly-street, Dalston, Middlesex, General Commission Agent and Dealer in Fancy Goods.—In the Debtors' Prison for London and Middlesex. Mark Howard John Morgan, late of No. 6, Beauchamp-terrace, Willow-walk, Bermondsey, Surrey, Comedian.—In the Gaol of Surrey. Thomas Remnant, late of No. 20, Pembroke-place, Vauxhall Bridge-road, Middlesex, out of business.—In the Queen's Prison.
+CANDIDATES (1 found, 1 shown):
+  [A] EDWARD HORACE MAN | born None | India Office List editions 1892-1929
+        1869: assistant superintendent [Andaman and Nicobar Islands]
+        1871: in charge of Nicobar Islands [Andaman and Nicobar Islands]
+        1874: in charge of Nicobar Islands [Andaman and Nicobar Islands]
+        1883: in charge of Nicobar Islands [Andaman and Nicobar Islands]
+        1888: 1st assistant superintendent [Andaman and Nicobar Islands]
+        1891: deputy superintendent [Andaman and Nicobar Islands]
+
+########## RECORD 27736-66372#0
+GAZETTE: Alfred Sharpe | title: Sir | postnominals: K.C.M.G., C.B. | prior post: Commissioner, Commander-in-Chief, and Consul-General for the British Central Africa Protectorate
+  office: Commissioner and Commander-in-Chief for that Protectorate | territory: British Central Africa | date: 1904-11-16
+  text: Sir Alfred Sharpe, K.C.M.G., C.B., Commissioner, Commander-in-Chief, and Consul-General for the British Central Africa Protectorate, to be Commissioner and Commander-in-Chief for that Protectorate.
+CANDIDATES (1 found, 1 shown):
+  [A] ALFRED SHARPE | born 1853 | Colonial Office List editions 1905-1935
+        1891: H.M.'s vice-consul [Nyasaland]
+        1893: H.M.'s vice-consul
+        1894: acting commissioner and consul-gen. [Nyasaland]
+        1894: consul
+        1896: commissioner and consul-gen. [Nyasaland]
+        1896: deputy commissioner [Nyasaland]
+        1897: commissioner and consul-gen.
+        1902: commissioner, commdr.-in-chief, and consul-gen. [British Central Africa Protectorate]
+        1907: governor [Nyasaland]
+
+########## RECORD 27329-24390#0
+GAZETTE: George Basil Haddon-Smith | title: None | postnominals: Esq., C.M.G. | prior post: Chief Assistant Colonial Secretary, Gold Coast, Colonial Secretary Designate of Sierra Leone
+  office: administer | territory: the Gambia | date: 1901-06-29
+  text: George Basil Haddon-Smith, Esq., C.M.G. (Chief Assistant Colonial Secretary, Gold Coast, Colonial Secretary Designate of Sierra Leone), to administer the Government of the Colony of the Gambia, in the absence, &c., of the Governor.
+CANDIDATES (13 found, 10 shown):
+  [A] GERARD SMITH | born 1839 | Colonial Office List editions 1896-1920
+        ?: J.P. for E. Riding of Yorkshire
+        ?: late lieut.-col. Roy. Scots Guards
+        1883: groom-in-waiting to Her Majesty
+        1883: M.P. for High Wycombe [United Kingdom (metropole)]
+        1895: governor of W. Australia [Western Australia]
+  [B] GEORGE EDWARD SMITH | born None | Colonial Office List editions 1910-1921
+        1888: commissioner in R.E.
+        1891: assistant on Anglo-German boundary commission [East Africa Protectorate]
+        1895: on Mombasa to Victoria Nyanza road expeditn.
+        1904: commissioner, and comdr., B. section, Anglo-German boundary
+        1906: director of surveys [East Africa Protectorate]
+        1910: reverted to R.E.
+  [C] GEORGE DOUGLAS SMITH | born 1865 | Colonial Office List editions 1906-1921
+        1890: joined Imperial Brit. East Africa Co.
+        1894: treasurer [Uganda]
+        1906: chief of customs [Uganda]
+        1907: man. and controller of treasury savings bank [Uganda]
+  [D] GEORGE WHITFIELD SMITH | born None | Colonial Office List editions 1906-1922
+        1879: clerk, public library [Barbados Colony]
+        1882: 3rd treasury clerk [Saint Lucia Colony]
+        1882: sub-collr. of taxes, 1st district [Saint Lucia Colony]
+        1885: rev. officer, Leeward district [St. Vincent Colony]
+        1888: assistant botanist to W. India, exploration committee of Royal Soc. [St. Vincent Colony]
+        1890: curator, botanic gardens [Grenada Colony]
+        1898: trav. superintendent, Imperial department of agriculture [Grenada Colony]
+        1904: commissioner [Grenada Colony]
+        1904: police magistrate and assistant treasurer, N. district [Grenada Colony]
+        1904: police magistrate, 3rd district [St. Vincent Colony]
+        1913: acting colonial treasurer [Grenada Colony]
+        1914: commissioner and judge [Turks and Caicos Islands]
+  [E] GERALD STANLEY WELLS SMITH | born 1873 | Colonial Office List editions 1905-1927
+        ?: chairman, income tax committee [British Honduras]
+        ?: chairman, poor relief committee [British Honduras]
+        ?: director, public offrs., quarantine fund [British Honduras]
+        ?: member, board education [British Honduras]
+        ?: member, executive and legislative couns. [British Honduras]
+        ?: president, quarantine board [British Honduras]
+        1890: assistant clerk, post office [Grenada Colony]
+        1890: supery. clerk, registr.'s office [Grenada Colony]
+        1890: 4th clerk, treasury [Grenada Colony]
+        1891: 2nd clerk, treasury [Grenada Colony]
+        1897: audit clerk [Grenada Colony]
+        1906: acting aud. of Windward Islands [British Windward Islands]
+        1907: acting aud. of Windward Islands [British Windward Islands]
+        1908: acting aud. of Windward Islands [British Windward Islands]
+        1912: acting commissioner of Carriacou and St. Vincent, Southern Grenadines
+        1915: acting auditor, Windward Is. [British Windward Islands]
+        1915: colonial postmaster [Grenada Colony]
+        1919: colonial postmaster [British Honduras]
+        1923: treasurer [British Honduras]
+  [F] GEORGE ECHLIN SMITH | born 1871 | Colonial Office List editions 1906-1932
+        ?: A.D.C. to Sir F. Hodgson [British Guiana]
+        1891: joined 5th battalion R. Irish regiment
+        1895: capt.
+        1897: assistant inspector, Hausa force (G. Coast battalion) [British Gold Coast]
+        1898: sub-inspector, Br. Guiana police [British Guiana]
+        1898: sub-inspector [British Guiana]
+        1900: district inspector [British Guiana]
+        1900: district inspector [British Guiana]
+        1900: honorary capt. in army
+        1902: A.D.C. to Sir J. A. Swettenham
+        1904: A.D.C. to Sir F. Hodgson
+        1906: assistant district superintendent, police [East Africa Protectorate]
+        1914: superintendent, police [East Africa Protectorate]
+        1920: comdt. police and governor of prisons [Zanzibar]
+        1925: pte. sec and A.D.C. to Sir D. Cameron, governor [Tanganyika Territory]
+  [G] GEORGE SMITH | born 1858 | Colonial Office List editions 1888-1937
+        ?: secretary to the committee for the representation of Cyprus at the Colonial and Indian Exhibition [Cyprus]
+        1877: acting district commissioner
+        1878: Clerk, lower division
+        1878: district commissioner
+        1878: entd war office
+        1879: clerk, chief sec.'s office [Cyprus]
+        1879: clerk in chief secretary's office [Cyprus]
+        1879: Transfd. from W.O. to chief sec.'s office [Cyprus]
+        1879: Transferred from War Office to chief secretary's office [Cyprus]
+        1880: district commissioner
+        1881: chief clerk [Cyprus]
+        1883: assistant to chief secretary [Cyprus]
+        1883: sub. collector, customs
+        1886: acting director of survey [Cyprus]
+        1886: as secretary, colonial and Ind. Exhib. committee
+        1886: clerk to legislative council [Cyprus]
+        1887: secretary to Queen's Jubilee Memorial committee
+        1888: acting chief secretary [Cyprus]
+        1888: member of executive council [Cyprus]
+        1889: chief clerk and warehouse kpr., customs [Lagos Colony]
+        1891: commissioner of Papho [Cyprus]
+        1892: acting district commissioner
+        1892: president mun. commission [Cyprus]
+        1895: official member of legislative council [Cyprus]
+        1895: registr.-gen. [Cyprus]
+        1903: acting Br. del. of Evcaf, under conven. with Turkey
+        1903: acting British delegate of Evcaf
+        1903: acting principal forest officer
+        1903: acting principal forest officer [Cyprus]
+        1904: acting director of agriculture
+  [H] G. C. SMITH | born 1896 | Colonial Office List editions 1948-1954
+        1914: military service
+        1929: assistant inspector, police [Northern Rhodesia]
+        1933: inspector [Northern Rhodesia]
+        1938: chief inspector [Northern Rhodesia]
+        1941: assistant superintendent [Northern Rhodesia]
+        1948: superintendent [Northern Rhodesia]
+        1950: senior [Northern Rhodesia]
+        1951: deputy commissioner [Northern Rhodesia]
+  [I] GEORGE SMITH | born None | India Office List editions 1889-1892
+        1844: appointed to the Madras medical service
+        1847: on field service
+        1850: professor of anatomy and physiology
+        1851: secretary, medical college [Madras Presidency]
+        1852: garrison assistant-surgeon [Indian Empire (British Raj)]
+        1854: residency surgeon [Hyderabad State]
+        1863: professor of midwifery and superintendent of eye infirmary
+        1868: principal of Madras medical college [Madras Presidency]
+        1875: deputy surgeon-general
+        1876: surgeon-general
+  [J] GILBERT LESLIE SMITH | born None | India Office List editions 1886-1900
+        ?: assistant commissioner [Punjab Province]
+        ?: officiating deputy commissioner [Punjab Province]
+        ?: officiating judicial assistant [Punjab Province]
+        ?: settlement officer [Punjab Province]
+        1871: assistant commissioner [Punjab Province]
+        1871: settlement officer [Punjab Province]
+        1874: on famine duty [Bengal Presidency (Company)]
+        1877: employed under the public works department in taking up land for the Punjab northern state railway [Punjab Province]
+        1886: officiating divisional judge [Punjab Province]
+        1887: district judge, 2nd grade [Punjab Province]
+        1887: district judge [Punjab Province]
+        1887: officiating divisional judge [Punjab Province]
+        1888: officiating divisional judge [Punjab Province]
+        1889: divisional judge, 3rd grade [Punjab Province]
+        1889: divisional judge [Punjab Province]
+
+########## RECORD 28593-5634#0
+GAZETTE: Ponnambalam Arunachalam | title: None | postnominals: Esq., Barrister-at-Law | prior post: Registrar-General
+  office: Member of the Executive Council | territory: Ceylon | date: 1912-03-25
+  text: Ponnambalam Arunachalam, Esq., Barrister-at-Law (Registrar-General), to be a Member of the Executive Council of the Island of Ceylon.
+CANDIDATES (1 found, 1 shown):
+  [A] PONNAMBALAM ARUNACHALAM | born 1853 | Colonial Office List editions 1883-1924
+        ?: writer attached to police court [Ceylon]
+        1875: appointed to Ceylon civil service [Ceylon]
+        1875: commissioner of requests and district judge [Ceylon]
+        1875: entered Ceylon Civil Service [Ceylon]
+        1875: police magistrate [Ceylon]
+        1875: writer in the Ceylon Civil Service [Ceylon]
+        1875: writer attached to the Colombo Kacheheri [Ceylon]
+        1876: acting commissioner of requests police magistrate
+        1876: commissioner of requests police magistrate [Ceylon]
+        1877: commissioner of requests police magistrate [Ceylon]
+        1880: commissioner of requests police magistrate [Ceylon]
+        1880: commissioner of requests police magistrate
+        1880: commissioner of requests and police magistrate
+        1881: acting district judge [Ceylon]
+        1885: district judge [Ceylon]
+        1887: acting regisar. general of lands and of B. M. and D. in the Island [Ceylon]
+        1887: district judge [Ceylon]
+        1887: fiscal of the Western Province [Ceylon]
+        1887: fiscal of W. Prov. [Ceylon]
+        1887: registrar-general of the Colony [Ceylon]
+        1892: commissioner of requests [Ceylon]
+        1892: commissioner of requests [Ceylon]
+        1897: district judge [Ceylon]
+        1898: regisar.-gen. [Ceylon]
+        1900: superintendent of decennial census [Ceylon]
+        1903: officer of class I, district judge [Ceylon]
+        1905: registr.-gen. [Ceylon]
+        1906: official M.L.C. [Ceylon]
+        1908: officer of class I. grade I. of the civil service [Ceylon]
+        1912: member of executive council [Ceylon]
+
+########## RECORD 33718-112459#0
+GAZETTE: Kenneth William Barlee | title: Mr. | postnominals: None | prior post: Indian Civil Service
+  office: one of the Judges of the High Court of Judicature | territory: Bombay | date: 22 May 1931
+  text: Mr. Kenneth William Barlee, Indian Civil Service, to be one of the Judges of the High Court of Judicature at Bombay in the place of Mr. Justice Govind Dinanath Madgaonkar, Indian Civil Service, who has retired. MINISTRY OF HEALTH. LOCAL GOVERNMENT ACT, 1929.
+CANDIDATES (1 found, 1 shown):
+  [A] KENNETH WILLIAM BARLEE | born 1877 | India Office List editions 1903-1947
+        ?: Indian C.S. [Bombay Presidency (Company)]
+        1901: assistant collector and magistrate, and forest settlmt. offer. [Bombay Presidency (Company)]
+        1906: assistant judge, and sess. judge [Bombay Presidency (Company)]
+        1911: under-sec. to govt., pol., judicial, etc., depts. [Bombay Presidency (Company)]
+        1919: judge and sess. judge and ditto [Indian Empire (British Raj)]
+        1919: judicial assistant to agent to Govt. [Indian Empire (British Raj)]
+        1925: member of legislative council [Indian Empire (British Raj)]
+        1926: officiating additional judicial commissioner of Sind
+        1930: officiating judge, Bombay high court [Bombay Presidency (Company)]
+        1931: confirmed [Bombay Presidency (Company)]
+
+########## RECORD 24049-250#0
+GAZETTE: George Solomon | title: None | postnominals: Esq. | prior post: None
+  office: Member of the Legislative Council | territory: Jamaica | date: 1873-12-29
+  text: George Solomon, Esq., to be a Member of the Legislative Council of the Island of Jamaica
+CANDIDATES (1 found, 1 shown):
+  [A] GEORGE SOLOMON | born None | Colonial Office List editions 1877-1880
+        1873: Member of the legislative council [Jamaica]
+
+########## RECORD 39949-4532#0
+GAZETTE: John Conrad Wooding | title: None | postnominals: Esq., Q.C. | prior post: Attorney General, Leeward Islands
+  office: Puisne Judge of the Supreme Court of the Windward | territory: Leeward Islands | date: 28 August 1953
+  text: John Conrad Wooding, Esq., Q.C. (Attorney General, Leeward Islands), to be Puisne Judge of the Supreme Court of the Windward and Leeward Islands.
+CANDIDATES (1 found, 1 shown):
+  [A] John Conrad WOODING | born 1901 | Colonial Office List editions 1937-1954
+        1922: senior assistant mstr., gram. school [Saint Kitts and Nevis Colony]
+        1922: senior assistant mast. [Saint Kitts and Nevis Colony]
+        1927: acting headmstr. [Montserrat]
+        1927: acting headmr. [Saint Kitts and Nevis Colony]
+        1927: acting headmstr. [Saint Kitts and Nevis Colony]
+        1927: assistant mast., Gram. school [Saint Kitts and Nevis Colony]
+        1933: member of Middle Temple
+        1935: acting postmaster [Saint Kitts and Nevis Colony]
+        1935: acting postmstr. [Saint Kitts and Nevis Colony]
+        1935: additional magistrate
+        1935: additional magistrate [Saint Kitts and Nevis Colony]
+        1935: addnl. magistrate, dists.
+        1935: prov.-marshal [Saint Kitts and Nevis Colony]
+        1935: registrar and provost marshal [Saint Kitts and Nevis Colony]
+        1935: registrar and provost marshal [Saint Kitts and Nevis Colony]
+        1935: sr. and provost marshal
+        1936: acting headmr., Gr. school [Saint Kitts and Nevis Colony]
+        1936: member, public tenders committee and income tax commissioner
+        1936: member of public tenders committee
+        1936: member, public lenders committee and income tax commissioner [Saint Kitts and Nevis Colony]
+        1938: acting magistrate
+        1938: called to bar, Middle Temple
+        1939: addnl. magistrate, district C. [Saint Kitts and Nevis Colony]
+        1939: magistrate [Dominica Colony]
+        1940: magistrate [Antigua Colony]
+        1941: acting crown attorney
+        1943: crown attorney [Saint Lucia Colony]
+        1943: inc. tax commissioner [Antigua Colony]
+        1946: acting adminr. [Saint Lucia Colony]
+        1947: gov.'s deputy
+
+########## RECORD 39408-5045#0
+GAZETTE: Ratu Sir Lala Sukuna | title: None | postnominals: K.B.E. | prior post: None
+  office: Member of the Executive Council | territory: Fiji | date: 14 December 1951
+  text: the re-appointment of Ratu Sir Lala Sukuna, K.B.E., to be a Member of the Executive Council of Fiji for a further period.
+CANDIDATES (1 found, 1 shown):
+  [A] Ratu Sir J. L. Vanaaliali SUKUNA | born 1888 | Colonial Office List editions 1948-1955
+        1907: colonial secretary officer [Fiji]
+        1914: war service, lt.-col.
+        1917: cadet [Fiji]
+        1922: chief assistant, native lands commission [Fiji]
+        1922: member various confces. on native affrs. [Fiji]
+        1924: assistant commissioner, B.E. exhibtn.
+        1932: district commissioner [Fiji]
+        1932: M.L.C. [Fiji]
+        1938: administration officer, gr. II [Fiji]
+        1939: war service, lt.-col.
+        1940: administration officer, gr. I [Fiji]
+        1940: commissioner under native land (native reserves) regs. [Fiji]
+        1943: advr. on native affrs. [Fiji]
+        1943: M.E.C. [Fiji]
+        1945: secretary for Fijian affrs. [Fiji]
+        1950: colonial advr. to the U.K. del. to the U.N. Assembly
+
+########## RECORD 29568-4813#0
+GAZETTE: Lorenzo Falzon | title: None | postnominals: Esq. | prior post: None
+  office: Unofficial Member of the Executive Council | territory: Malta | date: 1916-05-04
+  text: Lorenzo Falzon, Esq., to be an Unofficial Member of the Executive Council of the Island of Malta.
+CANDIDATES (1 found, 1 shown):
+  [A] A. A. FALZON | born 1906 | Colonial Office List editions 1951-1964
+        1925: civil service (admin.) [Malta]
+        1944: accountant [Malta]
+        1945: assistant man., water and elec. department [Malta]
+        1949: man. [Malta]
+        1952: chairman, gas board [Malta]
+
+########## RECORD 27991-916#0
+GAZETTE: George Alexander Lethbridge Banbury | title: None | postnominals: Esq. | prior post: Registrar-General
+  office: Receiver-General | territory: Mauritius | date: 1907-01-30
+  text: George Alexander Lethbridge Banbury, Esq. (Registrar-General), to be Receiver-General of the colony of Mauritius.
+CANDIDATES (1 found, 1 shown):
+  [A] GEORGE ALEXANDER LETHBRIDGE BANBURY | born None | Colonial Office List editions 1883-1912
+        ?: served also in Dublin and Edinburgh branches of same office
+        ?: served also in Dublin and Edinburgh branches of same office [United Kingdom (metropole)]
+        1873: Appointed to Legacy and Succession Duty Office [United Kingdom (metropole)]
+        1873: Appointed to Legacy and Succession Duty Office [United Kingdom (metropole)]
+        1880: assistant colonial secretary and treasurer [Sierra Leone Colony and Protectorate]
+        1880: assistant colonial secretary and treasurer [Sierra Leone Colony and Protectorate]
+        1880: postmaster [Sierra Leone Colony and Protectorate]
+        1880: postmaster [Sierra Leone Colony and Protectorate]
+        1882: collector of customs [Sierra Leone Colony and Protectorate]
+        1882: collector of customs [Sierra Leone Colony and Protectorate]
+        1883: colonial secretary and treasurer and member of executive and legislative couns. [Sierra Leone Colony and Protectorate]
+        1883: colonial secretary and treasurer and member of executive and legislative councils [Sierra Leone Colony and Protectorate]
+        1884: assistant colonial secretary and treasurer officer [St. Helena]
+        1885: colonial secretary and member of executive council [St. Helena]
+        1886: collector of dues and taxes [Seychelles]
+        1889: collector, treasurer, and manager of savings bank [Seychelles]
+        1899: registr.-gen. [Mauritius]
+        1900: provisional nom. member council of government [Mauritius]
+        1904: assistant colonial secretary [Mauritius]
+        1906: collector customs [Mauritius]
+        1907: receiver.-gen. [Mauritius]
+
+########## RECORD 38059-29288#0
+GAZETTE: Jairamadas Daulatram | title: None | postnominals: Esquire | prior post: None
+  office: Governor | territory: Bihar | date: 29 August 1947
+  text: Jairamadas Daulatram, Esquire, to be Governor of Bihar in succession to Sir Hugh Dow, K.C.S.I., C.I.E.
+CANDIDATES (1 found, 1 shown):
+  [A] JAIN DAULAT RAM | born None | India Office List editions 1931-1937
+        1927: appr. engineer [United Provinces]
+        1927: approving engineer [United Provinces]
+        1928: engineer student [United Provinces]
+        1929: assistant executive engineer [United Provinces]
+
+########## RECORD 26199-690#0
+GAZETTE: Francis Cunningham Scott | title: Colonel | postnominals: C.B. | prior post: None
+  office: Inspector-General Constabulary | territory: Gold Coast | date: 1891-09-05
+  text: Colonel Francis Cunningham Scott, C.B., to be Inspector-General of the Gold Coast Constabulary.
+CANDIDATES (3 found, 3 shown):
+  [A] FRANCIS CUNNINGHAM SCOTT | born None | Colonial Office List editions 1897-1900
+        ?: member executive and legislative councils [British Gold Coast]
+        1854: served with the 42nd Highdrs.
+        1857: served with same regiment
+        1874: served
+        1878: served in H.M's. body guard
+        1885: commanded 4th bat., Middlesex regiment
+        1891: inspector-general, Gold Coast constabulary [British Gold Coast]
+        1892: commanded Jebu expeditionary force
+        1893: in command of Attabubu expedition
+        1895: commanded Ashanti expdn.
+  [B] FREDERICK WILLIAM MORTIMER SCOTT | born None | India Office List editions 1901-1926
+        1879: assistant engineer
+        1890: executive engineer [Indian Empire (British Raj)]
+        1898:  [Bengal Presidency (Company)]
+        1906: suptg. engineer [Bengal Presidency (Company)]
+  [C] FRANCIS BURGESS SCOTT | born 1885 | India Office List editions 1928-1947
+        ?: Col., I.A. [Indian Empire (British Raj)]
+        1904: First commission [Indian Empire (British Raj)]
+        1909: appointed to I.A. [Indian Empire (British Raj)]
+        1910: proby. assistant superintendent [Indian Empire (British Raj)]
+        1912: confirmed [Indian Empire (British Raj)]
+        1919: officiating deputy superintendent [Indian Empire (British Raj)]
+        1924: confirmed [Indian Empire (British Raj)]
+        1926: superintendent [Indian Empire (British Raj)]
+        1936: officiating director [Indian Empire (British Raj)]
+        1937: confirmed [Indian Empire (British Raj)]
+        1940: retired [Indian Empire (British Raj)]
+
+########## RECORD 22603-5614#5
+GAZETTE: Richard Southey | title: None | postnominals: Esq. | prior post: None
+  office: Treasurer and Ac- countant-General | territory: Cape of Good Hope | date: 1862-02-26
+  text: Richard Southey, Esq., to be Treasurer and Ac- countant-General for the Colony of the Cape of Good Hope.
+CANDIDATES (1 found, 1 shown):
+  [A] R. SOUTHEY | born None | Colonial Office List editions 1867-1900
+        ?: Captain of corps of guides
+        ?: Lieut. of volunteers
+        ?: President of war tribute commissions [Orange River Sovereignty]
+        ?: Resident agent and magistrate
+        1828: Volunteer for military duty
+        1834: captain of corps of guides
+        1834: Volunteers for military service
+        1836: resident agent and magistrate
+        1847: entered the colonial service [Cape Colony]
+        1847: Secretary to high commissioner
+        1847: secretary to high commissioner
+        1850: C.C. and R.M.
+        1850: civil commissioner and resident magistrate
+        1850: civil commissioner and resident magistrate
+        1852: acted as colonial secretary [Cape Colony]
+        1852: Acting secretary to government
+        1852: acting secretary to government [Cape Colony]
+        1854: civil commissioner and resident magistrate
+        1855: secretary to lieut.-governor
+        1855: secretary to the lieut.-governor [Cape Colony]
+        1859: Auditor-general
+        1859: auditor-general
+        1859: secretary to lieut.-governor
+        1860: acted as colonial secretary [Cape Colony]
+        1860: acting colonial secretary [Cape Colony]
+        1861: Treasurer general [Cape Colony]
+        1862: Treasurer-general [Cape Colony]
+        1862: treasurer-general
+        1864: Colonial secretary [Cape Colony]
+        1864: colonial secretary [Cape Colony]
+
+########## RECORD 37050-3107#0
+GAZETTE: William Denis Battershill | title: Sir | postnominals: K.C.M.G. | prior post: None
+  office: Governor and Commander-in-Chief Territory | territory: Tanganyika | date: 1945-03-08
+  text: Sir William Denis Battershill, K.C.M.G., to be Governor and Commander-in-Chief of the Tanganyika Territory. Factory Department, Ministry of Labour and National Service, 8, St. James's Square, London, S.W.1. 20th April, 1945
+CANDIDATES (1 found, 1 shown):
+  [A] WILLIAM DENIS BATTERSHILL | born 1896 | Colonial Office List editions 1921-1951
+        ?: administration governor [Cyprus]
+        ?: administration governor [Palestine]
+        1914: military service
+        1920: attd. to Colombo customs [Ceylon]
+        1920: cadet [Ceylon]
+        1920: Colombo customs [Ceylon]
+        1921: attd. to Badulla kach. [Ceylon]
+        1921: office assistant [Ceylon]
+        1921: officer assistant
+        1922: police magistrate [Ceylon]
+        1923: deputy fiscal [Ceylon]
+        1925: additional assistant colonial secretary [Ceylon]
+        1925: addnl. assistant colonial secretary [Ceylon]
+        1925: 4th assistant colonial secretary [Ceylon]
+        1925: 4th assistant colonial secretary [Ceylon]
+        1927: 3rd assistant colonial secretary [Ceylon]
+        1927: 3rd assistant colonial secretary [Ceylon]
+        1928: assistant colonial secretary [Jamaica]
+        1928: clerk, legislative council [Ceylon]
+        1928: 2nd assistant colonial secretary [Ceylon]
+        1928: 2nd assistant colonial secretary and clerk, legislative council [Ceylon]
+        1929: acting colonial secretary [Jamaica]
+        1934: colonial secretary [Cyprus]
+        1935: acting governor [Cyprus]
+        1935: colonial secretary [Cyprus]
+        1937: chief secretary [Palestine]
+        1939: governor and c.-in-c. [Cyprus]
+        1941: assistant U.S. of S.
+        1942: deputy U.S. of S.
+        1945: governor and c.-in-c. [Trinidad and Tobago]
+
+########## RECORD 26133-4756#0
+GAZETTE: James Johnson | title: the Reverend | postnominals: None | prior post: None
+  office: Unofficial Member of the Legislative Council | territory: Lagos | date: 1891-02-09
+  text: the Reverend James Johnson to be an Unofficial Member of the Legislative Council of the Colony of Lagos.
+CANDIDATES (11 found, 10 shown):
+  [A] J. JOHNSON | born None | Colonial Office List editions 1883-1898
+        ?: Commissioner of customs [Dominion of Canada]
+        1860: Ch. clerk audit office [New Brunswick (Province)]
+        1860: Chief clerk audit office [New Brunswick (Province)]
+        1865: audit.-gen. [New Brunswick (Province)]
+        1865: auditor-general [New Brunswick (Province)]
+        1867: assistant-commissioner of customs [Dominion of Canada]
+        1867: asst comsur customs [Dominion of Canada]
+        1875: commissioner of customs [Dominion of Canada]
+  [B] A. J. JOHNSON | born None | Colonial Office List editions 1897-1897
+        1858: Puisne judge [New Zealand]
+  [C] JOHN RICHARD JOHNSON | born None | Colonial Office List editions 1900-1907
+        ?: medical storekeeper [Jamaica]
+        1899: government analytical chem. [Jamaica]
+  [D] JOHN TAYLOR CONNELL JOHNSON | born 1867 | Colonial Office List editions 1908-1923
+        1892: assistant colonial surg. [British Gold Coast]
+        1898: medical officer [East Africa Protectorate]
+        1898: medical officer in charge quarantine statn. [Zanzibar]
+        1898: medical officer [East Africa Protectorate]
+        1899: medical officer [Kenya, Colony & Protectorate of]
+        1906: acting government bacteriologist [Kenya, Colony & Protectorate of]
+        1907: medical officer [Kenya, Colony & Protectorate of]
+        1908: member board of education [East Africa Protectorate]
+        1910: chairman of bureau for investigation of diseases of men and animals in E.A.P. [East Africa Protectorate]
+        1910: senior medical officer [East Africa Protectorate]
+        1910: srnr. medical officer [East Africa Protectorate]
+        1912: principal civil medical officer [Hong Kong]
+  [E] JOHN WILLIAM JOHNSON | born None | India Office List editions 1895-1896
+        1867: assistant engineer [Bengal Presidency (Company)]
+        1880: executive engineer [Bengal Presidency (Company)]
+        1892: executive engineer
+  [F] JAMES JOHNSON | born None | India Office List editions 1905-1905
+        1897: assistant magistrate and collector [Bengal Presidency (Company)]
+        1903: assistant commissioner
+  [G] JOHN CHARLES JOHNSON | born None | India Office List editions 1901-1916
+        1873: assistant engineer [Indian Empire (British Raj)]
+        1885: executive engineer [Indian Empire (British Raj)]
+  [H] JOHN JOHNSON | born None | India Office List editions 1886-1912
+        1872: Book-keeper [United Kingdom (metropole)]
+        1872: Bookkeeper
+        1872: Clerk, and class, India office [United Kingdom (metropole)]
+        1872: Clerk, 2nd class [United Kingdom (metropole)]
+        1878: 2nd class clerk [United Kingdom (metropole)]
+        1878: 2nd class clerk
+        1882: junior clerk [United Kingdom (metropole)]
+        1882: junior clerk
+        1903: senior clerk [United Kingdom (metropole)]
+        1903: senior clerk
+  [I] JOHN JOHNSON | born None | India Office List editions 1916-1916
+        1906: assistant magistrate and collector [Eastern Bengal and Assam]
+        1912: joint magistrate and deputy collector [Bengal Presidency (Company)]
+  [J] JAMES JOHNSON | born None | India Office List editions 1901-1927
+        1897: assistant magistrate and collector [Bengal Presidency (Company)]
+        1903: assistant commissioner
+        1906: joint magistrate and deputy collector
+        1912: magistrate and collector [Bengal Presidency (Company)]
+        1912: magistrate and collector [Bihar and Orissa]
+
+########## RECORD 32720-29814#0
+GAZETTE: Jatashanker Bhimji Joshi | title: None | postnominals: Esq. | prior post: None
+  office: Nominated Indian Unofficial Member of the Legislative Council | territory: Kenya | date: 1922-06-12
+  text: Jatashanker Bhimji Joshi, Esq., to be a Nominated Indian Unofficial Member of the Legislative Council of the Colony of Kenya.
+CANDIDATES (2 found, 2 shown):
+  [A] JAGANNATH VISHWANATH JOSHI | born 1898 | India Office List editions 1933-1937
+        1924: additional assistant secretary to the Govt. of India, finance department [Indian Empire (British Raj)]
+        1928: deputy director of comml. intelligence and statistics [Indian Empire (British Raj)]
+  [B] JAGANNATH VISHWANATH JOSHI | born 1898 | India Office List editions 1938-1947
+        1924: assistant secretary to the govt. of Bombay, finance department [Bombay Presidency (Company)]
+        1928: deputy director of comml. intelligence and statistics [Bombay Presidency (Company)]
+        1933: deputy director of statistical research [Indian Empire (British Raj)]
+
+########## RECORD 24529-250#0
+GAZETTE: Roger Tuckfield Goldsworthy | title: None | postnominals: Esq., C.M.G. | prior post: Colonial Secretary of Western Australia
+  office: Senior Member of the Legislative Council of that Colony | territory: Western Australia | date: 1877-12-05
+  text: Roger Tuckfield Goldsworthy, Esq., C.M.G., Colonial Secretary of Western Australia, to be the Senior Member of the Legislative Council of that Colony.
+CANDIDATES (1 found, 1 shown):
+  [A] R. T. GOLDSWORTHY | born None | Colonial Office List editions 1877-1900
+        ?: assistant field engineer [Indian Empire (British Raj)]
+        ?: command of a large native force [British Gold Coast]
+        ?: commission in the 17th Lancers
+        ?: staff officer to a flying column [Indian Empire (British Raj)]
+        ?: volunteer cavalry
+        1868: inspector-general of police [Sierra Leone Colony and Protectorate]
+        1868: passed the examination for the Staff College
+        1870: inspector of Houssa police and district magistrate [Lagos Colony]
+        1873: collector of customs [British Gold Coast]
+        1873: second in command to Sir John Glover's force [British Gold Coast]
+        1876: president [Saint Kitts and Nevis Colony]
+        1877: colonial secretary [Western Australia]
+        1877: senior member of legislative council [Western Australia]
+        1881: administrator of the Government [Saint Lucia Colony]
+        1881: colonial secretary [Saint Lucia Colony]
+        1884: governor [British Honduras]
+        1891: governor [Falkland Islands]
+
+########## RECORD 37948-4814#0
+GAZETTE: Arthur Hope-Jones | title: None | postnominals: Esq. | prior post: None
+  office: Nominated Official Member of the Legislative Council | territory: Kenya | date: 6 May 1947
+  text: Arthur Hope-Jones, Esq., to be a Nominated Official Member of the Legislative Council of the Colony of Kenya.
+CANDIDATES (7 found, 7 shown):
+  [A] Arthur Creech JONES | born 1891 | Colonial Office List editions 1948-1950
+        ?: member of colonial adv. committee on education in cols.
+        1935: M.P. for Shipley
+        1940: parl. p.s. to Mr. Ernest Bevin, minister of labour and nat. service
+        1944: member of higher education commission to W.A. [United Kingdom (metropole)]
+        1945: parly. U.S. of S., Cols.
+        1946: S. of S., Cols.
+  [B] Alfred George Nelson JONES | born 1902 | Colonial Office List editions 1948-1951
+        1925: clerk to magistrate [South Georgia]
+        1935: acting official administration [Falkland Islands]
+        1937: collector, customs [British Gold Coast]
+        1945: senior [British Gold Coast]
+        1949: chief inspector, customs and excise [Colony and Protectorate of Nigeria]
+  [C] Archibald Basil JONES | born 1897 | Colonial Office List editions 1948-1951
+        1915: on military service, capt.
+        1928: clerk and accountant [Colony and Protectorate of Nigeria]
+        1930: asst treasurer [Colony and Protectorate of Nigeria]
+        1939: on military service, capt.
+        1940: senior accountant (asst. treasurer) [Colony and Protectorate of Nigeria]
+        1946: principal accountant [Colony and Protectorate of Nigeria]
+  [D] Arthur JONES | born 1908 | Colonial Office List editions 1948-1951
+        1933: agriculture officer [British Gold Coast]
+        1939: on military service
+        1946: senior [British Gold Coast]
+        1949: assistant director, agriculture [British Gold Coast]
+  [E] ARTHUR DOUGLAS JONES | born 1917 | India Office List editions 1938-1947
+        1937: assistant superintendent [Bengal Presidency (Company)]
+  [F] ALFRED JOSEPH JONES | born 1901 | India Office List editions 1927-1947
+        1922: assistant district superintendent [Burma]
+        1932: officiating district superintendent [Burma]
+        1937: confirmed [Burma]
+        1937: district superintendent [Burma]
+        1945: civil aff. service [Burma]
+        1945: deputy inspr.-genl. [Burma]
+  [G] ASHLEY NORMAN POSTANCE JONES | born 1899 | India Office List editions 1927-1947
+        1923: assistant district superintendent [Central Provinces]
+        1927: officiating district superintendent [Central Provinces]
+        1939: confirmed [Central Provinces]
+        1942: comdt., specl. armed constabulary [Central Provinces]
+
+########## RECORD 40142-6528#0
+GAZETTE: William Ewart Evans | title: None | postnominals: Esq. | prior post: Resident Magistrate, Northern Rhodesia
+  office: Puisne Judge of the High Court | territory: Northern Rhodesia | date: 9 April 1954
+  text: William Ewart Evans, Esq. (Resident Magistrate, Northern Rhodesia), to be a Puisne Judge of the High Court of Northern Rhodesia.
+CANDIDATES (5 found, 5 shown):
+  [A] William Ewart EVANS | born 1899 | Colonial Office List editions 1950-1963
+        1916: military service
+        1938: crown council [Northern Rhodesia]
+        1941: res. magistrate [Northern Rhodesia]
+        1953: puisne judge [Northern Rhodesia]
+  [B] Walter Evan EVANS | born 1911 | Colonial Office List editions 1948-1957
+        1935: assistant auditor [Colony and Protectorate of Nigeria]
+        1938: S.S. and F.M.S.
+        1939: military service
+        1946: senior auditor [Kenya, Colony & Protectorate of]
+        1952: principal auditor (later director audit) [Zanzibar]
+  [C] W. G. EVANS | born 1904 | Colonial Office List editions 1953-1962
+        1929: medical officer [Straits Settlements]
+        1934: medical officer [Brunei Protectorate]
+        1937: medical officer
+        1939: C.M.O.
+        1942: interned
+        1947: C.M.O. [Straits Settlements]
+        1949: medical officer [Malacca Settlement]
+        1952: D.M.S. [Sarawak]
+  [D] William James Maelor EVANS | born 1910 | Colonial Office List editions 1951-1965
+        1942: military service, maj.
+        1942: on military service
+        1947: medical officer [Tanganyika Territory]
+        1947: M.O. [Tanganyika Territory]
+        1948: S.M.O. [Tanganyika Territory]
+        1950: reg. assistant D.M.S. [Tanganyika Territory]
+        1955: D.D.M.S. [Tanganyika Territory]
+        1960: chief M.O. [Tanganyika Territory]
+  [E] WILLIAM HUGH EVANS | born 1892 | India Office List editions 1923-1947
+        1921: arrived
+        1921: assistant commissioner [Burma]
+        1921: joined the service
+        1926: officiating district and sess. judge [Burma]
+        1927: confirmed [Burma]
+
+########## RECORD 28362-36210#0
+GAZETTE: Ernest Victor Parodi | title: None | postnominals: Esq. | prior post: Solicitor-General
+  office: Puisne Judge of the Supreme Court | territory: Northern Nigeria | date: 3 May 1910
+  text: Ernest Victor Parodi, Esq. (Solicitor-General), to be a Puisne Judge of the Supreme Court of Northern Nigeria.Whitehall, April 30, 1910.The KING has been pleased to order a Congé d'Élire to pass the Great Seal of the United Kingdom of Great Britain and Ireland, empower- ing the Dean and Chapter of the Cathedral Church of Lincoln to elect a Bishop of that See, the same being void by the death of the Right Reverend Father in God Doctor Edward King, late Bishop thereof
+CANDIDATES (1 found, 1 shown):
+  [A] ERNEST VICTOR PARODI | born 1870 | Colonial Office List editions 1905-1922
+        1893: temporary
+        1903: acting attorney-general [Northern Nigeria]
+        1903: solr.-gen. [Northern Nigeria]
+        1904: acting attorney-general [Northern Nigeria]
+        1905: acting attorney-general [Northern Nigeria]
+        1906: acting attorney-general [Northern Nigeria]
+        1908: acting attorney-general [Northern Nigeria]
+        1908: acting chief justice [Northern Nigeria]
+        1909: acting chief justice [Northern Nigeria]
+        1910: acting chief justice [Northern Nigeria]
+        1910: puisne judge [Northern Nigeria]
+        1912: acting chief justice [Northern Nigeria]
+        1913: acting chief justice [Sierra Leone Colony and Protectorate]
+        1913: judge of the circuit court of the protectorate and puisne judge of the supreme court of the colonial of Sierra Leone [Sierra Leone Colony and Protectorate]
+        1914: acting chief justice [Sierra Leone Colony and Protectorate]
+        1916: acting chief justice [Sierra Leone Colony and Protectorate]
+
+########## RECORD 41781-493#0
+GAZETTE: Keith Lyndell Gordon | title: None | postnominals: Esq. | prior post: Puisne Judge, Windward and Leeward Islands
+  office: Puisne Judge of Her Majesty's Supreme Court | territory: British Guiana | date: 4 August 1959
+  text: Keith Lyndell Gordon, Esq., (Puisne Judge, Windward and Leeward Islands) to be Puisne Judge of Her Majesty's Supreme Court of British Guiana. August 1959.
+CANDIDATES (1 found, 1 shown):
+  [A] K. L. GORDON | born 1906 | Colonial Office List editions 1951-1963
+        1938: police magistrate [Grenada Colony]
+        1942: crown attorney [Dominica Colony]
+        1943: magistrate [Trinidad and Tobago]
+        1954: puisne judge
+        1959: B. [British Guiana]
+
+########## RECORD 22736-6744#0
+GAZETTE: Henry Fitzharding Berkeley Maxse | title: Major | postnominals: None | prior post: None
+  office: Lieutenant-Governor | territory: Heligoland | date: 1863-05-14
+  text: Major Henry Fitzharding Berkeley Maxse to be Lieutenant-Governor of the Island of Heligoland.
+CANDIDATES (2 found, 2 shown):
+  [A] None MAXSE | born None | Colonial Office List editions 1867-1867
+        1849: entered the army
+        1854: aide-de-camp to Lord Cardigan
+        1863: lieut.-governor of Heligoland [Heligoland]
+  [B] H. F. BERKELEY MAXSE | born None | Colonial Office List editions 1877-1883
+        1849: entered the army
+        1854: aide-de-camp to Lord Cardigan
+        1863: Lieutenant-governor [Heligoland]
+        1864: governor [Heligoland]
+        1881: Governor [Colony of Newfoundland]
+
+########## RECORD 23139-4031#0
+GAZETTE: John Peter Grant | title: Sir | postnominals: K.C.B. | prior post: None
+  office: Captain-General and Governor-in-Chief | territory: Jamaica | date: 1866-07-16
+  text: Sir John Peter Grant, K.C.B., to be Captain-General and Governor-in-Chief of the Island of Jamaica, and the territories depending thereon.
+CANDIDATES (13 found, 10 shown):
+  [A] JOHN PETER GRANT | born None | Colonial Office List editions 1867-1890
+        ?: transferred to the foreign department [Indian Empire (British Raj)]
+        1828: entered the Bengal civil service [Bengal Presidency (Company)]
+        1837: secretary to the Indian law commission [Bengal Presidency (Company)]
+        1844: commissioner for the debts of the Raja of Mysore [Bengal Presidency (Company)]
+        1848: secretary to the government of Bengal [Bengal Presidency (Company)]
+        1852: secretary to the governor-general of India in council (home department) [Indian Empire (British Raj)]
+        1854: member of the council of India [Indian Empire (British Raj)]
+        1859: lieut.-governor of Bengal [Bengal Presidency (Company)]
+        1866: governor of Jamaica [Jamaica]
+  [B] JOHN PETER GRANT | born None | India Office List editions 1886-1892
+        ?: deputy accountant and civil auditor [Indian Empire (British Raj)]
+        ?: served in the revenue and judicial departments
+        1826: appointed to the Bengal civil service
+        1833: deputy collector
+        1834: assistant secretary and deputy secretary to government [Indian Empire (British Raj)]
+        1834: officiated as secretary [Indian Empire (British Raj)]
+        1835: deputy secretary to governments of India and Bengal, judicial and revenue departments [Indian Empire (British Raj)]
+        1835: deputy secretary to governments of India and Bengal, judicial and revenue departments
+        1835: officiating superintendent of the botanical gardens [Indian Empire (British Raj)]
+        1835: officiating superintendent of the botanical gardens
+        1836: junior member and secretary, prison discipline committee [Indian Empire (British Raj)]
+        1836: junior member and secretary, prison discipline committee
+        1837: officiating secretary, Indian law committee [Indian Empire (British Raj)]
+        1837: officiating secretary, Indian law committee
+        1838: officiating secretary to government of India, legislative, judicial, and revenue departments [Indian Empire (British Raj)]
+        1838: officiating secretary to government of India, legislative, judicial, and revenue departments
+        1839: deputy secretary, general and financial departments [Indian Empire (British Raj)]
+        1839: deputy secretary, general and financial departments
+        1839: private secretary to governor-general [Indian Empire (British Raj)]
+        1839: private secretary to governor-general
+        1840: deputy accountant-general [Indian Empire (British Raj)]
+        1840: deputy accountant-general
+        1840: ex-officio director of bank of Bengal [Indian Empire (British Raj)]
+        1840: ex-officio director of bank of Bengal
+        1840: junior secretary, financial branch [Indian Empire (British Raj)]
+        1840: junior secretary, financial branch
+        1844: commissioner for payment of Mysore debts [Indian Empire (British Raj)]
+        1844: commissioner for payment of Mysore debts
+        1847: commissioner for enquiry into proceedings regarding Meriah sacrifices [Indian Empire (British Raj)]
+        1848: secretary to Indian law commission [Indian Empire (British Raj)]
+  [C] JAMES MEYER GRANT | born None | Colonial Office List editions 1867-1867
+        1848: crown and colony surveyor [St. Vincent Colony]
+        1849: clerk in the treasury [St. Vincent Colony]
+        1854: member of the legislative council [St. Vincent Colony]
+        1854: treasurer [St. Vincent Colony]
+        1856: executive councillor [St. Vincent Colony]
+        1859: speaker of the assembly [St. Vincent Colony]
+        1860: assistant justice of the supreme court of judicature [St. Vincent Colony]
+        1862: colonial secretary and administrator of the government [Saint Lucia Colony]
+  [D] JOHN GRANT | born None | Colonial Office List editions 1867-1883
+        ?: Keeper of the common gaol [Trinidad and Tobago]
+  [E] JOHN GLASGOW GRANT | born None | Colonial Office List editions 1867-1890
+        ?: barrister-at-law [Barbados Colony]
+        ?: commissioner of probates [Barbados Colony]
+        ?: master in chancery [Barbados Colony]
+        ?: Member of legislative council [Barbados Colony]
+        ?: member of the local legislature [Barbados Colony]
+        ?: secretary and actuary of savings' bank [Barbados Colony]
+        ?: speaker, house of assembly [Barbados Colony]
+        ?: speaker of the house of assembly [Barbados Colony]
+        ?: various high judicial and other appointments [Barbados Colony]
+  [F] None GRANT | born None | Colonial Office List editions 1883-1883
+        1881: Chief secretary and minister of public instruction [Victoria (Colony)]
+  [G] J. M. GRANT | born None | Colonial Office List editions 1886-1890
+        1881: Chief secretary and minister of public instruction [Victoria (Colony)]
+  [H] JAS. MURRAY GRANT | born None | Colonial Office List editions 1894-1905
+        1857: volunteer
+        1861: employed in military survey [Cape Colony]
+        1866: served [Basutoland]
+        1867: Inspector F.A.M. police
+        1867: retired from Imperial army
+        1869: served
+        1872: member of two special commissions of inquiry into native affairs
+        1873: commanded a column sent in pursuit of the Zulus under Langalibalele
+        1873: first class inspector, F.A.M.P.
+        1876: acting chief magistrate
+        1877: employed in making a military survey
+        1877: staff officer, colonial forces
+        1878: acting R.M.
+        1878: transferred to C.M.R., as senior captain
+        1879: honorary majority
+        1880: commanded C.M.R.
+        1881: commanded left wing C.M.R.
+        1881: in charge of base and lines of communication
+        1881: on a special mission to Pondo chief Umquikela
+        1884: in command of all colonial troops east of the Kei
+        1892: Lieut.-Col.
+  [I] J. G. GARROW GRANT | born None | India Office List editions 1886-1921
+        1863: medical inspector and protector of labourers [Indian Empire (British Raj)]
+        1863: medical inspector and protector of labourers [Indian Empire (British Raj)]
+        1870: special duty
+        1871: protector of emigrants and superintendent of labour transports [Indian Empire (British Raj)]
+        1874: superintendent of emigration [Indian Empire (British Raj)]
+  [J] JOHN ANDREW GRANT | born None | India Office List editions 1886-1897
+        1878: assistant commissioner [Punjab Province]
+        1878: officiating deputy commissioner [Punjab Province]
+        1878: officiating judicial assistant [Punjab Province]
+        1880: served under the foreign department, government of India [Punjab Province]
+        1880: served under the foreign department, govt. of India [Punjab Province]
+        1883: assistant settlement officer [Indian Empire (British Raj)]
+        1883: settlement officer [Punjab Province]
+        1884: officiating junior secretary to financial commissioner [Indian Empire (British Raj)]
+        1884: officiating settlement officer [Indian Empire (British Raj)]
+        1885: officiating deputy commissioner [Indian Empire (British Raj)]
+        1885: officiating registrar, chief court [Indian Empire (British Raj)]
+        1885: officiating registrar, chief court [Punjab Province]
+        1885: on special duty [Punjab Province]
+        1887: assistant commissioner, 2nd grade [Indian Empire (British Raj)]
+        1888: settlement officer [Punjab Province]
+
+########## RECORD 26068-28750#0
+GAZETTE: Patrick Fletcher Macleod | title: None | postnominals: None | prior post: Medical Officer of No. 1 District and Medical Superintendent of the Lunatic Asylum in Grenada
+  office: Official Member of the Legislative Council of that Island, so long as he shall hold the said offices | territory: Grenada | date: 1890-07-07
+  text: Patrick Fletcher Macleod, Medical Officer of No. 1 District and Medical Superintendent of the Lunatic Asylum in Grenada, to be an Official Member of the Legislative Council of that Island, so long as he shall hold the said offices. (H. 4607.)
+CANDIDATES (1 found, 1 shown):
+  [A] P. F. MACLEOD | born None | Colonial Office List editions 1883-1900
+        1881: Medical officer
+
+########## RECORD 22000-1448#6
+GAZETTE: Nicolas Gustave Bestel | title: None | postnominals: Esq. | prior post: None
+  office: Second Puisne Judge of the Supreme Court | territory: Mauritius | date: 1857-05-08
+  text: Nicolas Gustave Bestel, Esq., to be Second Puisne Judge of the Supreme Court of the Colony of Mauritius
+CANDIDATES (1 found, 1 shown):
+  [A] NICHOLAS GUSTAVE BESTEL | born None | Colonial Office List editions 1867-1890
+        ?: acting first judge of the vice-admiralty court [Mauritius]
+        1832: third judge of the court of appeal [Mauritius]
+        1833: vice-president of the same [Mauritius]
+        1843: additional substitute to the procureur and advocate-general [Mauritius]
+        1854: senior district magistrate of Port Louis [Mauritius]
+        1855: second puisne judge of the supreme court [Mauritius]
+        1858: first puisne judge [Mauritius]
+        1882: third judge of the court of appeal [Mauritius]
+        1883: vice-president of the same [Mauritius]
+
+########## RECORD 34273-6672#1
+GAZETTE: Launcelot William Gregory Eccles | title: None | postnominals: Esq., M.C. | prior post: Commissioner for Lands and Mines
+  office: Nominated Official Member of the Legislative Council | territory: Northern Rhodesia | date: 1936-04-02
+  text: Harold Francis Cartmel-Robinson, Esq., O.B.E. (Provincial Commissioner, Southern Province), Launcelot William Gregory Eccles, Esq., M.C. (Commissioner for Lands and Mines), Claude John Lewin, Esq., M.C. (Director of Agriculture), and William Fairley, Esq. (Chief Engineer, Public Works Department), to be Nominated Official Members of the Legislative Council of Northern Rhodesia. Admiralty, 6th April, 1936.R.N.R. His Majesty The KING
+CANDIDATES (1 found, 1 shown):
+  [A] LAUNCELOT WILLIAM GREGORY ECCLES | born 1890 | Colonial Office List editions 1932-1949
+        1912: assistant surveyor [Northern Rhodesia]
+        1912: assistant surveyor [Northern Rhodesia]
+        1912: assistant surveyor
+        1914: on military service, capt.
+        1914: on war service
+        1921: assistant exmr., diagrams
+        1922: acting chief surveyor
+        1924: deputy director, surveys and examiner, diagrams and surveys
+        1924: deputy director, surveys [Northern Rhodesia]
+        1925: acting director, surveys
+        1928: acting director, surveys
+        1931: acting director, surveys
+        1933: commissioner, lands and mines
+        1933: commissioner, lands, mines and local government [Northern Rhodesia]
+        1933: M.L.C.
+        1935: commissioner, lands and mines
+        1936: commissioner, lands, mines and surveys
+        1936: M.L.C.
+        1942: chairman, lands commission [Northern Rhodesia]
+        1942: commissioner, lands, mines and surveys [Northern Rhodesia]
+        1944: chairman, African housing commission [Northern Rhodesia]
+        1944: chairman, land tenure committee [Northern Rhodesia]
+        1946: commissioner, local government and African housing [Northern Rhodesia]
+
+########## RECORD 29939-18582#0
+GAZETTE: Lewis Russell Grant | title: None | postnominals: Esq. | prior post: None
+  office: Unofficial Member of the Legislative Council | territory: British Honduras | date: 1917-02-10
+  text: Lewis Russell Grant, Esq., to be an Unofficial Member of the Legislative Council of the Colony of British Honduras. TRADING WITH THE ENEMY AMENDMENT ACT, 1916
+CANDIDATES (3 found, 3 shown):
+  [A] LIONEL KEITH GRANT | born 1875 | Colonial Office List editions 1936-1936
+        1894: ent. civil service [Barbados Colony]
+        1913: chief clerk post office [Barbados Colony]
+        1926: accountant [Barbados Colony]
+        1927: acting colonial postmaster [Barbados Colony]
+        1931: chief clerk, audit office [Barbados Colony]
+        1934: audr.-gen. [Barbados Colony]
+  [B] Lachlan Colvile Patrick MacAlpine GRANT | born 1902 | Colonial Office List editions 1951-1951
+        1925: assistant division engineer (tel.) [Indian Empire (British Raj)]
+        1931: division engineer [Indian Empire (British Raj)]
+        1943: director, tels. [Indian Empire (British Raj)]
+        1947: P.M.G. [Indian Empire (British Raj)]
+        1949: chief engineer, posts. and tels. [Fiji]
+  [C] LACHLAN COLVILLE PATRICK MAC-ALPINE GRANT | born 1902 | India Office List editions 1938-1947
+        1925: assistant division engineer [Indian Empire (British Raj)]
+        1927: division engineer [Indian Empire (British Raj)]
+        1935: p.a. to chief engineer [Indian Empire (British Raj)]
+        1938: assistant deputy dir.-genl. (engrg.) [Indian Empire (British Raj)]
+        1944: director tels. [Indian Empire (British Raj)]
+
+########## RECORD 32440-148103#0
+GAZETTE: Frederick Ephraim Eve and William Richard Clift | title: None | postnominals: None | prior post: None
+  office: superintend the transfer of Lascars or other persons at Tilbury and to grant the certificate required under section 125 of the Merchant Shipping Act, 1894 (57 and 58 Vic., cap | territory: None | date: 1921-08-30
+  text: Frederick Ephraim Eve and William Richard Clift to superintend the transfer of Lascars or other persons at Tilbury and to grant the certificate required under section 125 of the Merchant Shipping Act, 1894 (57 and 58 Vic., cap. 60)
+CANDIDATES (1 found, 1 shown):
+  [A] FRANK CHARLES LECHMERE CLIFT | born 1882 | India Office List editions 1921-1945
+        ?: Indian Service of Engrs. [Indian Empire (British Raj)]
+        1905: assistant engineer [Indian Empire (British Raj)]
+        1916: executive engineer [Indian Empire (British Raj)]
+        1917: military duty [Indian Empire (British Raj)]
+        1929: officiating suptg. engineer [Indian Empire (British Raj)]
+        1931: suptg. engineer [Indian Empire (British Raj)]
+
+########## RECORD 24861-5878#0
+GAZETTE: Henry Rawlins Pipon Schooles | title: None | postnominals: Esq. | prior post: None
+  office: Attorney-General | territory: British Honduras | date: 1880-07-03
+  text: Henry Rawlins Pipon Schooles, Esq., to be Attorney-General for the Colony of British Honduras.
+CANDIDATES (1 found, 1 shown):
+  [A] HENRY RAWLINS PIPON SCHOOLES | born 1850 | Colonial Office List editions 1883-1913
+        ?: ex-officio member of the federal and executive councils of the Leeward Islands [British Leeward Islands]
+        1874: member for Sandy Point legislative assem. of St. Kitts [Saint Kitts and Nevis Colony]
+        1876: acting attorney-general [British Leeward Islands]
+        1876: acting attorney-general of the Leeward Islands [British Leeward Islands]
+        1877: member for Sandy Point [Saint Kitts and Nevis Colony]
+        1879: member of the new legislative council of St. Kitts [Saint Kitts and Nevis Colony]
+        1880: attorney-general [British Honduras]
+        1880: attorney-general of British Honduras [British Honduras]
+        1880: senior elected member for St. Kitts of the federal council of the Leeward Islands [British Leeward Islands]
+        1880: senior member for St. Kitts of fed. council of the Leeward Is. [British Leeward Islands]
+        1881: chief justice [British Honduras]
+        1881: chief justice of British Honduras [British Honduras]
+        1883: attorney-general [Grenada Colony]
+        1886: attorney-general [Jamaica]
+        1896: attorney-general [Jamaica]
+        1905: chief justice [Gibraltar]
+
+########## RECORD 32842-8174#0
+GAZETTE: Nigel Bruce Burnside | title: None | postnominals: Esq., I.S.O. | prior post: None
+  office: Member of the Legislative Council | territory: Bahama Islands | date: 1923-07-05
+  text: Nigel Bruce Burnside, Esq., I.S.O., to be a Member of the Legislative Council of the Bahama Islands.
+CANDIDATES (1 found, 1 shown):
+  [A] NIGEL BRUCE BURNSIDE | born None | Colonial Office List editions 1886-1923
+        1879: 3rd clerk, survr.-gen.'s department [Bahamas Colony]
+        1879: Third clerk, surveyor general's department [Bahamas Colony]
+        1880: acting clerk board of public works [Bahamas Colony]
+        1881: acting clerk board of public works [Bahamas Colony]
+        1881: clerk to the legislative council [Bahamas Colony]
+        1882: acting clerk board of public works [Bahamas Colony]
+        1882: 2nd clerk, survr.-gen.'s department [Bahamas Colony]
+        1882: second clerk, surveyor general's department [Bahamas Colony]
+        1883: 2nd clerk, colonial sec.'s department [Bahamas Colony]
+        1883: second clerk, colonial secretary's department [Bahamas Colony]
+        1884: acting clerk, colonial secretary's department [Bahamas Colony]
+        1886: priv. secretary to administrator, E. B. A. Taylor, C.M.G. [Bahamas Colony]
+        1887: clerk, board of public works [Bahamas Colony]
+        1887: clerk, colonial sec.'s department [Bahamas Colony]
+        1889: acting colonial secretary [Bahamas Colony]
+        1890: acting colonial secretary [Bahamas Colony]
+        1891: acting colonial secretary [Bahamas Colony]
+        1898: acting recvr.-gen. [Bahamas Colony]
+        1899: acting colonial secretary [Bahamas Colony]
+        1899: acting recvr.-gen. [Bahamas Colony]
+        1904: auditor of public accts. [Bahamas Colony]
+        1908: acting colonial secretary [Bahamas Colony]
+        1910: acting rec.-gen. [Bahamas Colony]
+        1920: acting rec.-gen. and treasurer [Bahamas Colony]
+        1921: acting recr.-gen. and temporary member, executive council [Bahamas Colony]
+
+########## RECORD 34644-13109#0
+GAZETTE: Clive Gerard Liddell | title: Lieutenant-General Sir | postnominals: K.C.B., C.M.G., C.B.E., D.S.O. | prior post: None
+  office: Governor and Commander-in-Chief of the City and Garrison | territory: Gibraltar | date: 1939-07-11
+  text: Lieutenant-General Sir Clive Gerard Liddell, K.C.B., C.M.G., C.B.E., D.S.O., to be Governor and Commander-in-Chief of the City and Garrison of Gibraltar.
+CANDIDATES (1 found, 1 shown):
+  [A] Clive Gerard LIDDELL | born 1883 | Colonial Office List editions 1940-1951
+        1902: ent. army
+        1908: adjt.
+        1908: capt.
+        1912: staff capt., 6 district, N. command
+        1914: service European War
+        1916: D.A.A. and Q.M.G.
+        1917: A.A.G., W.O.
+        1919: instr., staff college
+        1923: deputy administration, Br. Empire Exhibn.
+        1927: Imp. Defence college
+        1928: G.S.O., 1st gr., W.O.
+        1931: comdr., 8th Infy. Brig.
+        1933: maj.-gen.
+        1935: comdr., 4th Divn.
+        1935: comdr., 47th (2nd London) Divn., T.A.
+        1937: adjt.-gen. to Forces
+        1938: lieut.-gen.
+        1939: governor and c.-in-c., Gib. [Gibraltar]
+        1941: general
+        1941: inspr.-gen. for training
+        1943: governor Royal Hosp., Chelsea [United Kingdom (metropole)]
+
+########## RECORD 32529-49795#0
+GAZETTE: Alfred Edward Martineau | title: None | postnominals: Esquire | prior post: Indian Civil Service
+  office: one of the Judges of the High Court of Judicature | territory: Lahore | date: 1921-11-17
+  text: Alfred Edward Martineau, Esquire, Indian Civil Service, to be one of the Judges of the High Court of Judicature at Lahore, in the place of Mr. Justice Samuel Wilberforce, Indian Civil Service, who has retired
+CANDIDATES (1 found, 1 shown):
+  [A] ALFRED EDWARD MARTINEAU | born None | India Office List editions 1890-1926
+        1889: assistant commissioner [Punjab Province]
+        1889: officiating district judge [Punjab Province]
+        1889: officiating registrar, chief court [Punjab Province]
+        1894: officiating registrar
+        1898: district judge [Punjab Province]
+        1904: divisional judge [Punjab Province]
+        1913: district and sess. judge [Punjab Province]
+        1918: temporary additional judge, chief court [Punjab Province]
+        1919: officiating judge, high court [Punjab Province]
+        1921: judge, high court [Punjab Province]
+
+########## RECORD 28360-44161#0
+GAZETTE: Albert Earnshaw | title: None | postnominals: Esq. | prior post: Stipendiary Magistrate, British Guiana
+  office: Puisne Judge of the Supreme Court | territory: Gold Coast | date: 1910-04-23
+  text: Albert Earnshaw, Esq. (Stipendiary Magistrate, British Guiana), to be a Puisne Judge of the Supreme Court of the Gold Coast.
+CANDIDATES (1 found, 1 shown):
+  [A] ALBERT EARNSHAW | born 1865 | Colonial Office List editions 1905-1920
+        1904: police magistrate and coroner
+        1905: acting M.L.C. [Grenada Colony]
+        1905: ditto S. (or 1st) division, and escheator-gen. [Grenada Colony]
+        1906: stipendiary magistrate [British Guiana]
+        1907: acting puisne judge [British Guiana]
+        1909: acting puisne judge [British Guiana]
+        1909: puisne judge [British Gold Coast]
+        1911: puisne judge [British Guiana]
+        1913: acting chief justice [British Guiana]
+        1914: puisne judge [Straits Settlements]
+        1917: judicial commissioner [Federated Malay States]
+        1919: acting chief judicial commissioner [Federated Malay States]
+
+########## RECORD 39139-6475#0
+GAZETTE: Gerald Humphrey Smith | title: None | postnominals: Esq. | prior post: None
+  office: Appointed Member of the Executive Council | territory: the Gambia | date: 2 February 1951
+  text: Gerald Humphrey Smith, Esq., to be an Appointed Member of the Executive Council of the Gambia
+CANDIDATES (14 found, 10 shown):
+  [A] G. H. SMITH | born 1911 | Colonial Office List editions 1940-1953
+        1934: cadet [Uganda]
+        1936: assistant district officer [Uganda]
+        1939: polit. officer [Aden Colony]
+        1944: Hadhramaut famine relief commissioner [Aden Protectorate]
+        1946: secon., C.O. [Aden Protectorate]
+        1948: administration officer [Gambia Colony and Protectorate]
+        1950: senior commissioner [Gambia Colony and Protectorate]
+  [B] GEORGE SMITH | born 1858 | Colonial Office List editions 1888-1937
+        ?: secretary to the committee for the representation of Cyprus at the Colonial and Indian Exhibition [Cyprus]
+        1877: acting district commissioner
+        1878: Clerk, lower division
+        1878: district commissioner
+        1878: entd war office
+        1879: clerk, chief sec.'s office [Cyprus]
+        1879: clerk in chief secretary's office [Cyprus]
+        1879: Transfd. from W.O. to chief sec.'s office [Cyprus]
+        1879: Transferred from War Office to chief secretary's office [Cyprus]
+        1880: district commissioner
+        1881: chief clerk [Cyprus]
+        1883: assistant to chief secretary [Cyprus]
+        1883: sub. collector, customs
+        1886: acting director of survey [Cyprus]
+        1886: as secretary, colonial and Ind. Exhib. committee
+        1886: clerk to legislative council [Cyprus]
+        1887: secretary to Queen's Jubilee Memorial committee
+        1888: acting chief secretary [Cyprus]
+        1888: member of executive council [Cyprus]
+        1889: chief clerk and warehouse kpr., customs [Lagos Colony]
+        1891: commissioner of Papho [Cyprus]
+        1892: acting district commissioner
+        1892: president mun. commission [Cyprus]
+        1895: official member of legislative council [Cyprus]
+        1895: registr.-gen. [Cyprus]
+        1903: acting Br. del. of Evcaf, under conven. with Turkey
+        1903: acting British delegate of Evcaf
+        1903: acting principal forest officer
+        1903: acting principal forest officer [Cyprus]
+        1904: acting director of agriculture
+  [C] Gordon Miller SMITH | born 1909 | Colonial Office List editions 1948-1951
+        1928: clerk
+        1946: assistant superintendent, police (Q.M.) [Kenya, Colony & Protectorate of]
+  [D] G. C. SMITH | born 1896 | Colonial Office List editions 1948-1954
+        1914: military service
+        1929: assistant inspector, police [Northern Rhodesia]
+        1933: inspector [Northern Rhodesia]
+        1938: chief inspector [Northern Rhodesia]
+        1941: assistant superintendent [Northern Rhodesia]
+        1948: superintendent [Northern Rhodesia]
+        1950: senior [Northern Rhodesia]
+        1951: deputy commissioner [Northern Rhodesia]
+  [E] G. A. SMITH | born 1907 | Colonial Office List editions 1953-1960
+        1937: printing department [Federated Malay States]
+        1942: interned
+        1946: superintendent [Federated Malay States]
+        1949: deputy government printer
+        1953: government printer
+  [F] G. G. SMITH | born 1909 | Colonial Office List editions 1951-1962
+        1936: short service commission, R.A.M.C.
+        1939: military service
+        1946: medical officer [British Honduras]
+        1952: D.M.S. [British Honduras]
+        1956: suptg. M.O. specialist
+  [G] G. SMITH | born 1910 | Colonial Office List editions 1955-1965
+        1946: assistant signals officer
+        1948: chief telecoms, officer [Northern Rhodesia]
+        1953: director, civil aviation [Malta]
+        1959: superintendent, civil aviation [Fiji]
+        1963: contlr., trans. and civil avia.
+  [H] A. G. SMITH | born 1912 | Colonial Office List editions 1958-1965
+        1946: education officer, gr. I [Mauritius]
+        1949: principal, teachers train. college [Mauritius]
+        1953: education officer [Sarawak]
+        1961: senior education officer [Sarawak]
+        1962: deputy director education [Sarawak]
+  [I] A. G. SMITH | born 1925 | Colonial Office List editions 1962-1965
+        1944: military service, Army, capt.
+        1950: administration officer [Nyasaland]
+        1960: secretary infmn. department [Nyasaland]
+        1962: infmn. officer [Nyasaland]
+  [J] G. E. F. SMITH | born 1903 | Colonial Office List editions 1948-1965
+        1926: cadet [Northern Rhodesia]
+        1929: district officer [Northern Rhodesia]
+        1947: prov. commissioner [Northern Rhodesia]
+        1951: senior [Northern Rhodesia]
+        1956: supervisor, o'seas service courses
+

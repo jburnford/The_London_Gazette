@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.log
+# large data lives outside the repo (see README)
+/pdfs/
+/chandra2*/
+kg_notices/
+*.jsonl
+!kg/**/eval*/*.jsonl
