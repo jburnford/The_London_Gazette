@@ -5,6 +5,7 @@ import { initialState, filterIndices } from "./state.js";
 const $ = (id) => document.getElementById(id);
 const views = [];
 let ctx = null;
+let textTimer = null;
 let current = []; // indices matching every filter, as last rendered
 
 function showError(message) {
@@ -46,7 +47,8 @@ function render() {
   const [lo, hi] = meta.years;
   $("summary").textContent =
     `${idx.length.toLocaleString()} of ${data.n.toLocaleString()} records · ${state.from ?? lo}–${state.to ?? hi}`;
-  const view = { ...ctx, idx, idxNoYears, idxNoTerritory };
+  // Views report changes only through their callbacks; they must not mutate state.
+  const view = { ...ctx, state: Object.freeze({ ...state }), idx, idxNoYears, idxNoTerritory };
   for (const v of views) v.update(view);
 }
 
@@ -62,16 +64,23 @@ function readYear(input) {
   return Math.min(hi, Math.max(lo, Math.round(Number(input.value))));
 }
 
+// Apply a pending text search now. Anything reading `current` (e.g. the CSV download) must call this first.
+function flushText() {
+  clearTimeout(textTimer);
+  const text = $("f-text").value;
+  if (text !== ctx.state.text) setState({ text });
+}
+
 function bindControls() {
   $("f-imperial").addEventListener("change", (e) => setState({ imperial: e.target.checked }));
   $("f-consular").addEventListener("change", (e) => setState({ consular: e.target.checked }));
   $("f-territory").addEventListener("change", (e) => setState({ territory: toIndex(e.target.value) }));
   $("f-kind").addEventListener("change", (e) => setState({ kind: toIndex(e.target.value) }));
-  let timer;
-  $("f-text").addEventListener("input", (e) => {
-    clearTimeout(timer);
-    timer = setTimeout(() => setState({ text: e.target.value }), 150);
+  $("f-text").addEventListener("input", () => {
+    clearTimeout(textTimer);
+    textTimer = setTimeout(flushText, 150);
   });
+  $("f-text").addEventListener("change", flushText); // blur or Enter
   const years = () => {
     let from = readYear($("f-from"));
     let to = readYear($("f-to"));
@@ -80,7 +89,10 @@ function bindControls() {
   };
   $("f-from").addEventListener("change", years);
   $("f-to").addEventListener("change", years);
-  $("f-reset").addEventListener("click", () => setState(initialState()));
+  $("f-reset").addEventListener("click", () => {
+    clearTimeout(textTimer);
+    setState(initialState());
+  });
 }
 
 function createViews() {
@@ -111,10 +123,15 @@ async function start() {
   }
   $("versions").textContent =
     `Parser ${ctx.meta.parser_versions.join(", ")}, linker ${ctx.meta.linker_version}, built ${ctx.meta.built}.`;
-  bindControls();
-  createViews();
-  syncControls();
-  render();
+  try {
+    bindControls();
+    createViews();
+    syncControls();
+    render();
+  } catch (e) {
+    $("summary").textContent = "";
+    showError(e.message);
+  }
 }
 
 start();

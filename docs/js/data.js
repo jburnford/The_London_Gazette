@@ -1,9 +1,22 @@
 // Loading and decoding the explorer's data files. No DOM, so it can be tested with node --test.
 
+// Lower-case and strip diacritics, so "senor" finds "Señor". Used for both the search column and the query.
+export const normalizeText = (s) => s.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
+
+const COLUMNS = ["date", "year", "basis", "subtype", "kind", "terr", "terr_printed", "name", "office", "link"];
+
 export function decodeRecords(raw) {
   const n = raw.id.length;
+  for (const c of COLUMNS) {
+    if (!Array.isArray(raw[c]) || raw[c].length !== n) {
+      throw new Error(`Couldn't read the records: column "${c}" has ${raw[c]?.length} values, expected ${n}`);
+    }
+  }
+  for (const v of ["imperial", "foreign_consular"]) {
+    if (!raw.codes?.subtype?.includes(v)) throw new Error(`Couldn't read the records: codes.subtype lacks "${v}"`);
+  }
   const search = new Array(n);
-  for (let i = 0; i < n; i++) search[i] = `${raw.name[i]} ${raw.office[i]}`.toLowerCase();
+  for (let i = 0; i < n; i++) search[i] = normalizeText(`${raw.name[i]} ${raw.office[i]}`);
   return {
     n,
     codes: raw.codes,
@@ -34,7 +47,11 @@ export async function fetchJSON(url) {
     throw new Error(`Couldn't load ${url}: ${e.message}`);
   }
   if (!response.ok) throw new Error(`Couldn't load ${url} (HTTP ${response.status})`);
-  return response.json();
+  try {
+    return await response.json();
+  } catch (e) {
+    throw new Error(`Couldn't read ${url}: ${e.message}`);
+  }
 }
 
 export async function loadAll(base = "data/") {

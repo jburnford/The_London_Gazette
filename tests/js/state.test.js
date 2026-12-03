@@ -32,6 +32,15 @@ test("text search is trimmed and case-insensitive over name and office", () => {
   assert.deepEqual(filterIndices(data, st({ text: "SECRETARY" })), [3]);
 });
 
+test("kind 0 is a real filter, not 'all'", () => {
+  assert.deepEqual(filterIndices(data, st({ consular: true, kind: 0 })), [0, 2, 3]);
+});
+
+test("text search ignores diacritics in the data and the query", () => {
+  assert.deepEqual(filterIndices(data, st({ consular: true, text: "senor" })), [1]);
+  assert.deepEqual(filterIndices(data, st({ consular: true, text: "SEÑOR" })), [1]);
+});
+
 test("year range is inclusive", () => {
   assert.deepEqual(filterIndices(data, st({ from: 1850, to: 1861 })), [0, 2]);
 });

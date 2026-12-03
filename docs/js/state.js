@@ -1,3 +1,5 @@
+import { normalizeText } from "./data.js";
+
 // Filter state and counting over the columnar records. No DOM, so it can be tested with node --test.
 // territory: null = all, -1 = records without a territory, else an index into territories.json.
 // kind: null = all, else an index into codes.kind. from/to: inclusive years, or null.
@@ -10,7 +12,7 @@ export function makeFilter(data, state, { ignoreYears = false, ignoreTerritory =
   const allowed = new Set();
   if (state.imperial) allowed.add(data.codes.subtype.indexOf("imperial"));
   if (state.consular) allowed.add(data.codes.subtype.indexOf("foreign_consular"));
-  const text = state.text.trim().toLowerCase();
+  const text = normalizeText(state.text.trim());
   const territory = ignoreTerritory ? null : state.territory;
   const from = ignoreYears ? null : state.from;
   const to = ignoreYears ? null : state.to;
