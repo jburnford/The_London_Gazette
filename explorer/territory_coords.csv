@@ -49,7 +49,7 @@ Federated Malay States,Q1400154,3.1597,101.7000,wikidata,
 Federation of Malaya,Q1479726,3.1500,101.6792,wikidata,
 Fiji,Q5148320,-17.6840,178.8401,wikidata,
 Gambia Colony and Protectorate,Q3557236,13.4531,-16.5775,wikidata,
-Georgia (colony),Q35086,-54.2500,-36.7500,wikidata,
+Georgia (colony),Q785035,32.0508,-81.1039,manual,capital: Savannah (Q83813)
 Gibraltar,Q1410,36.1400,-5.3500,wikidata,
 Gilbert and Ellice Islands,Q1050859,1.2600,173.0200,wikidata,
 Grenada Colony,Q3116419,12.1286,-61.6869,wikidata,
@@ -79,7 +79,7 @@ New Jersey,Q2335128,40.2000,-74.4250,wikidata,
 New South Wales,,-33.8678,151.2100,manual,capital: Sydney (Q3130)
 New York (colony),,40.7128,-74.0061,manual,capital: New York City (Q60)
 New Zealand,Q664,-41.2000,174.0000,wikidata,
-North Carolina,Q2334526,35.7500,-83.0000,wikidata,
+North Carolina,Q2334526,35.1083,-77.0444,manual,capital: New Bern (Q1002490)
 North-West Frontier Province,,34.0144,71.5675,manual,capital: Peshawar (Q1113311)
 Northern Nigeria,Q585408,9.8000,6.1500,wikidata,
 Northern Rhodesia,Q953903,-14.5000,27.5000,wikidata,
