@@ -1,0 +1,135 @@
+label,qid,lat,lon,source,note
+Aden Colony,Q49910,12.8000,45.0333,wikidata,
+Alberta,Q1951,54.5000,-115.0000,wikidata,
+Antigua Colony,,17.1211,-61.8447,manual,capital: St. John's (Q36262)
+Ashanti,,6.7000,-1.6250,manual,capital: Kumasi (Q182059)
+Assam Province (Restored),Q17513379,26.1400,91.7700,wikidata,
+Bahamas Colony,,25.0781,-77.3386,manual,capital: Nassau (Q2467)
+Barbados Colony,,13.0975,-59.6167,manual,capital: Bridgetown (Q36168)
+Basutoland,Q2340665,-29.5167,27.8000,wikidata,
+Bechuanaland Protectorate,Q747314,-24.6535,25.9044,wikidata,
+Bengal Presidency (Company),Q817165,22.5411,88.3378,wikidata,
+Berbice,Q675322,6.2337,-57.5430,wikidata,
+Bermuda,Q23635,32.3200,-64.7400,wikidata,
+Bihar and Orissa,Q4907084,21.0000,86.3000,wikidata,
+Bombay Presidency (Company),Q891827,18.9667,72.8333,wikidata,
+British Cameroons,Q1028835,4.1667,9.2333,wikidata,
+British Central Africa Protectorate,Q2642989,-15.3833,35.3333,wikidata,
+British Columbia,Q1973,54.5000,-124.5000,wikidata,
+British Gold Coast,Q503623,5.5500,-0.2167,wikidata,
+British Guiana,Q918126,5.0000,-58.7500,wikidata,
+British Honduras,Q1643555,17.0667,-88.7000,wikidata,
+British Leeward Islands,Q1796551,17.0833,-61.8000,wikidata,
+British New Guinea,Q2645837,-9.4789,147.1494,wikidata,
+British North Borneo,Q1147441,5.2500,117.0000,wikidata,
+British Solomon Islands,Q13410267,-9.4351,159.9510,wikidata,
+British Somaliland,Q662653,9.5606,44.0547,wikidata,
+British Togoland,Q797527,6.3953,0.4703,wikidata,
+British Virgin Islands,Q25305,18.4450,-64.5400,wikidata,
+British Western Pacific Territories,,-18.1267,178.4400,manual,capital: Suva (Q38807)
+British Windward Islands,Q2660774,13.2500,-61.2000,wikidata,
+Burma,,16.7950,96.1600,manual,main port: Yangon (Rangoon) (Q37995)
+Cape Breton,,46.1378,-60.1828,manual,"capital: Sydney, Nova Scotia (Q932261)"
+Cape Colony,Q370736,-33.0000,18.0000,wikidata,
+Central Provinces,Q521864,21.1500,79.0900,wikidata,
+Ceylon,Q918153,6.9167,79.8333,wikidata,
+Colony and Protectorate of Nigeria,,6.4561,3.3936,manual,capital: Lagos (Q8673)
+Colony of Natal,Q1301901,-29.5833,30.4167,wikidata,
+Colony of Newfoundland,,47.5614,-52.7119,manual,capital: St. John's (Q2082)
+Colony of Vancouver Island,Q2510000,49.6333,-125.7000,wikidata,
+Commonwealth of Australia,Q408,-25.0000,133.0000,wikidata,
+Cyprus,,35.1725,33.3650,manual,capital: Nicosia (Q3856)
+Demerara,Q1185346,6.8121,-58.1701,wikidata,
+Dominica Colony,Q784,15.4167,-61.3333,wikidata,
+Dominion of Canada,Q16,56.0000,-109.0000,wikidata,
+East Africa Protectorate,Q876185,-4.0500,39.6667,wikidata,
+East Florida,,29.8947,-81.3144,manual,capital: St. Augustine (Q487988)
+Falkland Islands,Q9648,-51.7300,-59.2200,wikidata,
+Federated Malay States,Q1400154,3.1597,101.7000,wikidata,
+Federation of Malaya,Q1479726,3.1500,101.6792,wikidata,
+Fiji,Q5148320,-17.6840,178.8401,wikidata,
+Gambia Colony and Protectorate,Q3557236,13.4531,-16.5775,wikidata,
+Georgia (colony),Q35086,-54.2500,-36.7500,wikidata,
+Gibraltar,Q1410,36.1400,-5.3500,wikidata,
+Gilbert and Ellice Islands,Q1050859,1.2600,173.0200,wikidata,
+Grenada Colony,Q3116419,12.1286,-61.6869,wikidata,
+Griqualand West,Q2547918,-28.7500,24.7667,wikidata,
+Heligoland,Q3129772,54.1825,7.8853,wikidata,
+Hong Kong,Q1054923,22.2801,114.1603,wikidata,
+Indian Empire (British Raj),Q129286,22.5411,88.3378,wikidata,
+Ionian Islands,Q1063498,39.6170,19.9170,wikidata,
+Jamaica,Q2526023,17.9833,-76.8000,wikidata,
+"Kenya, Colony & Protectorate of",Q2538511,-4.0437,39.6668,wikidata,
+Labuan,,5.2803,115.2475,manual,"capital: Victoria, Labuan (Q2363616)"
+Lagos Colony,Q472146,6.4531,3.3958,wikidata,
+Lower Canada,Q1134180,50.0000,-69.0000,wikidata,
+Madras Presidency,Q1772596,13.0800,80.2700,wikidata,
+Malacca Settlement,,2.1889,102.2511,manual,main port: Malacca (Q61089)
+Malta,Q6744657,35.8986,14.5139,wikidata,
+Manitoba,Q1948,55.0000,-97.0000,wikidata,
+Maryland,Q2452027,38.1892,-76.4322,wikidata,
+Massachusetts Bay,,42.3603,-71.0578,manual,capital: Boston (Q100)
+Mauritius,Q12053604,-20.2000,57.5000,wikidata,
+Minorca,Q52636,39.9667,4.0833,wikidata,
+Montserrat,Q13353,16.7500,-62.2000,wikidata,
+New Brunswick (Province),Q1965,46.6000,-66.0000,wikidata,
+New Hampshire,Q1617382,43.0754,-70.7605,wikidata,
+New Hebrides,Q752431,-15.3425,167.0828,wikidata,
+New Jersey,Q2335128,40.2000,-74.4250,wikidata,
+New South Wales,,-33.8678,151.2100,manual,capital: Sydney (Q3130)
+New York (colony),,40.7128,-74.0061,manual,capital: New York City (Q60)
+New Zealand,Q664,-41.2000,174.0000,wikidata,
+North Carolina,Q2334526,35.7500,-83.0000,wikidata,
+North-West Frontier Province,,34.0144,71.5675,manual,capital: Peshawar (Q1113311)
+Northern Nigeria,Q585408,9.8000,6.1500,wikidata,
+Northern Rhodesia,Q953903,-14.5000,27.5000,wikidata,
+Nova Scotia (Province),Q1952,45.0000,-63.0000,wikidata,
+Nyasaland,Q1649306,-13.5000,34.0000,wikidata,
+Oil Rivers Protectorate,Q2566427,5.0910,6.3170,wikidata,
+Ontario,Q1904,50.0000,-85.0000,wikidata,
+Orange River Colony,Q1142179,-29.1000,26.2167,wikidata,
+Palestine,Q193714,31.7544,35.2367,wikidata,
+Pennsylvania,Q2475732,40.2960,-75.5090,wikidata,
+Prince Edward Island (Province),Q1978,46.4000,-63.2000,wikidata,
+Province of Canada,Q1121436,60.0000,-100.0000,wikidata,
+Province of Quebec (1763-1791),,46.8161,-71.2242,manual,capital: Quebec City (Q2145)
+Punjab Province,,31.5497,74.3436,manual,capital: Lahore (Q11739)
+Quebec,Q176,52.0000,-72.0000,wikidata,
+Queensland,,-27.4678,153.0278,manual,capital: Brisbane (Q34932)
+Rangoon (Burma),,16.7950,96.1600,manual,main port: Yangon (Rangoon) (Q37995)
+Saint Kitts and Nevis Colony,Q1637975,17.7500,-62.9167,wikidata,
+Saint Lucia Colony,,14.0108,-60.9894,manual,capital: Castries (Q41699)
+Sarawak,Q1658411,2.6310,113.5393,wikidata,
+Saskatchewan,Q1989,55.0000,-106.0000,wikidata,
+Senegambia,,16.0333,-16.5000,manual,"capital: Saint-Louis, Senegal (Q273779)"
+Seychelles,,-4.6236,55.4544,manual,capital: Victoria (Q3940)
+Sierra Leone Colony and Protectorate,Q30059027,8.5000,-11.5000,wikidata,
+Sind Province,Q7522091,26.1000,68.5600,wikidata,
+Singapore Crown Colony,Q4373718,1.3000,103.8500,wikidata,
+South Australia,Q35715,-30.0000,135.0000,wikidata,
+South Carolina,Q2513167,34.0000,-81.0000,wikidata,
+Southern Nigeria Protectorate,Q2062030,6.4500,3.4000,wikidata,
+Southern Rhodesia,Q750583,-19.0167,30.0167,wikidata,
+St. Helena,Q34497,-15.9650,-5.7150,wikidata,
+St. Vincent Colony,,13.1553,-61.2274,manual,capital: Kingstown (Q41474)
+Straits Settlements,Q376178,1.3667,103.8000,wikidata,
+"Sudan, Anglo-Egyptian",Q541455,15.6331,32.5331,wikidata,
+Swaziland,Q1050,-26.4833,31.4333,wikidata,
+Tanganyika Territory,Q158725,-6.8000,39.2833,wikidata,
+Tasmania,,-42.8833,147.3167,manual,capital: Hobart (Q40191)
+Tobago,,11.1833,-60.7333,manual,capital: Scarborough (Q966660)
+Tonga Protectorate,,-21.1344,-175.2019,manual,capital: Nukuʻalofa (Q38834)
+Transjordan,Q1121819,31.9575,35.9475,wikidata,
+Transvaal Colony,Q1187978,-25.0000,30.0000,wikidata,
+Trinidad and Tobago,,10.6667,-61.5167,manual,capital: Port of Spain (Q39178)
+Turks and Caicos Islands,Q18221,21.7800,-71.8000,wikidata,
+Uganda,Q1097943,0.0500,32.4600,wikidata,
+Union of South Africa,Q193619,-29.0000,24.0000,wikidata,
+United Provinces,Q2160037,25.4500,81.8500,wikidata,
+Upper Canada,Q795427,44.0000,-80.0000,wikidata,
+Victoria (Colony),,-37.8142,144.9631,manual,capital: Melbourne (Q3141)
+Virginia,Q1070529,37.2086,-76.7786,wikidata,
+Weihaiwei,Q15939896,37.5000,122.1000,wikidata,
+West Florida,Q4971241,30.4330,-87.1907,wikidata,
+Western Australia,Q57676556,-26.0000,121.0000,wikidata,
+Zanzibar,,-6.1667,39.2000,manual,capital: Zanzibar City (Q2222874)
