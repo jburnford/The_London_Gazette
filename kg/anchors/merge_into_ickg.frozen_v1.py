@@ -24,7 +24,12 @@ Reads the imperial appointment records and the v2 links, and writes a self-conta
 """
 import collections, csv, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from link_ickg import (load_kg, role_keys, roles_compatible, split_gazette_name, rec_year, ABBR, OUT as ANCH)
+import importlib.util
+# merge v1 ran with linker v2.1: load the frozen copy, not the live link_ickg
+_sp = importlib.util.spec_from_file_location("link_ickg_frozen_v2_1", os.path.join(os.path.dirname(os.path.abspath(__file__)), "link_ickg.frozen_v2.1.py"))
+_lk = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(_lk)
+load_kg, role_keys, roles_compatible, split_gazette_name, rec_year, ABBR, ANCH = (
+    _lk.load_kg, _lk.role_keys, _lk.roles_compatible, _lk.split_gazette_name, _lk.rec_year, _lk.ABBR, _lk.OUT)
 
 DST = os.path.expanduser("~/Documents/ceylon/col_matching/data/gazette")
 os.makedirs(DST, exist_ok=True)
@@ -58,7 +63,7 @@ ROLE_NODE = {
     "commissioner": ("Q524778", "commissioner"), "secretary": ("Q80687", "secretary"),
 }
 # most specific key first when an office carries several
-KEY_ORDER = [k for k, _ in __import__("link_ickg").ROLE_PATTERNS]
+KEY_ORDER = [k for k, _ in _lk.ROLE_PATTERNS]
 
 recs = [json.loads(l) for l in open(ANCH + "/colonial_appointments.jsonl")]
 recs = [r for r in recs if r["subtype"] == "imperial"]

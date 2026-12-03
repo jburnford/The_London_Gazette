@@ -33,8 +33,9 @@ Outputs (in /mnt/data/gazette/kg_anchors/):
 """
 import collections, csv, difflib, json, os, re, sys, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from territories import find_territories
-KG = os.path.expanduser("~/Documents/ceylon/col_matching/data")
+# v2.1 predates the v1.0 gazetteer changes (made after the 2026-12-01 review), so it used the v0.9 gazetteer
+from territories_frozen_v0_9 import find_territories
+KG =os.path.expanduser("~/Documents/ceylon/col_matching/data")
 OUT = "/mnt/data/gazette/kg_anchors"
 TITLES = {"SIR", "HON", "HONBLE", "HONOURABLE", "THE", "RIGHT", "RT", "REV", "REVEREND", "DR", "MR", "MRS", "MISS",
           "LADY", "LORD", "CAPTAIN", "CAPT", "MAJOR", "COLONEL", "COL", "GENERAL", "GEN", "LIEUTENANT", "LIEUT", "LT",

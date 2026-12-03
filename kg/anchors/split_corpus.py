@@ -3,7 +3,7 @@ Output: /mnt/data/gazette/kg_notices/notices_<decade>.jsonl.gz  (one row per not
 Each row: id, issue, date, year, seq, start, end, kind, cue, section, type, family, text"""
 import collections, csv, gzip, json, os, sys
 from multiprocessing import Pool
-sys.path.insert(0, os.path.expanduser("~/Documents/gazette_ocr/kg/step0"))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "step0"))   # this repo's kg/step0
 from segment import segment
 from classify import classify_issue
 G = "/mnt/data/gazette"; OUT = G + "/kg_notices"

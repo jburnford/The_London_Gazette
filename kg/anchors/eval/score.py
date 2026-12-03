@@ -15,10 +15,13 @@ PARSER = sys.argv[sys.argv.index("--parser") + 1] if "--parser" in sys.argv else
 if PARSER.startswith("parse_colonial."):          # file names with dots: load by path
     import importlib.util
     _sp = importlib.util.spec_from_file_location("pc_frozen", os.path.join(os.path.dirname(HERE), PARSER + ".py"))
-    _m = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(_m); parse_notice = _m.parse_notice
+    _m = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(_m)
 else:
-    parse_notice = importlib.import_module(PARSER).parse_notice
-from territories import find_territories
+    _m = importlib.import_module(PARSER)
+parse_notice = _m.parse_notice
+# gold territories are labelled with the scored parser's own gazetteer, so a frozen version is scored as it
+# was at the time (the live gazetteer would change its territory scores)
+find_territories = _m.find_territories
 
 SET = sys.argv[1]
 SHOW = int(sys.argv[sys.argv.index("--show-errors") + 1]) if "--show-errors" in sys.argv else 0
@@ -147,7 +150,7 @@ for k in ["ALL", "sub:imperial"]:
 print("  field accuracy on matched records:")
 for k in FIELDS:
     c = fld[k]
-    by = "  ".join(f"{e[2:4]}xx {fld_era[(k, e)]['ok']}/{fld_era[(k, e)]['n']}" for e in ["1700-1799", "1800-1861", "1862-1913", "1914-1960"] if fld_era[(k, e)]["n"])
+    by = "  ".join(f"{e} {fld_era[(k, e)]['ok']}/{fld_era[(k, e)]['n']}" for e in ["1700-1799", "1800-1861", "1862-1913", "1914-1960"] if fld_era[(k, e)]["n"])
     print(f"    {k:14s} {c['ok']}/{c['n']} = {c['ok']/max(1,c['n']):.2f}   [{by}]")
 with open(f"{HERE}/errors_{SET}.jsonl", "w") as f:
     for x in errors: f.write(json.dumps(x, ensure_ascii=False) + "\n")

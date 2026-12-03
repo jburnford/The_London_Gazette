@@ -26,7 +26,7 @@ import collections, csv, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from link_ickg import (load_kg, role_keys, roles_compatible, split_gazette_name, rec_year, ABBR, OUT as ANCH)
 from parse_colonial import parse_date, _pub_iso
-LINKER = "link_ickg v2.2"
+LINKER = "link_ickg v2.3"
 ACTING = re.compile(r"\b(?:acting|actg|offg|officiating|ag\.|temporary|temp\.|provisional)", re.I)
 
 DST = os.path.expanduser("~/Documents/ceylon/col_matching/data/gazette")

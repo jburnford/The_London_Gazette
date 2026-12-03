@@ -1,4 +1,9 @@
-"""Link Gazette colonial-appointment records to persons in the Imperial Careers KG (v2.2).
+"""Link Gazette colonial-appointment records to persons in the Imperial Careers KG (v2.3).
+
+v2.3 (2026-12-03, not yet run or scored; v2.2 is frozen as link_ickg.frozen_v2.2.py): the initial "A." is a
+forename, not a title (only a lower-case "a"/"à" particle is dropped); a subordinate post after "as" or "|"
+("sent on special service, as acting assistant colonial secretary") is subordinate; conditional clauses ("in
+the event of the absence of the Governor and Colonial Secretary") give no role keys.
 
 v2.2 (2026-12-01, after an independent review): subordinate offices and "of/to the Governor" complements get
 their own role keys; jun./sen./II suffixes are not surnames; a "KG duplicate" needs a shared career event;
@@ -42,7 +47,7 @@ KG = os.path.expanduser("~/Documents/ceylon/col_matching/data")
 OUT = "/mnt/data/gazette/kg_anchors"
 TITLES = {"SIR", "HON", "HONBLE", "HONOURABLE", "THE", "RIGHT", "RT", "REV", "REVEREND", "DR", "MR", "MRS", "MISS",
           "LADY", "LORD", "CAPTAIN", "CAPT", "MAJOR", "COLONEL", "COL", "GENERAL", "GEN", "LIEUTENANT", "LIEUT", "LT",
-          "ADMIRAL", "A", "VENERABLE", "VEN", "BRIGADIER", "COMMANDER", "SURGEON", "ESQ", "ESQUIRE", "KNIGHT", "BART"}
+          "ADMIRAL", "VENERABLE", "VEN", "BRIGADIER", "COMMANDER", "SURGEON", "ESQ", "ESQUIRE", "KNIGHT", "BART"}
 PARTICLES = {"DE", "VAN", "VON", "DA", "DI", "LE", "LA", "DU", "DES", "DEL", "ST", "SAINT", "MAC", "MC"}
 SUFFIXES = {"JUN", "JUNR", "JUNIOR", "JNR", "SEN", "SENR", "SENIOR", "SNR", "YOUNGER", "ELDER", "II", "III", "IV"}
 ABBR = {"WM": "WILLIAM", "WILL": "WILLIAM", "GEO": "GEORGE", "CHAS": "CHARLES", "CHARS": "CHARLES", "THOS": "THOMAS",
@@ -105,25 +110,39 @@ COMPLEMENT = re.compile(r"\b(?:of|to)\s+(?:the\s+|h\.?\s*e\.?\s+(?:the\s+)?|his 
                         r"(?:viceroy|gov(?:ernor|r)?\.?|commander|high commissioner|chief justice|colonial secretary|col\.?\s*sec\.?|"
                         r"resident|administrator|lieutenant[- ]governor|lieut\.?[- ]gov\.?)(?:[- ]general|[- ]in[- ]chief)?\b'?s?", re.I)
 # v2.2: subordinate posts are their own roles ('Assistant Colonial Secretary' is not colonial secretary)
-SUBORDINATE = re.compile(r"^\W*(?:(?:acting|actg|temporary|temp|offg|officiating)\.?\s+)?(?:\d(?:st|nd|rd|th)\s+)?"
-                         r"(?:assistant|asst|deputy|dep|sub[- ]|under[- ]|vice[- ](?!admiral|president)|second|third|chief clerk|clerk|"
-                         r"private secretary|pte\.?\s*sec|priv\.?\s*sec|aide[- ]de[- ]camp|a\.?\s?d\.?\s?c\b)\.?", re.I)
+_SUB_BODY = (r"\W*(?:(?:acting|actg|temporary|temp|offg|officiating)\.?\s+)?(?:\d(?:st|nd|rd|th)\s+)?"
+             r"(?P<head>assistant|asst|deputy|dep|sub[- ]|under[- ]|vice[- ](?!admiral|president)|second|third|chief clerk|clerk|"
+             r"private secretary|pte\.?\s*sec|priv\.?\s*sec|aide[- ]de[- ]camp|a\.?\s?d\.?\s?c\b)\.?")
+SUBORDINATE = re.compile(r"^" + _SUB_BODY, re.I)
+# v2.3: also after "as" or a "|" (KG position | role label): 'sent on special service to the Gold Coast, as
+# acting assistant colonial secretary'. Text before it keeps its own (non-subordinate) keys.
+SUBORDINATE_ANY = re.compile(r"(?:^|\|\s*|\bas\s+)" + _SUB_BODY, re.I)
+# v2.3: a dormant commission names other offices only as a condition ('to administer the Government in the event
+# of the absence of the Governor and Colonial Secretary'); drop the clause up to the next "|"
+CONDITIONAL = re.compile(r"\b(?:in the event of|in (?:the )?(?:case of )?the absence of|during the (?:absence|illness|incapacity|leave)\b|"
+                         r"pending the (?:arrival|appointment)\b|until the arrival\b)[^|]*", re.I)
 
 
-def role_keys(s):
-    s = (s or "").lower().replace("’", "'")
-    s = COMPLEMENT.sub(" ", s)
-    sub = SUBORDINATE.match(s)
-    if sub: s = s[sub.end():]
+def _plain_keys(s):
     keys = set()
     for k, rx in ROLE_RX:
         if rx.search(s):
             keys.add(k)
             s = rx.sub(" ", s)
-    if not sub: return keys
-    if keys: return {"sub_" + k for k in keys}
-    head = re.sub(r"[^a-z]+", "_", re.sub(r"^\W*(?:(?:acting|actg|temporary|temp|offg|officiating)\.?\s+)?(?:\d(?:st|nd|rd|th)\s+)?", "", sub.group(0))).strip("_")
-    return {"sub_" + {"pte_sec": "private_secretary", "priv_sec": "private_secretary", "a_d_c": "aide_de_camp"}.get(head, head)}
+    return keys
+
+
+def role_keys(s):
+    s = (s or "").lower().replace("’", "'")
+    s = CONDITIONAL.sub(" ", s)
+    s = COMPLEMENT.sub(" ", s)
+    sub = SUBORDINATE_ANY.search(s)
+    if not sub: return _plain_keys(s)
+    keys = _plain_keys(s[:sub.start()])
+    sk = _plain_keys(s[sub.end():])
+    if sk: return keys | {"sub_" + k for k in sk}
+    head = re.sub(r"[^a-z]+", "_", sub.group("head")).strip("_")
+    return keys | {"sub_" + {"pte_sec": "private_secretary", "priv_sec": "private_secretary", "a_d_c": "aide_de_camp"}.get(head, head)}
 
 
 def roles_compatible(a, b):
@@ -146,8 +165,13 @@ def name_tokens(s):
     return [t for t in re.split(r"[\s.\-]+", re.sub(r"[,()]", " ", s or "")) if t]
 
 
+def not_title(t):
+    # v2.3: an upper-case "A" is an initial; only a lower-case "a" (from "à Beckett", "a Court") is dropped
+    return t.upper() not in TITLES and t != "a"
+
+
 def split_gazette_name(name):
-    toks = [t for t in name_tokens(name) if t.upper() not in TITLES]
+    toks = [t for t in name_tokens(name) if not_title(t)]
     while toks and toks[-1].upper() in SUFFIXES: toks.pop()
     if not toks: return None, []
     sur = toks[-1]
@@ -158,7 +182,7 @@ def split_gazette_name(name):
 
 
 def fore_tokens(given):
-    return [t.upper() for t in name_tokens(given) if t.upper() not in TITLES]
+    return [t.upper() for t in name_tokens(given) if not_title(t)]
 
 
 def tok_eq(a, b):

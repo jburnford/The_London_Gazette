@@ -4,7 +4,11 @@ and prints counts by decade / subtype / territory resolution."""
 import collections, glob, gzip, json, os, re, sys
 from multiprocessing import Pool
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from parse_colonial import parse_notice, TRIGGER
+import importlib.util
+# the v0.9 run used parser v0.9: load the frozen copy, not the live parse_colonial
+_sp = importlib.util.spec_from_file_location("parse_colonial_frozen_v0_9", os.path.join(os.path.dirname(os.path.abspath(__file__)), "parse_colonial.frozen_v0.9.py"))
+_pc = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(_pc)
+parse_notice, TRIGGER = _pc.parse_notice, _pc.TRIGGER
 
 OUT = "/mnt/data/gazette/kg_anchors"; os.makedirs(OUT, exist_ok=True)
 PRE = re.compile(r"pleased|appointed|appointment", re.I)

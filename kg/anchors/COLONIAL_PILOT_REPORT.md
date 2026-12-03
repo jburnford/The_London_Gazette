@@ -24,9 +24,14 @@ would be the next step before publication.
 | Parser evaluation | `eval/` (guide, samplers, gold, `score.py`) | `eval/test4_score_v1.0.txt` and earlier |
 | Link evaluation | `eval_link/` (guide, samplers, gold, `score_links.py`); `eval_merge/` (cluster check) | `eval_link/test2_score_v2.2.txt` |
 
-Frozen copies of each evaluated version are kept beside the live code: `parse_colonial.frozen_v0.9.py`,
-`parse_colonial.frozen_v1.0.py` (with `territories_frozen_v1_0.py`), `link_ickg.frozen_v2.1.py`,
-`merge_into_ickg.frozen_v1.py`, `run_colonial.frozen_v0.9.py`.
+Frozen copies of each evaluated version are kept beside the live code: `parse_colonial.frozen_v0.9.py` (with
+`territories_frozen_v0_9.py`), `parse_colonial.frozen_v1.0.py` (with `territories_frozen_v1_0.py`),
+`link_ickg.frozen_v2.1.py` (v0.9 gazetteer), `link_ickg.frozen_v2.2.py` (v1.0 gazetteer),
+`merge_into_ickg.frozen_v1.py` (with linker v2.1), `run_colonial.frozen_v0.9.py` (with parser v0.9). Since
+2026-12-03 each frozen copy imports its own gazetteer, linker or parser rather than the live one, and `score.py`
+labels gold territories with the scored parser's own gazetteer. The v0.9 score files were written before the
+v1.0 scorer's stricter territory rule. Re-scoring v0.9 now reproduces their record counts exactly, but their
+territory field accuracy comes out lower (test3: 0.80, not 0.86).
 
 Each record keeps `notice_id` (issue + character offset), `pub_date`, the dateline date and the verbatim
 `evidence` span. Names, offices and places stay as printed, with normalised forms added alongside.
@@ -242,6 +247,15 @@ re-checked before any fixes.
 
 ## Known issues / next fixes
 
+- **Linker v2.3 is written but not yet run.** It fixes three linker bugs found on 2026-12-03:
+  - The initial "A." was dropped as a title. This changes the parsed forenames of 135 imperial records. Before
+    the fix, records with an "A." initial got a strong link 4% of the time, against 33% for the rest.
+  - A subordinate post after "as" or "|" in KG career text was read as the main post (Hull, 1891).
+  - Dormant commissions took role keys from their conditional clause. This affects 6 Gazette records.
+
+  The data files and every link score in this report are still from v2.2 (`link_ickg.frozen_v2.2.py`). To
+  bring them up to date, re-run `link_ickg.py`, `merge_into_ickg.py`, `eval_link/score_links.py test2` and the
+  Neo4j loader.
 - **Human check.** All gold is automated. A human spot check of perhaps 50 records and 50 links would show whether
   the subagent annotators are reliable.
 - **Before 1800.** Lists of commissioners and boards (Trade and Plantations) and 18th-century wording are still

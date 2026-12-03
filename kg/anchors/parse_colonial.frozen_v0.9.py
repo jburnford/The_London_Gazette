@@ -5,7 +5,7 @@ notice is not an imperial appointment notice. One record per appointee per offic
 """
 import re, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from territories import find_territories
+from territories_frozen_v0_9 import find_territories   # the gazetteer v0.9 was scored with, not the live one
 from resolve_territory import resolve as resolve_period
 
 VERSION = "colonial-0.9"
