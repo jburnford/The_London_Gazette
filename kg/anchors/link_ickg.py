@@ -1,6 +1,6 @@
 """Link Gazette colonial-appointment records to persons in the Imperial Careers KG (v2.3).
 
-v2.3 (2026-12-03, not yet run or scored; v2.2 is frozen as link_ickg.frozen_v2.2.py): the initial "A." is a
+v2.3 (2026-12-03; v2.2 is frozen as link_ickg.frozen_v2.2.py): the initial "A." is a
 forename, not a title (only a lower-case "a"/"à" particle is dropped); a subordinate post after "as" or "|"
 ("sent on special service, as acting assistant colonial secretary") is subordinate; conditional clauses ("in
 the event of the absence of the Governor and Colonial Secretary") give no role keys.
@@ -43,8 +43,9 @@ Outputs (in /mnt/data/gazette/kg_anchors/):
 import collections, csv, difflib, json, os, re, sys, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from territories import find_territories
-KG = os.path.expanduser("~/Documents/ceylon/col_matching/data")
-OUT = "/mnt/data/gazette/kg_anchors"
+VERSION = "v2.3"
+KG = os.environ.get("GAZ_KG_DIR", os.path.expanduser("~/Documents/ceylon/col_matching/data"))
+OUT = os.environ.get("GAZ_ANCHOR_DIR", "/mnt/data/gazette/kg_anchors")
 TITLES = {"SIR", "HON", "HONBLE", "HONOURABLE", "THE", "RIGHT", "RT", "REV", "REVEREND", "DR", "MR", "MRS", "MISS",
           "LADY", "LORD", "CAPTAIN", "CAPT", "MAJOR", "COLONEL", "COL", "GENERAL", "GEN", "LIEUTENANT", "LIEUT", "LT",
           "ADMIRAL", "VENERABLE", "VEN", "BRIGADIER", "COMMANDER", "SURGEON", "ESQ", "ESQUIRE", "KNIGHT", "BART"}
@@ -364,7 +365,7 @@ if __name__ == "__main__":
             stats[status] += 1
             for pr in dup:
                 key = tuple(sorted(pr)); dups[key] += 1; dup_ex.setdefault(key, r["record_id"])
-            fo.write(json.dumps({"record_id": r["record_id"], "status": status, "links": links}, ensure_ascii=False) + "\n")
+            fo.write(json.dumps({"record_id": r["record_id"], "linker_version": VERSION, "status": status, "links": links}, ensure_ascii=False) + "\n")
             if status in ("strong", "strong-kgdup") and r["dateline_date"]:
                 k = links[0]
                 if k["same_post_year"]:

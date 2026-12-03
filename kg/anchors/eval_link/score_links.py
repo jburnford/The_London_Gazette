@@ -6,7 +6,7 @@ Recall: of records with a gold match, the share the linker links strongly to the
 (and, separately, strongly or possibly)."""
 import collections, glob, json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.dirname(HERE))
-from link_ickg import load_kg, candidates, decide
+from link_ickg import OUT, load_kg, candidates, decide
 SET = sys.argv[1]
 cards = {c["record_id"]: c for c in json.load(open(f"{HERE}/{SET}_cards.json"))}
 gold = {}
@@ -14,7 +14,7 @@ for f in sorted(glob.glob(f"{HERE}/gold_{SET}_part*.jsonl")):
     for l in open(f):
         if l.strip(): g = json.loads(l); gold[g["record_id"]] = g
 recs = {}
-for l in open("/mnt/data/gazette/kg_anchors/colonial_appointments.jsonl"):
+for l in open(os.path.join(OUT, "colonial_appointments.jsonl")):
     r = json.loads(l)
     if r["record_id"] in cards: recs[r["record_id"]] = r
 persons, events, by_sur = load_kg()

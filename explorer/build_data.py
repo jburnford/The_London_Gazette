@@ -235,9 +235,12 @@ def main(argv=None):
     ap.add_argument("--out", type=Path, default=OUT)
     args = ap.parse_args(argv)
     records = read_jsonl(SRC / "colonial_appointments.jsonl.gz")
-    links = {row["record_id"]: row["status"] for row in read_jsonl(SRC / "ickg_links.jsonl.gz")}
+    link_rows = read_jsonl(SRC / "ickg_links.jsonl.gz")
+    links = {row["record_id"]: row["status"] for row in link_rows}
     dropped = collections.Counter()
     try:
+        if any(row.get("linker_version", args.linker_version) != args.linker_version for row in link_rows):
+            raise BuildError("--linker-version conflicts with version recorded in ickg_links")
         outputs = build(records, links, read_coords(COORDS), args.linker_version,
                         datetime.date.today().isoformat(), dropped)
         check(outputs, records)

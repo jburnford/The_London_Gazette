@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from territories import find_territories
 from resolve_territory import resolve as resolve_period
 
-VERSION = "colonial-1.0"
+VERSION = "colonial-1.1"
 MONTHS = {m: i for i, m in enumerate("january february march april may june july august september october november december".split(), 1)}
 MON = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?"
 
@@ -33,13 +33,40 @@ CONSULAR = re.compile(r"\bConsul|Vice-Consul|Consular|exequatur\b", re.I)
 GENERIC_PLACE = r"\s*(?:\b(?:in and over|of|for|in|at|on)\b)?\s*(?:\b(?:Her|His) Majesty'?s\b)?\s*(?:\bthe\b)?\s*(?:\bsaid\b)?\s*(?:\b(?:Colony|Colonies|Island|Islands|Province|Provinces|Settlement|Settlements|Protectorate|Territory|Presidency|State|Dominion|Government)\b)?\s*(?:\b(?:of|and Protectorate of)\b)?\s*$"
 
 
-def norm(t):
-    t = t.replace("ſ", "s")
-    t = re.sub(r"<[^>]+>", " ", t)
-    t = re.sub(r"\b(Esq|Esqrs|Bar|Bart|Knt|Kt|Gent|Junr|Jun)\s*;", r"\1.,", t)
-    t = re.sub(r"\*\*|\*|\\", "", t)
-    t = re.sub(r"[ \t]+", " ", t)
-    return t
+# The same substitutions drive extraction and map the resulting character boundaries
+# back to the original OCR notice. Only notices producing records need the offset map.
+NORMALIZATION = (
+    (re.compile("ſ"), "s"),
+    (re.compile(r"<[^>]+>"), " "),
+    (re.compile(r"\b(Esq|Esqrs|Bar|Bart|Knt|Kt|Gent|Junr|Jun)\s*;"), r"\1.,"),
+    (re.compile(r"\*\*|\*|\\"), ""),
+    (re.compile(r"[ \t]+"), " "),
+)
+LINE_BREAK = re.compile(r"\s*\n\s*")
+
+
+def norm(text):
+    for pattern, replacement in NORMALIZATION:
+        text = pattern.sub(replacement, text)
+    return text
+
+
+def source_offsets(text):
+    """Map boundaries in the flattened parser text to offsets in the input notice."""
+    offsets = list(range(len(text) + 1))
+    for pattern, replacement in (*NORMALIZATION, (LINE_BREAK, " ")):
+        previous = 0
+        mapped = []
+        for m in pattern.finditer(text):
+            mapped.extend(offsets[previous:m.start()])
+            value = m.expand(replacement)
+            mapped.extend([offsets[m.start()]] * len(value))
+            previous = m.end()
+        if previous:
+            mapped.extend(offsets[previous:])
+            offsets = mapped
+            text = pattern.sub(replacement, text)
+    return offsets
 
 
 def parse_date(s, fallback_year):
@@ -305,7 +332,7 @@ def parse_notice(n):
     raw = norm(n["text"])
     year = n.get("year") or int(str(n.get("date", "0000"))[-4:])
     office, ddate = find_dateline(raw, year)
-    flat = re.sub(r"\s*\n\s*", " ", raw)
+    flat = LINE_BREAK.sub(" ", raw)
     dls = all_datelines(raw, flat, year)
     imperial_notice = bool(office and IMPERIAL_OFFICE.search(office))
     _nt = terr_hits(flat[:1500])
@@ -319,6 +346,8 @@ def parse_notice(n):
         nxt = TRIGGER.search(flat, tm.end())
         body = flat[tm.end(): nxt.start() if nxt else len(flat)]
         body = re.split(r"(?<=[a-z0-9)])\.\s+(?=(?:The|His|Her|Whitehall|Downing|Colonial|India|Foreign|At the|By|Notice)\b)", body)[0]
+        body_end = tm.end() + len(body)
+        item_cursor = tm.end()
         body = re.sub(r"\b(viz|namely)\.?\s*[:,;.]*\s*[—-]*\s*", r"\1. ", body)
         verb = (tm.group("verb") or tm.group(0)).lower()
         kind = "approve" if "approve" in verb else "confirm" if "confirm" in verb else "recognise_title" if "recognis" in verb else "appoint"
@@ -346,6 +375,14 @@ def parse_notice(n):
             th = terr_hits(items[-1])
             tail_terr = (th[0][4], th[0][2], th[0][3]) if th else None
         for it in items:
+            # List expansion and letters-patent wording can synthesize an item. In
+            # that case cite the original clause containing the heading and names.
+            item_text = it.strip()
+            pos = flat.find(item_text, item_cursor, body_end)
+            span = (tm.start(), body_end)
+            if pos >= 0:
+                item_cursor = pos + len(item_text)
+                span = (pos, item_cursor)
             m = TOBE.search(it)
             who, rest = it[:m.start()], it[m.end():]
             if "act as" in m.group(0).lower() or re.match(r"Acting\b", rest):
@@ -405,10 +442,14 @@ def parse_notice(n):
                         "territories_all": [t[0] for t in tall] if len(tall) > 1 else None,
                         "appointment_kind": kind_i, "predecessor": pred,
                         "effective_date": eff.group(1).strip() if eff else None,
-                        "evidence": it.strip()[:600], "parser_version": VERSION,
+                        "_evidence_span": span, "parser_version": VERSION,
                     })
     if not recs and year < 1870:
+        cursor = 0
         for it in re.split(r"(?<=[a-z.)])\.\s+(?=[A-Z])|;\s+(?=[A-Z])", flat):
+            start = flat.index(it, cursor)
+            cursor = start + len(it)
+            span = (start, cursor)
             m = re.search(r"(?P<who>(?:[Tt]he )?(?:Right )?(?:Hon(?:ourable|\.)? )?(?:(?:Earl|Lord|Duke|Viscount|Marquis|Marquess|Baron) of [A-Z][a-z]+|(?:Sir |Col+\.? |Colonel |Captain |Capt\. |Major |Dr\. |Lieutenant[- ]General |Major[- ]General |Brigadier[- ]General )?[A-Z][a-z]+(?: [A-Z][a-z.]+){1,4}),?(?: Esq\.?,?| Bart\.?,?| Knt\.?,?)?)\s+(?:to be|(?:is|was) appointed)\s+(?P<rest>[^.;]{5,220})", it)
             if not m: continue
             off, tprinted, tlabel, tqid, tall = office_territory(m.group("rest"))
@@ -419,7 +460,7 @@ def parse_notice(n):
                          "pub_date": n.get("date"), "issuing_office": office, "dateline_date": ddate, "appointee": p, "office": off,
                          "territory": tprinted, "territory_norm": tlabel, "territory_qid": tqid,
                          "territories_all": [t[0] for t in tall] if len(tall) > 1 else None, "appointment_kind": "appoint",
-                         "predecessor": None, "effective_date": None, "evidence": it.strip()[:600], "parser_version": VERSION,
+                         "predecessor": None, "effective_date": None, "_evidence_span": span, "parser_version": VERSION,
                          "implicit": True})
     # keep only imperial-context notices: a territory, an imperial issuing office, or a consular post
     if not recs:
@@ -430,9 +471,23 @@ def parse_notice(n):
     for k, r in enumerate(out):
         r["record_id"] = f"{n.get('id')}#{k}"
         when = r["dateline_date"] or (_pub_iso(n.get("date")) if n.get("date") else None)
-        r["territory_period"] = resolve_period(r["territory"], r["territory_norm"], r["territory_qid"], when)
-    # filter after numbering, so record_ids stay stable across versions
+        # US state names in consular postings survive the lexical gazetteer.
+        # The printed place is still evidence after the colonial period ends.
+        if (r["territory_norm"] == "Georgia (colony)" and r["subtype"] == "foreign_consular"
+                and year > 1783 and re.search(r"\bstates? of Georgia\b", flat[slice(*r["_evidence_span"])], re.I)):
+            r["territory_norm"] = r["territory_qid"] = r["territory_period"] = None
+            labels = [t for t in (r["territories_all"] or []) if t != "Georgia (colony)"]
+            r["territories_all"] = labels or None
+        else:
+            r["territory_period"] = resolve_period(r["territory"], r["territory_norm"], r["territory_qid"], when)
+    # Filter after numbering so record IDs stay stable.
     out = [r for r in out if not (JUNK_OFFICE.search(r["office"] or "") or JUNK_NAME.search(r["appointee"]["name"] or ""))]
+    if out:
+        offsets = source_offsets(n["text"])
+        for r in out:
+            start, end = r.pop("_evidence_span")
+            r["evidence_start"], r["evidence_end"] = offsets[start], offsets[end]
+            r["evidence"] = n["text"][offsets[start]:offsets[end]]
     return out
 
 

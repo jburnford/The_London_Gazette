@@ -22,16 +22,16 @@ Reads the imperial appointment records and the v2 links, and writes a self-conta
   review_kg_duplicates.csv   KG person pairs one Gazette appointment fits equally (KG dedup candidates)
   gazette_manifest.json      counts, method, evaluation
 """
-import collections, csv, json, os, re, shutil, sys
+import argparse, collections, csv, datetime, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from link_ickg import (load_kg, role_keys, roles_compatible, split_gazette_name, rec_year, ABBR, OUT as ANCH)
 from parse_colonial import parse_date, _pub_iso
-LINKER = "link_ickg v2.3"
+ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+ap.add_argument("--legacy-linker-version", help="known version for older unlabelled input, e.g. v2.2")
+args = ap.parse_args()
 ACTING = re.compile(r"\b(?:acting|actg|offg|officiating|ag\.|temporary|temp\.|provisional)", re.I)
 
-DST = os.path.expanduser("~/Documents/ceylon/col_matching/data/gazette")
-os.makedirs(DST, exist_ok=True)
-persons, events, by_sur = load_kg()
+DST = os.environ.get("GAZ_MERGE_DIR", os.path.expanduser("~/Documents/ceylon/col_matching/data/gazette"))
 
 # role key -> existing KG role node (ids from graph_stage3/roles.jsonl, shared by the CO and IOL corpora)
 ROLE_NODE = {
@@ -65,7 +65,21 @@ KEY_ORDER = [k for k, _ in __import__("link_ickg").ROLE_PATTERNS]
 
 recs = [json.loads(l) for l in open(ANCH + "/colonial_appointments.jsonl")]
 recs = [r for r in recs if r["subtype"] == "imperial"]
-links = {json.loads(l)["record_id"]: json.loads(l) for l in open(ANCH + "/ickg_links.jsonl")}
+with open(ANCH + "/ickg_links.jsonl") as f:
+    links = {}
+    for row in map(json.loads, f):
+        rid = row["record_id"]
+        if rid in links:
+            raise SystemExit(f"Duplicate link row for {rid}")
+        links[rid] = row
+if links.keys() != {r["record_id"] for r in recs}:
+    raise SystemExit("Link rows must cover exactly the imperial appointment records")
+versions = {row.get("linker_version") or args.legacy_linker_version for row in links.values()}
+if None in versions:
+    raise SystemExit("Unversioned input links require --legacy-linker-version")
+if len(versions) != 1 or (args.legacy_linker_version and args.legacy_linker_version not in versions):
+    raise SystemExit("Conflicting linker versions in this merge")
+linker = "link_ickg " + versions.pop()
 
 
 def iso(r):
@@ -87,6 +101,8 @@ def gz_role(office):
     return ks, nodes
 
 
+persons, events, by_sur = load_kg()
+os.makedirs(DST, exist_ok=True)
 f_not = open(f"{DST}/gazette_notices.jsonl", "w")
 f_lnk = open(f"{DST}/gazette_person_links.jsonl", "w")
 f_att = open(f"{DST}/gazette_attestations.jsonl", "w")
@@ -97,23 +113,24 @@ w_dc.writerow(["record_id", "notice_id", "gazette_date", "appointee", "office", 
                "kg_seq", "kg_year", "kg_event", "diff_years"])
 C = collections.Counter()
 linked_pid = {}     # record_id -> [person_id, ...]
-att_cands = []      # (record, targets, year): attestation candidates, resolved after the loop
+att_cands = []
 
 
-def write_facts(r, targets, y):
+def write_fact(r, target, y):
     tp = r.get("territory_period") or {}
     ks, rnodes = gz_role(r["office"])
-    for tt in targets:
-        f_fac.write(json.dumps({
-            "person_id": tt["person_id"], "seq": f"gz:{r['record_id']}",
-            "role_id": rnodes[0][0] if rnodes else None, "role_label": rnodes[0][1] if rnodes else None,
-            "role_keys": ks, "is_acting": r.get("appointment_kind") in ("acting", "provisional"),
-            "org_id": None, "org_label": None, "org_type": None, "place_qid": None, "place_label": None,
-            "colony_qid": r.get("territory_qid"), "colony_label": r.get("territory_norm"),
-            "ee_colony_id": tp.get("colony_id"), "year_start": y, "year_end": None, **dates(r),
-            "position_raw": r["office"], "role_source": "gazette_rules", "org_source": None,
-            "source": "london_gazette", "record_id": r["record_id"], "notice_id": r["notice_id"]}, ensure_ascii=False) + "\n")
+    f_fac.write(json.dumps({
+        "person_id": target["person_id"], "seq": f"gz:{r['record_id']}",
+        "role_id": rnodes[0][0] if rnodes else None, "role_label": rnodes[0][1] if rnodes else None,
+        "role_keys": ks, "is_acting": r.get("appointment_kind") in ("acting", "provisional"),
+        "org_id": None, "org_label": None, "org_type": None, "place_qid": None, "place_label": None,
+        "colony_qid": r.get("territory_qid"), "colony_label": r.get("territory_norm"),
+        "ee_colony_id": tp.get("colony_id"), "year_start": y, "year_end": None, **dates(r),
+        "position_raw": r["office"], "role_source": "gazette_rules", "org_source": None,
+        "source": "london_gazette", "record_id": r["record_id"], "notice_id": r["notice_id"]}, ensure_ascii=False) + "\n")
     C["new_fact"] += 1
+
+
 for r in recs:
     rid, y = r["record_id"], rec_year(r)
     tp = r.get("territory_period") or {}
@@ -129,8 +146,9 @@ for r in recs:
         "territory_label": r.get("territory_norm"), "territory_qid": r.get("territory_qid"),
         "ee_colony_id": tp.get("colony_id"), "ee_qid": tp.get("ee_qid"), "ee_years": tp.get("ee_years"),
         "ee_date_mismatch": tp.get("date_mismatch"), "evidence": r.get("evidence"),
+        "evidence_start": r.get("evidence_start"), "evidence_end": r.get("evidence_end"),
         "parser_version": r.get("parser_version")}, ensure_ascii=False) + "\n")
-    L = links.get(rid) or {"status": "unlinked", "links": []}
+    L = links[rid]
     st = L["status"]
     if st in ("possible", "strong-ambiguous"):
         f_rev.write(json.dumps({"record_id": rid, "status": st, "name": r["appointee"]["name"], "office": r["office"],
@@ -143,53 +161,49 @@ for r in recs:
     for t in targets:
         pid = t["person_id"]
         f_lnk.write(json.dumps({"record_id": rid, "person_id": pid, "corpus": t["corpus"], "status": st,
-                                "evidence": t["evidence"], "linker": LINKER}, ensure_ascii=False) + "\n")
+                                "evidence": t["evidence"], "linker": linker}, ensure_ascii=False) + "\n")
         C["links"] += 1
-    t = targets[0]; pid = t["person_id"]
-    acting = r.get("appointment_kind") in ("acting", "provisional")
-    sp_year, sp_seq = t.get("same_post_year"), t.get("same_post_seq")
-    # v1.1: an acting appointment does not attest a substantive post, nor the reverse
-    if sp_seq is not None and bool(ACTING.search(t.get("same_post_event") or "")) != acting:
-        C["attest_skipped_acting_mismatch"] += 1
-        sp_year = sp_seq = None
-    if sp_year is not None and abs(sp_year - y) <= 1:
-        att_cands.append((r, targets, y))
-        continue
-    # v1.1: the KG has this post without a year: the Gazette dates it (attestation, not a duplicate fact)
-    if sp_seq is None and t.get("undated_post_seq") is not None and bool(ACTING.search(t.get("undated_post_event") or "")) == acting:
-        att_cands.append((r, [dict(tt, same_post_seq=tt.get("undated_post_seq"), same_post_year=None) for tt in targets
-                              if tt.get("undated_post_seq") is not None], y))
-        continue
-    if sp_year is not None:
-        w_dc.writerow([rid, r["notice_id"], iso(r) or r["pub_date"], r["appointee"]["name"], r["office"],
-                       r.get("territory_norm"), pid, t["kg_name"], sp_seq, sp_year, t.get("same_post_event"), y - sp_year])
-        C["date_conflict"] += 1
-    write_facts(r, targets, y)
+        acting = r.get("appointment_kind") in ("acting", "provisional")
+        sp_year, sp_seq = t.get("same_post_year"), t.get("same_post_seq")
+        if sp_seq is not None and bool(ACTING.search(t.get("same_post_event") or "")) != acting:
+            C["attest_skipped_acting_mismatch"] += 1
+            sp_year = sp_seq = None
+        if sp_seq is not None and sp_year is not None and abs(sp_year - y) <= 1:
+            att_cands.append((r, t, y, sp_seq, sp_year))
+            continue
+        undated = t.get("undated_post_seq")
+        if sp_seq is None and undated is not None and bool(ACTING.search(t.get("undated_post_event") or "")) == acting:
+            att_cands.append((r, t, y, undated, None))
+            continue
+        if sp_seq is not None and sp_year is not None and abs(sp_year - y) > 1:
+            w_dc.writerow([rid, r["notice_id"], iso(r) or r["pub_date"], r["appointee"]["name"], r["office"],
+                           r.get("territory_norm"), pid, t["kg_name"], sp_seq, sp_year, t.get("same_post_event"), y - sp_year])
+            C["date_conflict"] += 1
+        write_fact(r, t, y)
 
 
-# v1.1: one KG event is attested by one Gazette record at most (the nearest in date); other records
-# for the same event are separate appointments (re-appointments, renewals) and become new facts
+# Each KG event takes the nearest Gazette record. A duplicate person's event is
+# evaluated independently and a losing appointment remains a separate career fact.
 best = {}
-for r, targets, y in att_cands:
-    for tt in targets:
-        k = (tt["person_id"], tt["same_post_seq"])
-        d = abs(y - tt["same_post_year"]) if tt["same_post_year"] is not None else 0.5
-        if k not in best or (d, iso(r) or "9") < best[k][0]:
-            best[k] = ((d, iso(r) or "9"), r["record_id"])
-for r, targets, y in att_cands:
-    mine = [tt for tt in targets if best[(tt["person_id"], tt["same_post_seq"])][1] == r["record_id"]]
-    if not mine:
+for r, target, y, seq, kg_year in att_cands:
+    key = (target["person_id"], seq)
+    distance = abs(y - kg_year) if kg_year is not None else 0.5
+    rank = (distance, iso(r) or "9", r["record_id"])
+    if key not in best or rank < best[key]:
+        best[key] = rank
+for r, target, y, seq, kg_year in att_cands:
+    pid = target["person_id"]
+    if best[pid, seq][-1] != r["record_id"]:
         C["attest_demoted_duplicate"] += 1
-        write_facts(r, targets, y); continue
-    for tt in mine:
-        f_att.write(json.dumps({"person_id": tt["person_id"], "seq": tt["same_post_seq"], "kg_year": tt["same_post_year"],
-                                **dates(r), "year_gazette": y,
-                                "diff_years": (y - tt["same_post_year"]) if tt["same_post_year"] is not None else None,
-                                "kg_undated": tt["same_post_year"] is None,
-                                "record_id": r["record_id"], "notice_id": r["notice_id"], "source": "london_gazette"},
-                               ensure_ascii=False) + "\n")
+        write_fact(r, target, y)
+        continue
+    f_att.write(json.dumps({"person_id": pid, "seq": seq, "kg_year": kg_year,
+                            **dates(r), "year_gazette": y,
+                            "diff_years": (y - kg_year) if kg_year is not None else None,
+                            "kg_undated": kg_year is None, "record_id": r["record_id"],
+                            "notice_id": r["notice_id"], "source": "london_gazette"}, ensure_ascii=False) + "\n")
     C["attest"] += 1
-    C["attest_undated"] += any(tt["same_post_year"] is None for tt in mine)
+    C["attest_undated"] += kg_year is None
 
 # ---- new persons: unlinked records, clustered within the Gazette ----------------------------------
 def name_key(r):
@@ -270,7 +284,7 @@ shutil.copy(ANCH + "/review_kg_duplicates.csv", DST + "/review_kg_duplicates.csv
 st = collections.Counter(l["status"] for l in links.values())
 pre = sum(1 for r in recs if rec_year(r) < 1862)
 manifest = {
-    "layer": "london_gazette", "built": "2026-12-01", "records_imperial": len(recs), "records_pre_1862": pre,
+    "layer": "london_gazette", "built": datetime.date.today().isoformat(), "records_imperial": len(recs), "records_pre_1862": pre,
     "link_status": dict(st), "links_written": C["links"],
     "attestations": C["attest"], "attestations_of_undated_kg_posts": C["attest_undated"],
     "attestations_demoted_to_new_facts_same_kg_event": C["attest_demoted_duplicate"],
@@ -285,7 +299,7 @@ manifest = {
     "dates": "date_start = 'with effect from' date when printed, else the notice dateline, else the issue date "
              "(an upper bound); date_basis says which. date_announced = dateline",
     "role_nodes_used": {k: list(v) for k, v in sorted(ROLE_NODE.items())},
-    "method": {"parser": recs[0]["parser_version"], "linker": LINKER + " (surname + positional forenames, canonical role "
+    "method": {"parser": recs[0]["parser_version"], "linker": linker + " (surname + positional forenames, canonical role "
                "keys with subordinate posts separate, prior post, birth-year and career-span filters)",
                "merge_rule": "strong and strong-kgdup links only; possible links go to review"},
     "evaluation": "see COLONIAL_PILOT_REPORT.md; all gold sets were annotated by Claude subagents (automated, single pass, no human check)",

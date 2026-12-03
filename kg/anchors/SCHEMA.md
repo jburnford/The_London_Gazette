@@ -12,7 +12,8 @@ source: notice id, issue, character offsets, and the exact text span it was read
 | `record_id` | `<notice_id>#<k>` (k = position of the record within the notice) |
 | `notice_id`, `issue`, `pub_date` | source notice; notice id = `<issue>-<start offset>` |
 | `anchor_type` | `colonial_appointment`, `deceased_estate`, `partnership_dissolution`, `company_event`, `bankruptcy_event` |
-| `evidence` | the text span the record was read from (verbatim) |
+| `evidence` | From parser v1.1, an exact slice of the OCR notice. Appointments under a shared heading may quote the whole clause. Earlier releases used normalised excerpts and could reconstruct list entries. |
+| `evidence_start`, `evidence_end` | From v1.1, zero-based character offsets within the segmented notice text. Python slice `text[evidence_start:evidence_end]` reproduces `evidence` including line breaks. |
 | `persons[]` | `{name, forenames, surname, title, postnominals, occupation, addresses[], role}` |
 | `organisations[]` | `{name, kind, address, role}` |
 | `places[]` | `{text, place, county/territory, role}`, as printed plus a light normalisation |

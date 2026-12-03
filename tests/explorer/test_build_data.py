@@ -145,6 +145,19 @@ def test_main_writes_files_and_removes_stale_evidence(tmp_path, monkeypatch):
     assert json.loads((out / "meta.json").read_text(encoding="utf-8"))["linker_version"] == "v2.2"
 
 
+def test_main_rejects_conflicting_linker_version(tmp_path, monkeypatch):
+    src, coords, out = write_inputs(tmp_path, *sample())
+    path = src / "ickg_links.jsonl.gz"
+    rows = bd.read_jsonl(path)
+    with gzip.open(path, "wt", encoding="utf-8") as f:
+        for row in rows:
+            f.write(json.dumps(dict(row, linker_version="v2.3")) + "\n")
+    monkeypatch.setattr(bd, "SRC", src)
+    monkeypatch.setattr(bd, "COORDS", coords)
+    assert bd.main(["--linker-version", "v2.2", "--out", str(out)]) == 1
+    assert list(out.iterdir()) == []
+
+
 def test_main_fails_without_writing(tmp_path, monkeypatch):
     src, coords, out = write_inputs(tmp_path, [rec("1-1#0", terr="Ceylon")], {"1-1#0": "strong"})
     monkeypatch.setattr(bd, "SRC", src)

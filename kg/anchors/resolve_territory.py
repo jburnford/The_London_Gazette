@@ -9,7 +9,7 @@ appointment date wins (ties -> narrowest range). If no row's range contains the 
 range is returned with "date_mismatch": True, so it can be reviewed rather than silently dropped.
 """
 import csv, os, re
-MANIFEST = os.path.expanduser("~/Documents/ceylon/empire-evolution/data/qid_manifest.tsv")
+MANIFEST = os.environ.get("GAZ_TERRITORY_MANIFEST", os.path.expanduser("~/Documents/ceylon/empire-evolution/data/qid_manifest.tsv"))
 
 def _n(s):
     s = (s or "").lower()
@@ -41,8 +41,23 @@ def resolve(printed, label, qid, iso_date):
         return None
     year = int(iso_date[:4]) if iso_date else None
     keys = {_n(printed), _n(label)} - {""}
+    by_name = [r for r in ROWS if keys & r["names"]]
+    cands = by_name or [r for r in ROWS if qid and r["qid"] == qid]
+    return choose_period(cands, keys, year, exact=True)
+
+
+def resolve_legacy(printed, label, qid, iso_date):
+    """Historical candidate selection used by frozen parsers through v1.0."""
+    if not ROWS or not (printed or label):
+        return None
+    keys = {_n(printed), _n(label)} - {""}
+    year = int(iso_date[:4]) if iso_date else None
     cands = [r for r in ROWS if (keys & r["names"]) or (qid and r["qid"] == qid)
              or any(k and any(k == nm or (len(k) > 5 and (k in nm.split(" ") or nm.startswith(k + " "))) for nm in r["names"]) for k in keys)]
+    return choose_period(cands, keys, year, exact=False)
+
+
+def choose_period(cands, keys, year, exact):
     if r_ := [r for r in cands if r["type"] != "Princely State"]:
         cands = r_
     if not cands:
@@ -51,7 +66,11 @@ def resolve(printed, label, qid, iso_date):
         return year is not None and (r["y0"] is None or r["y0"] <= year) and (r["y1"] is None or year <= r["y1"])
     ins = [r for r in cands if inside(r)]
     if ins:
-        best = min(ins, key=lambda r: ((r["y1"] or 2100) - (r["y0"] or 1500), 0 if keys & r["names"] else 1))
+        def rank(r):
+            return ((r["y1"] or 2100) - (r["y0"] or 1500), 0 if keys & r["names"] else 1)
+        best = min(ins, key=rank)
+        if exact and sum(rank(r) == rank(best) for r in ins) > 1:
+            return None
         mismatch = False
     elif year is not None:
         best = min(cands, key=lambda r: min(abs(year - (r["y0"] or year)), abs(year - (r["y1"] or year))))

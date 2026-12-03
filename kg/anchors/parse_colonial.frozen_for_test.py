@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 # no gazetteer snapshot was kept for this version; the v0.9 one is the earliest, and it gives the same scores
 # on the `test` set as the live gazetteer did
 from territories_frozen_v0_9 import find_territories
-from resolve_territory import resolve as resolve_period
+from resolve_territory import resolve_legacy as resolve_period
 
 VERSION = "colonial-0.7"
 MONTHS = {m: i for i, m in enumerate("january february march april may june july august september october november december".split(), 1)}

@@ -6,7 +6,7 @@ notice is not an imperial appointment notice. One record per appointee per offic
 import re, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from territories_frozen_v1_0 import find_territories
-from resolve_territory import resolve as resolve_period
+from resolve_territory import resolve_legacy as resolve_period
 
 VERSION = "colonial-1.0"
 MONTHS = {m: i for i, m in enumerate("january february march april may june july august september october november december".split(), 1)}
