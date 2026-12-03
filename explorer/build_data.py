@@ -1,7 +1,8 @@
 """Build the appointments explorer's data files in docs/data/ from data/colonial_appointments/.
 
 usage: python3 explorer/build_data.py --linker-version v2.2 [--out docs/data]
-Writes records.json, territories.json, meta.json and evidence_<decade>.json. If a check fails it exits 1
+Writes records.json, territories.json, meta.json, evidence_<decade>.json and, from data/issues/issues.csv,
+issues.json for the issue archive page. If a check fails it exits 1
 and writes nothing. See docs/specs/2026-12-03-appointments-explorer-design.md.
 """
 import argparse
@@ -19,6 +20,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "data/colonial_appointments"
 COORDS = ROOT / "explorer/territory_coords.csv"
+ISSUES = ROOT / "data/issues/issues.csv"
+# Dates in issues.csv that are plainly wrong, with the correction. Issue 40511 sits between issues of
+# 10 and 17 June 1955 but is dated 1995.
+ISSUE_DATE_FIXES = {40511: "1955-06-14"}
 OUT = ROOT / "docs/data"
 SUBTYPES = ["imperial", "foreign_consular"]
 BASES = ["dateline", "published"]
@@ -199,6 +204,31 @@ def check(outputs, records):
         raise BuildError(f"{n_ev} evidence entries for {len(rj['id'])} records")
 
 
+def build_issues(issue_rows, records):
+    """issues.json for the archive page: one column per field, in issue order. `n` is the number of explorer
+    records from that issue. Dates are as printed, so before 1752 January-March carry the previous year."""
+    rows = []
+    for row in issue_rows:
+        try:
+            issue = int(row["issue"])
+            date = ISSUE_DATE_FIXES.get(issue) or pub_iso(row["date"])
+            pages = int(row["pages"])
+        except (ValueError, KeyError, AttributeError, TypeError):
+            raise BuildError(f"issues.csv has a malformed row: {row!r}") from None
+        rows.append((issue, date, pages))
+    rows.sort()
+    numbers = [r[0] for r in rows]
+    if len(set(numbers)) != len(numbers):
+        dup = sorted(k for k, v in collections.Counter(numbers).items() if v > 1)
+        raise BuildError(f"issues.csv repeats issue numbers: {dup[:10]}")
+    per_issue = collections.Counter(int(r["issue"]) for r in records if r.get("subtype") in SUBTYPES)
+    missing = sorted(set(per_issue) - set(numbers))
+    if missing:
+        raise BuildError(f"{len(missing)} record issues are not in issues.csv, e.g. {missing[:10]}")
+    return {"issue": numbers, "date": [r[1] for r in rows], "pages": [r[2] for r in rows],
+            "n": [per_issue.get(r[0], 0) for r in rows]}
+
+
 def date_warnings(records):
     """Records whose dateline year differs from the issue year by more than 1."""
     out = []
@@ -241,6 +271,8 @@ def main(argv=None):
         outputs = build(records, links, read_coords(COORDS), args.linker_version,
                         datetime.date.today().isoformat(), dropped)
         check(outputs, records)
+        with open(ISSUES, newline="", encoding="utf-8") as f:
+            outputs["issues.json"] = build_issues(list(csv.DictReader(f)), records)
     except BuildError as e:
         print(f"build failed: {e}", file=sys.stderr)
         return 1
@@ -255,7 +287,7 @@ def main(argv=None):
     meta = outputs["meta.json"]
     print(f"wrote {sum(meta['counts'].values()):,} records ({meta['counts']['imperial']:,} imperial, "
           f"{meta['counts']['foreign_consular']:,} consular), {len(outputs['territories.json'])} territories, "
-          f"{len(meta['decades'])} evidence files to {args.out}")
+          f"{len(meta['decades'])} evidence files, {len(outputs['issues.json']['issue']):,} issues to {args.out}")
     nulls = [t["label"] for t in outputs["territories.json"] if t["lat"] is None]
     if nulls:
         print("territories without coordinates (not on the map): " + ", ".join(nulls))

@@ -24,6 +24,16 @@ COORDS = {
 }
 
 
+@pytest.fixture(autouse=True)
+def small_issue_index(tmp_path, monkeypatch):
+    """main() reads issues.csv; give it a two-issue index that covers the sample records."""
+    path = tmp_path / "issues.csv"
+    path.write_text("issue,date,pages,file_size,filename\n"
+                    "21000,9 March 1850,400,1,gazette_021000.pdf\n20999,5 March 1850,380,1,gazette_020999.pdf\n",
+                    encoding="utf-8")
+    monkeypatch.setattr(bd, "ISSUES", path)
+
+
 def sample():
     records = [
         rec("2-5#0", dateline="1861-05-01",
@@ -140,8 +150,8 @@ def test_main_writes_files_and_removes_stale_evidence(tmp_path, monkeypatch):
     monkeypatch.setattr(bd, "SRC", src)
     monkeypatch.setattr(bd, "COORDS", coords)
     assert bd.main(["--linker-version", "v2.2", "--out", str(out)]) == 0
-    assert sorted(p.name for p in out.iterdir()) == ["evidence_1850.json", "evidence_1860.json", "meta.json",
-                                                     "records.json", "territories.json"]
+    assert sorted(p.name for p in out.iterdir()) == ["evidence_1850.json", "evidence_1860.json", "issues.json",
+                                                     "meta.json", "records.json", "territories.json"]
     assert json.loads((out / "meta.json").read_text(encoding="utf-8"))["linker_version"] == "v2.2"
 
 
@@ -305,3 +315,43 @@ def test_main_is_atomic_when_a_write_fails(tmp_path, monkeypatch):
 def test_date_warnings(tmp_path, monkeypatch, capsys):
     recs = [rec("1-1#0", dateline="1850-03-04", pub="9 March 1853"), rec("1-2#0")]
     assert bd.date_warnings(recs) == ["1-1#0"]
+
+
+# --- issue archive ---
+
+def issue_row(issue, date, pages="10"):
+    return {"issue": str(issue), "date": date, "pages": pages, "file_size": "1", "filename": "x.pdf"}
+
+
+def test_build_issues_columns_sorted_with_record_counts():
+    rows = [issue_row(21001, "12 March 1850"), issue_row(21000, "9 March 1850", "400")]
+    recs = [rec("a#0"), rec("b#0"), rec("c#0", subtype="honours")]
+    out = bd.build_issues(rows, recs)
+    assert out == {"issue": [21000, 21001], "date": ["1850-03-09", "1850-03-12"], "pages": [400, 10], "n": [2, 0]}
+
+
+def test_build_issues_applies_date_fix():
+    out = bd.build_issues([issue_row(40511, "14 June 1995")], [])
+    assert out["date"] == ["1955-06-14"]
+
+
+@pytest.mark.parametrize("rows", [
+    [issue_row(21000, "9 March 1850"), issue_row(21000, "9 March 1850")],
+    [issue_row(21000, "31 February 1850")],
+    [issue_row("x", "9 March 1850")],
+])
+def test_build_issues_rejects_bad_index(rows):
+    with pytest.raises(bd.BuildError):
+        bd.build_issues(rows, [])
+
+
+def test_build_issues_rejects_record_issue_missing_from_index():
+    with pytest.raises(bd.BuildError, match="not in issues.csv"):
+        bd.build_issues([issue_row(1, "7 November 1665")], [rec("a#0")])
+
+
+def test_real_issue_index_builds():
+    with open(bd.ROOT / "data/issues/issues.csv", newline="", encoding="utf-8") as f:
+        out = bd.build_issues(list(csv.DictReader(f)), [])
+    assert len(out["issue"]) == 32279
+    assert all("1665" <= d[:4] <= "1960" for d in out["date"])

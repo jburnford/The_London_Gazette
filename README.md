@@ -41,10 +41,12 @@ paths at the top of each script to match your machine.
 
 ## Explorer
 
-A static explorer for the imperial and consular appointment records is in [`docs/`](docs/) and will be published with
-GitHub Pages: a timeline, a map of territories, a territory ranking and a record table with the Gazette text
-of each notice. The issue links open the Gazette issue as a PDF. To rebuild its data after the records or
-links change:
+A static explorer for the imperial and consular appointment records is in [`docs/`](docs/), published with
+GitHub Pages at <https://jimclifford.ca/The_London_Gazette/>: a timeline, a map of territories, a territory
+ranking and a record table with the Gazette text of each notice. A second page,
+[`archive.html`](https://jimclifford.ca/The_London_Gazette/archive.html), lists all 32,279 issues by year from
+[`data/issues/issues.csv`](data/issues/issues.csv). The issue links open the Gazette issue as a PDF on
+thegazette.co.uk. To rebuild the data after the records, links or issue list change:
 
     python3 explorer/build_data.py --linker-version v2.2
 
