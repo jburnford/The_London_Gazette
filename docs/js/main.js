@@ -1,6 +1,7 @@
 import { loadAll, loadEvidence } from "./data.js";
 import { initialState, filterIndices } from "./state.js";
 // view imports: later tasks add one line each below this line
+import { createTimeline } from "./timeline.js";
 
 const $ = (id) => document.getElementById(id);
 const views = [];
@@ -98,6 +99,11 @@ function bindControls() {
 function createViews() {
   // Each view is { update(view) }; see render() for the fields of `view`.
   // views: later tasks add their views below this line
+  views.push(createTimeline($("timeline"), {
+    minYear: ctx.meta.years[0],
+    maxYear: ctx.meta.years[1],
+    onBrush: (from, to) => setState({ from, to }),
+  }));
 }
 
 async function start() {
