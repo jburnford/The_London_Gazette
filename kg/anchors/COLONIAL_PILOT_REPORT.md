@@ -11,6 +11,30 @@ written guide, never shown the code: automated, single pass, with no human check
 agreement measured. They are a consistent yardstick, not a human gold standard. A human spot check of a sample
 would be the next step before publication.
 
+## December 3 audit branch
+
+The appointment archive on this branch uses parser v1.1 and linker v2.3. It was rebuilt from all source notices underlying the published appointments, retrieved from Spark and replayed locally. A separate discovery run across the full corpus lost its SSH connection before its output could be checked. The pilot tables following this audit describe the earlier release.
+
+| Audit | Result |
+|---|---|
+| Source evidence | All 33,893 records retain their IDs. Each excerpt equals its character range in one of 16,151 original OCR notices. 5,837 excerpts changed, including reconstructed list entries and excerpts previously cut at 600 characters. |
+| Territory periods | 714 assignments changed. The resolver uses exact normalised names or a matching QID. Nine consular postings in the US state of Georgia now retain their printed place without a colonial assignment. |
+| Person links | The local graph reproduced the complete v2.2 link file byte-for-byte. Linker v2.3 changed 102 record statuses. Each link row records the producer version. |
+| Graph merge | Of 4,128 direct record-to-person links, 2,526 attest existing KG events and 1,602 produce new career facts. Every attestation matched an existing person and event sequence, and each target received one outcome. |
+| Evaluation | The 200-notice parser sample gives imperial F1 0.93 and strict F1 0.76. On the existing 120-record linker sample, 67 strong links were correct, with strong recall 0.78 and strong-plus-possible recall 0.94. These are repeat evaluations on the earlier samples. |
+
+The following commands reproduce the branch outputs on Spark, starting from the existing notice shards. Set `GAZ_ANCHOR_DIR` and `GAZ_MERGE_DIR` to fresh directories for an independent run. The scripts use Spark's original notice, KG and territory-manifest locations by default. Other installations can set `GAZ_NOTICE_DIR`, `GAZ_KG_DIR` and `GAZ_TERRITORY_MANIFEST`.
+
+```sh
+export GAZ_ANCHOR_DIR="$(mktemp -d)"
+export GAZ_MERGE_DIR="$(mktemp -d)"
+python3 kg/anchors/run_colonial.py
+python3 kg/anchors/link_ickg.py
+python3 kg/anchors/merge_into_ickg.py
+```
+
+For archived links produced before v2.3, pass their documented version to the merger using `--legacy-linker-version v2.2`. The published Neo4j layer is maintained in the separate Imperial Careers repository.
+
 ## Pipeline (all in this folder)
 
 | step | file | output (in `/mnt/data/gazette/`) |
@@ -247,15 +271,13 @@ re-checked before any fixes.
 
 ## Known issues / next fixes
 
-- **Linker v2.3 is written but not yet run.** It fixes three linker bugs found on 2026-12-03:
+- **Linker v2.3.** The audit branch includes three linker bugs found on 2026-12-03:
   - The initial "A." was dropped as a title. This changes the parsed forenames of 135 imperial records. Before
     the fix, records with an "A." initial got a strong link 4% of the time, against 33% for the rest.
   - A subordinate post after "as" or "|" in KG career text was read as the main post (Hull, 1891).
   - Dormant commissions took role keys from their conditional clause. This affects 6 Gazette records.
 
-  The data files and every link score in this report are still from v2.2 (`link_ickg.frozen_v2.2.py`). To
-  bring them up to date, re-run `link_ickg.py`, `merge_into_ickg.py`, `eval_link/score_links.py test2` and the
-  Neo4j loader.
+  The December 3 audit above gives the v2.3 results. The earlier link tables use the frozen v2.2 linker.
 - **Human check.** All gold is automated. A human spot check of perhaps 50 records and 50 links would show whether
   the subagent annotators are reliable.
 - **Before 1800.** Lists of commissioners and boards (Trade and Plantations) and 18th-century wording are still

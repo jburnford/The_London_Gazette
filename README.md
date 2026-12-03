@@ -20,8 +20,8 @@ The work has three stages:
 | File | Contents |
 |---|---|
 | [`data/issues/issues.csv`](data/issues/issues.csv) | Every issue: number, publication date, last printed page number, PDF size and file name. The `pages` column is the issue's **last printed page number**, not a page count. |
-| [`data/colonial_appointments/colonial_appointments.jsonl.gz`](data/colonial_appointments/) | 33,893 appointment records (parser v1.0): 11,966 imperial (governors, colonial officials, councils, India Office), 21,048 foreign consuls in British territory, 793 honours and 86 diplomatic. Each record keeps the verbatim text it was read from. The schema is in [`kg/anchors/SCHEMA.md`](kg/anchors/SCHEMA.md). |
-| [`data/colonial_appointments/ickg_links.jsonl.gz`](data/colonial_appointments/) | For each imperial record, the linker's (v2.2) match to a person in the Imperial Careers KG: 3,980 strong links, 807 possible links and 7,116 unlinked. |
+| [`data/colonial_appointments/colonial_appointments.jsonl.gz`](data/colonial_appointments/) | 33,893 appointment records (parser v1.1): 11,966 imperial (governors, colonial officials, councils, India Office), 21,048 British and foreign consular appointments, 793 honours and 86 diplomatic. Each record keeps the verbatim text it was read from. The schema is in [`kg/anchors/SCHEMA.md`](kg/anchors/SCHEMA.md). |
+| [`data/colonial_appointments/ickg_links.jsonl.gz`](data/colonial_appointments/) | For each imperial record, the v2.3 link decision, including 4,031 strong, 48 strong links to duplicate KG entries, 798 possible, 15 ambiguous and 7,074 unlinked. |
 | `data/colonial_appointments/review_*.csv` | Review queues: places where the Gazette and the KG disagree on a date, and KG persons that appear to be entered twice. |
 
 The merged layer, with Gazette persons, career facts and attestations of existing KG events, is published in
@@ -46,14 +46,14 @@ GitHub Pages: a timeline, a map of territories, a territory ranking and a record
 of each notice. The issue links open the Gazette issue as a PDF. To rebuild its data after the records or
 links change:
 
-    python3 explorer/build_data.py --linker-version v2.2
+    python3 explorer/build_data.py --linker-version v2.3
 
 The build prints warnings, including a count of the records whose territorial period was dropped because it
 doesn't cover the record's date (with the periods concerned). Territory coordinates are in
 [`explorer/territory_coords.csv`](explorer/territory_coords.csv) (`explorer/fetch_coords.py` refreshes the
 Wikidata rows and keeps the manual ones). The vendored d3 and topojson libraries in `docs/vendor/` are refreshed with
 [`explorer/vendor.sh`](explorer/vendor.sh), which checks them against
-[`explorer/vendor.sha256`](explorer/vendor.sha256). Tests: `python3 -m pytest tests/explorer` and `npm test`
+[`explorer/vendor.sha256`](explorer/vendor.sha256). Tests: `python3 -m pytest` and `npm test`
 (needs Node 22 or later). To view
 it locally: `python3 -m http.server -d docs`.
 
@@ -64,10 +64,10 @@ The full method and evaluation are in
 
 - **OCR:** Chandra's text agrees with the PDF text layers at a median word overlap of 0.88–0.93. 25 pages in
   21 issues, mostly dense numeric tables from the 1820s, still end at the model's output limit.
-- **Appointment parser v1.0**, scored on 200 held-out notices: imperial records reach precision 0.98, recall 0.88
+- **Appointment parser v1.1**, rerun on the 200 notices held out for v1.0: imperial records reach precision 0.98, recall 0.88
   and F1 0.93. Requiring the name, territory and date to be exactly right as well gives F1 0.76. Recall is poor
   for the 1700s.
-- **Linker v2.2**, scored on 120 held-out records: all 67 strong links were correct (recall 0.78). Counting
+- **Linker v2.3**, rerun on the 120 records held out for v2.2: all 67 strong links were correct (recall 0.78). Counting
   possible links too, recall is 0.94.
 - **Caveat:** every gold set was annotated by independent Claude subagents (automated, single pass). None has
   been checked by a person yet.
