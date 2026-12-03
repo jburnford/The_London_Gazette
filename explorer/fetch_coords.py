@@ -53,6 +53,19 @@ def collect_territories(records):
     return out
 
 
+def fallback_labels(records):
+    """Labels in the territories that have no QID of their own (their QID is a territorial-evolution one)."""
+    labels, own = set(), set()
+    for r in records:
+        lab = r.get("territory_norm")
+        if r.get("subtype") not in SUBTYPES or not lab:
+            continue
+        labels.add(lab)
+        if r.get("territory_qid"):
+            own.add(lab)
+    return labels - own
+
+
 def parse_point(s):
     """'Point(lon lat)' -> (lat, lon), or None."""
     m = POINT.match(s or "")
@@ -88,8 +101,14 @@ def query_coords(qids):
         return parse_sparql(json.load(resp))
 
 
-def merge(existing, territories, coords):
-    """existing: {label: row}. Manual rows are kept as they are; every other row is rebuilt."""
+def merge(existing, territories, coords, fallback=()):
+    """existing: {label: row}. Manual rows are kept as they are; every other row is rebuilt.
+
+    fallback: labels whose QID is a territorial-evolution one rather than their own; their rows say so in the note.
+    Existing rows whose label is no longer a territory are dropped, with a warning on stderr."""
+    for lab in sorted(set(existing) - set(territories)):
+        print(f"warning: dropping {existing[lab]['source']} row for {lab!r}: no longer among the territories",
+              file=sys.stderr)
     rows = []
     for lab, qid in sorted(territories.items()):
         old = existing.get(lab)
@@ -98,7 +117,8 @@ def merge(existing, territories, coords):
         elif qid and qid in coords:
             lat, lon = coords[qid]
             rows.append({"label": lab, "qid": qid, "lat": f"{lat:.4f}", "lon": f"{lon:.4f}",
-                         "source": "wikidata", "note": ""})
+                         "source": "wikidata",
+                         "note": f"via territorial-evolution QID {qid}" if lab in fallback else ""})
         else:
             rows.append({"label": lab, "qid": qid or "", "lat": "", "lon": "", "source": "missing",
                          "note": "no coordinate location (P625) on this QID" if qid else "no QID"})
@@ -124,7 +144,7 @@ def main():
         records = [json.loads(line) for line in f if line.strip()]
     territories = collect_territories(records)
     coords = query_coords([q for q in territories.values() if q])
-    rows = merge(read_csv(OUT), territories, coords)
+    rows = merge(read_csv(OUT), territories, coords, fallback_labels(records))
     write_csv(OUT, rows)
     by = collections.Counter(r["source"] for r in rows)
     print(f"{len(rows)} territories: {by['wikidata']} from Wikidata, {by['manual']} manual, {by['missing']} missing")

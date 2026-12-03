@@ -70,3 +70,23 @@ def test_csv_round_trip(tmp_path):
     fc.write_csv(path, rows)
     assert fc.read_csv(path) == {"Jamaica": rows[0]}
     assert fc.read_csv(tmp_path / "absent.csv") == {}
+
+
+def test_fallback_labels():
+    recs = [r("Jamaica", "Q766", "Q9"), r("Virginia", ee="Q1"), r("Minorca")]
+    assert fc.fallback_labels(recs) == {"Virginia", "Minorca"}
+
+
+def test_merge_notes_fallback_qid():
+    rows = fc.merge({}, {"Jamaica": "Q766", "Virginia": "Q1"}, {"Q766": (1.0, 2.0), "Q1": (3.0, 4.0)},
+                    fallback={"Virginia"})
+    assert {x["label"]: x["note"] for x in rows} == {"Jamaica": "", "Virginia": "via territorial-evolution QID Q1"}
+
+
+def test_merge_warns_about_dropped_rows(capsys):
+    manual = {"label": "Gone", "qid": "", "lat": "1.0000", "lon": "2.0000", "source": "manual", "note": "capital: X"}
+    old = {"label": "Old", "qid": "Q1", "lat": "1.0000", "lon": "2.0000", "source": "wikidata", "note": ""}
+    rows = fc.merge({"Gone": manual, "Old": old}, {"Jamaica": "Q766"}, {"Q766": (1.0, 2.0)})
+    err = capsys.readouterr().err
+    assert "'Gone'" in err and "'Old'" in err
+    assert [x["label"] for x in rows] == ["Jamaica"]
