@@ -9,3 +9,6 @@ venv/
 kg_notices/
 *.jsonl
 !kg/**/eval*/*.jsonl
+
+# temp folder of explorer/build_data.py
+docs/.build_data_*

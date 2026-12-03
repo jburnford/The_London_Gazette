@@ -14,7 +14,8 @@ def rec(rid, subtype="imperial", terr="Jamaica", dateline="1850-03-04", pub="9 M
             "dateline_date": dateline, "pub_date": pub, "appointment_kind": kind,
             "appointee": {"name": f"Name {rid}"}, "office": "Governor", "issue": 21000,
             "notice_id": rid.split("#")[0], "evidence": f"Evidence {rid}", "predecessor": None,
-            "parser_version": "colonial-1.0", "territory_period": period}
+            "parser_version": "colonial-1.0", "territory_period": period,
+            "territory_qid": "Q766" if terr == "Jamaica" else None}
 
 
 COORDS = {
@@ -211,6 +212,29 @@ def test_null_territory_and_null_norm():
     assert out["records.json"]["terr_printed"][0] is None
     assert rj["terr"] == [-1, -1]
     assert rj["terr_printed"][1] == "Jamaica"
+
+
+def test_territory_qid_comes_from_records():
+    recs = [rec("1-1#0"), rec("1-2#0"), rec("1-3#0"), rec("1-4#0")]
+    for r, q in zip(recs, ["Q9", "Q3", "Q3", "Q9"]):  # tie: sorted first wins
+        r["territory_qid"] = q
+    recs.append(rec("1-5#0", terr="Virginia"))  # no territory_qid on any record: null, not the CSV's value
+    coords = {**COORDS, "Virginia": {**COORDS["Virginia"], "lat": "37", "lon": "-78", "qid": "Q1"}}
+    links = {r["record_id"]: "strong" for r in recs}
+    out = bd.build(recs, links, coords, "v", "x")
+    by = {t["label"]: t["qid"] for t in out["territories.json"]}
+    assert by == {"Jamaica": "Q3", "Virginia": None}
+
+
+@pytest.mark.parametrize("field", ["name", "office"])
+def test_non_string_name_or_office_fails(field):
+    r = rec("1-1#0")
+    if field == "name":
+        r["appointee"]["name"] = None
+    else:
+        r["office"] = None
+    with pytest.raises(bd.BuildError, match="1-1#0"):
+        bd.build([r], {"1-1#0": "strong"}, COORDS, "v", "x")
 
 
 def test_build_is_deterministic():

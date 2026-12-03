@@ -51,15 +51,15 @@ export function createTable(table, pager, sortButton, { territories, loadEvidenc
     return t === -1 ? el("td", "printed", data.terrPrinted[i] || "") : el("td", null, territories[t].label);
   }
 
-  function fillDetail(td, i, ev) {
-    td.replaceChildren();
-    td.removeAttribute("role");
+  function fillDetail(body, i, ev) {
+    body.replaceChildren();
+    body.removeAttribute("role");
     if (!ev) {
-      td.setAttribute("role", "status");
-      td.textContent = "No Gazette text was found for this record.";
+      body.setAttribute("role", "status");
+      body.textContent = "No Gazette text was found for this record.";
       return;
     }
-    td.append(el("blockquote", "evidence", ev.evidence || ""));
+    body.append(el("blockquote", "evidence", ev.evidence || ""));
     const facts = [
       data.codes.basis[data.basis[i]] === "dateline"
         ? `Date from the notice's dateline: ${data.date[i]}.`
@@ -67,7 +67,7 @@ export function createTable(table, pager, sortButton, { territories, loadEvidenc
     ];
     if (ev.predecessor) facts.push(`In succession to ${ev.predecessor}.`);
     if (ev.period) facts.push(`Territory at this date: ${ev.period}.`);
-    for (const f of facts) td.append(el("p", "facts", f));
+    for (const f of facts) body.append(el("p", "facts", f));
     const source = el("p", "facts", `Notice ${ev.notice_id} · `);
     const a = el("a", null, `Issue ${ev.issue} on thegazette.co.uk (PDF)`);
     a.title = "Opens the issue as a PDF on thegazette.co.uk";
@@ -75,7 +75,7 @@ export function createTable(table, pager, sortButton, { territories, loadEvidenc
     a.target = "_blank";
     a.rel = "noopener";
     source.append(a);
-    td.append(source);
+    body.append(source);
   }
 
   function toggleLabel(i, expanded) {
@@ -97,18 +97,18 @@ export function createTable(table, pager, sortButton, { territories, loadEvidenc
     detail.id = `detail-${i}`;
     button.setAttribute("aria-controls", detail.id);
     const cell = el("td");
-    const td = el("div", "detail-body", "Loading the Gazette text…");
-    td.setAttribute("role", "status");
+    const body = el("div", "detail-body", "Loading the Gazette text…");
+    body.setAttribute("role", "status");
     cell.colSpan = 6;
-    cell.append(td);
+    cell.append(body);
     detail.append(cell);
     tr.after(detail);
     loadEvidence(decadeOf(data.year[i]))
-      .then((ev) => fillDetail(td, i, ev[data.id[i]]))
+      .then((ev) => fillDetail(body, i, ev[data.id[i]]))
       .catch((e) => {
-        td.textContent = `${e.message}. Close this row and open it again to retry.`;
-        td.setAttribute("role", "status");
-        td.classList.add("error");
+        body.textContent = `${e.message}. Close this row and open it again to retry.`;
+        body.setAttribute("role", "status");
+        body.classList.add("error");
       });
   }
 

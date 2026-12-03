@@ -35,6 +35,8 @@ export function decodeRecords(raw) {
   };
 }
 
+export const recordsLabel = (n) => `${n.toLocaleString()} ${n === 1 ? "record" : "records"}`;
+
 export const decadeOf = (year) => Math.floor(year / 10) * 10;
 
 export const issueURL = (issue) => `https://www.thegazette.co.uk/London/issue/${encodeURIComponent(issue)}`;

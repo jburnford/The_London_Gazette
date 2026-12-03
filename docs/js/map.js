@@ -1,4 +1,5 @@
 import { countBy } from "./state.js";
+import { recordsLabel } from "./data.js";
 
 // One circle per territory that has coordinates and records under every filter except territory.
 // Circle area is proportional to the count. Circles are focusable; Enter or Space selects.
@@ -30,7 +31,7 @@ export function createMap(el, { land, territories, onSelect }) {
   let stop = null; // territory holding the single tab stop
   let focused = null; // territory whose circle has focus
   const moveRing = (t, r) => ring.attr("display", null).attr("cx", t.xy[0]).attr("cy", t.xy[1]).attr("r", r + 3);
-  const label = (t, n) => `${t.label}: ${n.toLocaleString()} ${n === 1 ? "record" : "records"}`;
+  const label = (t, n) => `${t.label}: ${recordsLabel(n)}`;
 
   return {
     update({ data, idxNoTerritory, state }) {
@@ -51,6 +52,7 @@ export function createMap(el, { land, territories, onSelect }) {
           .on("click", (_, t) => onSelect(t.i))
           .on("focus", function (_, t) {
             focused = stop = t.i;
+            dots.selectAll("circle").attr("tabindex", (d) => (d.i === stop ? 0 : -1));
             moveRing(t, +this.getAttribute("r"));
           })
           .on("blur", () => {

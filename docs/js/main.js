@@ -1,6 +1,5 @@
 import { loadAll, loadEvidence, decadeOf } from "./data.js";
 import { initialState, filterIndices } from "./state.js";
-// view imports: later tasks add one line each below this line
 import { createTimeline } from "./timeline.js";
 import { createMap } from "./map.js";
 import { createRanking } from "./ranking.js";
@@ -138,20 +137,35 @@ async function downloadCSV() {
 
 function createViews() {
   // Each view is { update(view) }; see render() for the fields of `view`.
-  // views: later tasks add their views below this line
-  views.push(createTimeline($("timeline"), {
-    minYear: ctx.meta.years[0],
-    maxYear: ctx.meta.years[1],
-    onBrush: (from, to) => setState({ from, to }),
-  }));
   const selectTerritory = (i) => setState({ territory: ctx.state.territory === i ? null : i });
-  views.push(createMap($("map"), { land: ctx.land, territories: ctx.territories, onSelect: selectTerritory }));
-  views.push(createRanking($("ranking"), { territories: ctx.territories, onSelect: selectTerritory }));
-  views.push(createTable($("records"), $("pager"), $("sort-dir"), { territories: ctx.territories, loadEvidence }));
+  const makers = [
+    ["timeline", () => createTimeline($("timeline"), {
+      minYear: ctx.meta.years[0],
+      maxYear: ctx.meta.years[1],
+      onBrush: (from, to) => setState({ from, to }),
+    })],
+    ["map", () => createMap($("map"), { land: ctx.land, territories: ctx.territories, onSelect: selectTerritory })],
+    ["ranking", () => createRanking($("ranking"), { territories: ctx.territories, onSelect: selectTerritory })],
+    ["table", () => createTable($("records"), $("pager"), $("sort-dir"), { territories: ctx.territories, loadEvidence })],
+  ];
+  for (const [name, make] of makers) {
+    try {
+      views.push(make());
+    } catch (e) {
+      showError(`Couldn't show the ${name}: ${e.message}`);
+    }
+  }
   $("download").addEventListener("click", downloadCSV);
 }
 
 async function start() {
+  for (const [global, file] of [["d3", "vendor/d3.min.js"], ["topojson", "vendor/topojson-client.min.js"]]) {
+    if (!window[global]) {
+      $("summary").textContent = "";
+      showError(`Couldn't load ${file}`);
+      return;
+    }
+  }
   try {
     ctx = await loadAll();
   } catch (e) {
@@ -168,6 +182,9 @@ async function start() {
   ]);
   fillSelect($("f-kind"), [["", "All kinds"], ...ctx.data.codes.kind.map((k, i) => [String(i), k])]);
   const [lo, hi] = ctx.meta.years;
+  const heading = `Colonial appointments in the London Gazette, ${lo}–${hi}`;
+  document.title = heading;
+  document.querySelector("h1").textContent = heading;
   for (const id of ["f-from", "f-to"]) {
     $(id).min = lo;
     $(id).max = hi;

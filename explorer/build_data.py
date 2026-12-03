@@ -107,11 +107,25 @@ def build(records, links, coords, linker_version, built, dropped=None):
     if missing:
         raise BuildError("territories missing from territory_coords.csv: " + ", ".join(missing))
     t_index = {lab: i for i, lab in enumerate(labels)}
+    qid_votes = collections.defaultdict(collections.Counter)
+    for r in keep:
+        if r.get("territory_norm") and r.get("territory_qid"):
+            qid_votes[r["territory_norm"]][r["territory_qid"]] += 1
+
+    def territory_qid(lab):
+        votes = qid_votes.get(lab)
+        # most common value; ties broken by sorting
+        return min(votes, key=lambda q: (-votes[q], q)) if votes else None
     kinds = sorted({r["appointment_kind"] for r in keep})
     cols = {c: [] for c in COLUMNS}
     evidence = collections.defaultdict(dict)
     for r in keep:
         iso, year, basis = record_date(r)
+        appointee = r.get("appointee")
+        name = appointee.get("name") if isinstance(appointee, dict) else None
+        if not isinstance(name, str) or not isinstance(r.get("office"), str):
+            raise BuildError(f"record {r['record_id']} has a non-string appointee name or office: "
+                             f"{name!r}, {r.get('office')!r}")
         if r["subtype"] == "imperial":
             if r["record_id"] not in links:
                 raise BuildError(f"imperial record {r['record_id']} has no row in ickg_links")
@@ -124,7 +138,7 @@ def build(records, links, coords, linker_version, built, dropped=None):
         values = {"id": r["record_id"], "date": iso, "year": year, "basis": BASES.index(basis),
                   "subtype": SUBTYPES.index(r["subtype"]), "kind": kinds.index(r["appointment_kind"]),
                   "terr": t_index.get(r.get("territory_norm"), -1), "terr_printed": r.get("territory"),
-                  "name": r["appointee"]["name"], "office": r["office"], "link": link}
+                  "name": name, "office": r["office"], "link": link}
         for c in COLUMNS:
             cols[c].append(values[c])
         tp = r.get("territory_period") or {}
@@ -135,7 +149,7 @@ def build(records, links, coords, linker_version, built, dropped=None):
             "evidence": r.get("evidence"), "predecessor": r.get("predecessor"), "issue": r["issue"],
             "notice_id": r["notice_id"],
             "period": period}
-    territories = [{"label": lab, "qid": coords[lab]["qid"] or None, "lat": _num(coords[lab]["lat"]),
+    territories = [{"label": lab, "qid": territory_qid(lab), "lat": _num(coords[lab]["lat"]),
                     "lon": _num(coords[lab]["lon"])} for lab in labels]
     counts = collections.Counter(r["subtype"] for r in keep)
     meta = {"built": built, "parser_versions": sorted({r["parser_version"] for r in keep}),
