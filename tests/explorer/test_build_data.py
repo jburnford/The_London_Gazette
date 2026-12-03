@@ -1,6 +1,7 @@
 import csv
 import gzip
 import json
+from pathlib import Path
 
 import pytest
 
@@ -149,3 +150,116 @@ def test_main_fails_without_writing(tmp_path, monkeypatch):
     monkeypatch.setattr(bd, "COORDS", coords)
     assert bd.main(["--linker-version", "v2.2", "--out", str(out)]) == 1
     assert list(out.iterdir()) == []
+
+
+# --- review fixes ---
+
+def test_status_mapping():
+    recs = [rec("1-1#0"), rec("1-2#0"), rec("1-3#0")]
+    out = bd.build(recs, {"1-1#0": "strong", "1-2#0": "strong-ambiguous", "1-3#0": "unlinked"}, COORDS, "v", "x")
+    assert out["records.json"]["link"] == [0, 1, 2]
+
+
+def test_unknown_link_status_fails():
+    with pytest.raises(bd.BuildError, match="1-1#0.*bogus"):
+        bd.build([rec("1-1#0")], {"1-1#0": "bogus"}, COORDS, "v", "x")
+
+
+@pytest.mark.parametrize("pub", ["garbage", "31 Foo 1850", "31 February 1850", None, ""])
+def test_bad_pub_date_fails(pub):
+    with pytest.raises(bd.BuildError, match="1-1#0"):
+        bd.build([rec("1-1#0", dateline=None, pub=pub)], {"1-1#0": "strong"}, COORDS, "v", "x")
+
+
+@pytest.mark.parametrize("dl", ["1850", "1850-13-01", "garbage", "1850-3-4"])
+def test_bad_dateline_fails(dl):
+    with pytest.raises(bd.BuildError, match="1-1#0"):
+        bd.build([rec("1-1#0", dateline=dl)], {"1-1#0": "strong"}, COORDS, "v", "x")
+
+
+def test_period_without_years():
+    r = rec("1-1#0", period={"ee_name": "Colony of Jamaica"})
+    out = bd.build([r], {"1-1#0": "strong"}, COORDS, "v", "x")
+    assert out["evidence_1850.json"]["1-1#0"]["period"] == "Colony of Jamaica"
+
+
+def test_null_territory_and_null_norm():
+    recs = [rec("1-1#0", terr=None, subtype="foreign_consular"), rec("1-2#0")]
+    recs[1]["territory_norm"] = None
+    out = bd.build(recs, {"1-2#0": "strong"}, COORDS, "v", "x")
+    rj = out["records.json"]
+    recs[0]["territory"] = None
+    out = bd.build(recs, {"1-2#0": "strong"}, COORDS, "v", "x")
+    assert out["records.json"]["terr_printed"][0] is None
+    assert rj["terr"] == [-1, -1]
+    assert rj["terr_printed"][1] == "Jamaica"
+
+
+def test_build_is_deterministic():
+    records, links = sample()
+    a = bd.build(records, links, COORDS, "v", "x")
+    b = bd.build(list(reversed(records)), links, COORDS, "v", "x")
+    assert json.dumps(a) == json.dumps(b)
+
+
+def _corrupt_terr(o): o["records.json"]["terr"][0] = 5
+def _corrupt_kind(o): o["records.json"]["kind"][0] = 9
+def _corrupt_basis(o): o["records.json"]["basis"][0] = 9
+def _corrupt_subtype(o): o["records.json"]["subtype"][0] = 9
+def _corrupt_link_range(o): o["records.json"]["link"][0] = 7
+def _corrupt_link_consular(o): o["records.json"]["link"][1] = 0
+def _corrupt_link_imperial(o): o["records.json"]["link"][0] = -1
+def _corrupt_year(o): o["records.json"]["year"][0] = 1999
+def _corrupt_order(o): o["records.json"]["date"][0] = "1999-01-01"
+def _corrupt_evidence(o): del o["evidence_1850.json"]["1-1#0"]
+
+
+@pytest.mark.parametrize("corrupt", [_corrupt_terr, _corrupt_kind, _corrupt_basis, _corrupt_subtype,
+                                     _corrupt_link_range, _corrupt_link_consular, _corrupt_link_imperial,
+                                     _corrupt_year, _corrupt_order, _corrupt_evidence])
+def test_check_catches_corruption(corrupt):
+    records, links = sample()
+    out = bd.build(records, links, COORDS, "v", "x")
+    corrupt(out)
+    with pytest.raises(bd.BuildError):
+        bd.check(out, records)
+
+
+def test_main_check_failure_writes_nothing(tmp_path, monkeypatch):
+    src, coords, out = write_inputs(tmp_path, *sample())
+    monkeypatch.setattr(bd, "SRC", src)
+    monkeypatch.setattr(bd, "COORDS", coords)
+
+    def bad(outputs, records):
+        raise bd.BuildError("boom")
+    monkeypatch.setattr(bd, "check", bad)
+    assert bd.main(["--linker-version", "v", "--out", str(out)]) == 1
+    assert list(out.iterdir()) == []
+
+
+def test_main_is_atomic_when_a_write_fails(tmp_path, monkeypatch):
+    src, coords, out = write_inputs(tmp_path, *sample())
+    (out / "meta.json").write_text("old")
+    (out / "evidence_1700.json").write_text("old")
+    monkeypatch.setattr(bd, "SRC", src)
+    monkeypatch.setattr(bd, "COORDS", coords)
+    real = Path.write_text
+    calls = []
+
+    def flaky(self, *a, **k):
+        calls.append(self.name)
+        if len(calls) == 3:
+            raise OSError("disk full")
+        return real(self, *a, **k)
+    monkeypatch.setattr(Path, "write_text", flaky)
+    with pytest.raises(OSError):
+        bd.main(["--linker-version", "v", "--out", str(out)])
+    monkeypatch.setattr(Path, "write_text", real)
+    assert sorted(p.name for p in out.iterdir()) == ["evidence_1700.json", "meta.json"]
+    assert (out / "meta.json").read_text() == "old"
+    assert [p.name for p in tmp_path.iterdir() if p.name.startswith(".build_data_")] == []
+
+
+def test_date_warnings(tmp_path, monkeypatch, capsys):
+    recs = [rec("1-1#0", dateline="1850-03-04", pub="9 March 1853"), rec("1-2#0")]
+    assert bd.date_warnings(recs) == ["1-1#0"]

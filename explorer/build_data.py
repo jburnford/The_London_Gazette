@@ -10,7 +10,10 @@ import csv
 import datetime
 import gzip
 import json
+import os
+import shutil
 import sys
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -34,15 +37,25 @@ class BuildError(Exception):
 def pub_iso(pub_date):
     """'22 May 1897' -> '1897-05-22'."""
     d, m, y = pub_date.split()
-    return f"{int(y):04d}-{MONTHS[m.lower()]:02d}-{int(d):02d}"
+    day = datetime.date(int(y), MONTHS[m.lower()], int(d))
+    return day.isoformat()
 
 
 def record_date(rec):
     """(iso date, year, basis): the dateline date if printed, else the issue date."""
+    rid = rec.get("record_id")
     if rec.get("dateline_date"):
         iso, basis = rec["dateline_date"], "dateline"
+        try:
+            if datetime.date.fromisoformat(iso).isoformat() != iso:
+                raise ValueError(iso)
+        except (ValueError, TypeError):
+            raise BuildError(f"record {rid} has a malformed dateline_date: {iso!r}") from None
     else:
-        iso, basis = pub_iso(rec["pub_date"]), "published"
+        try:
+            iso, basis = pub_iso(rec["pub_date"]), "published"
+        except (ValueError, KeyError, AttributeError, TypeError):
+            raise BuildError(f"record {rid} has a malformed pub_date: {rec.get('pub_date')!r}") from None
     return iso, int(iso[:4]), basis
 
 
@@ -78,7 +91,10 @@ def build(records, links, coords, linker_version, built):
         if r["subtype"] == "imperial":
             if r["record_id"] not in links:
                 raise BuildError(f"imperial record {r['record_id']} has no row in ickg_links")
-            link = LINKS.index(LINK_OF_STATUS[links[r["record_id"]]])
+            status = links[r["record_id"]]
+            if status not in LINK_OF_STATUS:
+                raise BuildError(f"record {r['record_id']} has an unknown link status: {status!r}")
+            link = LINKS.index(LINK_OF_STATUS[status])
         else:
             link = -1
         values = {"id": r["record_id"], "date": iso, "year": year, "basis": BASES.index(basis),
@@ -91,7 +107,8 @@ def build(records, links, coords, linker_version, built):
         evidence[f"evidence_{year // 10 * 10}.json"][r["record_id"]] = {
             "evidence": r.get("evidence"), "predecessor": r.get("predecessor"), "issue": r["issue"],
             "notice_id": r["notice_id"],
-            "period": f"{tp['ee_name']} ({tp['ee_years']})" if tp.get("ee_name") else None}
+            "period": ((f"{tp['ee_name']} ({tp['ee_years']})" if tp.get("ee_years") else tp["ee_name"])
+                       if tp.get("ee_name") else None)}
     territories = [{"label": lab, "qid": coords[lab]["qid"] or None, "lat": _num(coords[lab]["lat"]),
                     "lon": _num(coords[lab]["lon"])} for lab in labels]
     counts = collections.Counter(r["subtype"] for r in keep)
@@ -109,15 +126,67 @@ def check(outputs, records):
     lengths = {c: len(rj[c]) for c in COLUMNS}
     if len(set(lengths.values())) != 1:
         raise BuildError(f"columns differ in length: {lengths}")
+    if len(set(rj["id"])) != len(rj["id"]):
+        raise BuildError("duplicate record ids")
+    codes, n_terr = rj["codes"], len(outputs["territories.json"])
+    for i, rid in enumerate(rj["id"]):
+        sub = rj["subtype"][i]
+        problems = []
+        if not -1 <= rj["terr"][i] < n_terr:
+            problems.append("terr out of range")
+        for col in ("kind", "basis", "subtype"):
+            if not 0 <= rj[col][i] < len(codes[col]):
+                problems.append(f"{col} code out of range")
+        if not -1 <= rj["link"][i] < len(codes["link"]):
+            problems.append("link code out of range")
+        elif (rj["link"][i] == -1) != (0 <= sub < len(codes["subtype"]) and codes["subtype"][sub] == "foreign_consular"):
+            problems.append("link must be -1 exactly for consular records")
+        if rj["year"][i] != int(rj["date"][i][:4]):
+            problems.append("year does not match date")
+        if i and rj["date"][i] < rj["date"][i - 1]:
+            problems.append("dates not sorted")
+        ev = outputs.get(f"evidence_{rj['year'][i] // 10 * 10}.json", {})
+        if rid not in ev:
+            problems.append("no evidence entry")
+        if problems:
+            raise BuildError(f"record {rid}: " + "; ".join(problems))
     src = collections.Counter(r["subtype"] for r in records if r["subtype"] in SUBTYPES)
     got = collections.Counter(rj["codes"]["subtype"][s] for s in rj["subtype"])
     if got != src:
         raise BuildError(f"record counts differ from the source: built {dict(got)}, source {dict(src)}")
-    if len(set(rj["id"])) != len(rj["id"]):
-        raise BuildError("duplicate record ids")
     n_ev = sum(len(v) for k, v in outputs.items() if k.startswith("evidence_"))
     if n_ev != len(rj["id"]):
         raise BuildError(f"{n_ev} evidence entries for {len(rj['id'])} records")
+
+
+def date_warnings(records):
+    """Records whose dateline year differs from the issue year by more than 1."""
+    out = []
+    for r in records:
+        if r["subtype"] in SUBTYPES and r.get("dateline_date"):
+            try:
+                gap = abs(int(r["dateline_date"][:4]) - int(pub_iso(r["pub_date"])[:4]))
+            except (ValueError, KeyError, AttributeError, TypeError):
+                continue
+            if gap > 1:
+                out.append(r["record_id"])
+    return out
+
+
+def write_atomically(outputs, out):
+    """Write all files to a sibling temp dir, then move them into out; drop stale evidence files last."""
+    out.mkdir(parents=True, exist_ok=True)
+    tmp = Path(tempfile.mkdtemp(dir=out.parent, prefix=".build_data_"))
+    try:
+        for name, obj in outputs.items():
+            (tmp / name).write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        for name in outputs:
+            os.replace(tmp / name, out / name)
+        for stale in out.glob("evidence_*.json"):
+            if stale.name not in outputs:
+                stale.unlink()
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
 
 
 def main(argv=None):
@@ -134,11 +203,11 @@ def main(argv=None):
     except BuildError as e:
         print(f"build failed: {e}", file=sys.stderr)
         return 1
-    args.out.mkdir(parents=True, exist_ok=True)
-    for stale in args.out.glob("evidence_*.json"):
-        stale.unlink()
-    for name, obj in outputs.items():
-        (args.out / name).write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    write_atomically(outputs, args.out)
+    odd = date_warnings(records)
+    if odd:
+        print(f"warning: {len(odd)} records have a dateline year more than 1 year from the issue year: "
+              + ", ".join(odd), file=sys.stderr)
     meta = outputs["meta.json"]
     print(f"wrote {sum(meta['counts'].values()):,} records ({meta['counts']['imperial']:,} imperial, "
           f"{meta['counts']['foreign_consular']:,} consular), {len(outputs['territories.json'])} territories, "
