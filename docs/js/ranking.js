@@ -25,10 +25,14 @@ export function createRanking(el, { territories, onSelect, k = 15 }) {
           muted: selected === -1,
         });
       }
+      // replaceChildren() below destroys the focused button, so remember it and refocus its replacement.
+      const active = el.contains(document.activeElement) ? document.activeElement.closest("button") : null;
+      const focusTerr = active ? Number(active.dataset.terr) : null;
       const max = Math.max(1, ...items.filter((it) => it.terr !== -1).map((it) => it.count)); // "No territory" is excluded from the scale
       el.replaceChildren(...items.map((it) => {
         const button = document.createElement("button");
         button.type = "button";
+        button.dataset.terr = String(it.terr);
         button.className = `rank${it.muted ? " muted" : ""}${it.terr === selected ? " selected" : ""}`;
         button.setAttribute("aria-pressed", String(it.terr === selected));
         button.title = it.label; // the visible label may be truncated
@@ -43,6 +47,7 @@ export function createRanking(el, { territories, onSelect, k = 15 }) {
         li.append(button);
         return li;
       }));
+      if (active) (el.querySelector(`button[data-terr="${focusTerr}"]`) || el.querySelector("button"))?.focus();
     },
   };
 }
