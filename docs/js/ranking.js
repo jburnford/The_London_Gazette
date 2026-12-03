@@ -25,7 +25,7 @@ export function createRanking(el, { territories, onSelect, k = 15 }) {
           muted: selected === -1,
         });
       }
-      const max = Math.max(1, ...items.map((it) => it.count));
+      const max = Math.max(1, ...items.filter((it) => it.terr !== -1).map((it) => it.count)); // "No territory" is excluded from the scale
       el.replaceChildren(...items.map((it) => {
         const button = document.createElement("button");
         button.type = "button";
@@ -35,7 +35,7 @@ export function createRanking(el, { territories, onSelect, k = 15 }) {
         button.setAttribute("aria-label", `${it.label}: ${it.count.toLocaleString()} ${it.count === 1 ? "record" : "records"}`);
         const track = span("rank-track");
         const bar = span("rank-bar");
-        bar.style.width = `${(100 * it.count) / max}%`;
+        bar.style.width = `${Math.min(100, (100 * it.count) / max)}%`;
         track.append(bar);
         button.append(span("rank-label", it.label), track, span("rank-count", it.count.toLocaleString()));
         button.addEventListener("click", () => onSelect(it.terr));

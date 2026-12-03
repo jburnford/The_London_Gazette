@@ -61,7 +61,7 @@ export async function loadAll(base = "data/") {
     fetchJSON(`${base}territories.json`),
     fetchJSON(`${base}meta.json`),
     fetchJSON("vendor/land-110m.json").catch((e) => {
-      landError = `${e.message}. The map can't be drawn.`;
+      landError = `${e.message}. The land outline is missing, so the map shows circles without it.`;
       return null;
     }),
   ]);

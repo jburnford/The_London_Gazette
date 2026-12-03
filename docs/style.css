@@ -45,6 +45,8 @@ button:disabled { cursor: default; color: var(--muted); }
 .sphere { fill: var(--sea); stroke: var(--border); }
 .land { fill: var(--land); }
 .dots circle { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1; cursor: pointer; }
+.dots circle:focus { outline: none; }
+.focus-ring { fill: none; stroke: var(--fg); stroke-width: 2; stroke-dasharray: 3 2; pointer-events: none; }
 .dots circle.selected { fill: var(--accent); stroke: var(--select-ring); stroke-width: 3; }
 .ranking { list-style: none; margin: 0; padding: 0; }
 .rank { display: grid; grid-template-columns: 9rem 1fr 4rem; gap: .5rem; align-items: center; width: 100%;
