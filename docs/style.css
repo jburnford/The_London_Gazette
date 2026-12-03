@@ -2,13 +2,13 @@
   color-scheme: light dark;
   --bg: #fdfcfa; --fg: #1f1e1c; --muted: #6b6a66; --border: #dedbd3; --panel: #f3f1ec;
   --accent: #185fa5; --accent-soft: rgba(24, 95, 165, 0.35); --mark: #888780; --error: #a32d2d;
-  --control-border: #8a877f; --land: #e7e4dc; --sea: #f6f5f1;
+  --select-ring: #1f1e1c; --control-border: #8a877f; --land: #e7e4dc; --sea: #f6f5f1;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #1a1a19; --fg: #ecebe7; --muted: #a3a29c; --border: #3a3936; --panel: #242422;
     --accent: #85b7eb; --accent-soft: rgba(133, 183, 235, 0.35); --mark: #6f6e69; --error: #f09595;
-    --control-border: #77756f; --land: #34332f; --sea: #20201e;
+    --select-ring: #ffffff; --control-border: #77756f; --land: #34332f; --sea: #20201e;
   }
 }
 * { box-sizing: border-box; }
@@ -45,7 +45,7 @@ button:disabled { cursor: default; color: var(--muted); }
 .sphere { fill: var(--sea); stroke: var(--border); }
 .land { fill: var(--land); }
 .dots circle { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1; cursor: pointer; }
-.dots circle.selected { fill: var(--accent); }
+.dots circle.selected { fill: var(--accent); stroke: var(--select-ring); stroke-width: 3; }
 .ranking { list-style: none; margin: 0; padding: 0; }
 .rank { display: grid; grid-template-columns: 9rem 1fr 4rem; gap: .5rem; align-items: center; width: 100%;
   border: 0; background: none; padding: .15rem .25rem; text-align: left; }

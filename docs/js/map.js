@@ -7,7 +7,9 @@ export function createMap(el, { land, territories, onSelect }) {
   const d3 = window.d3;
   const width = 640;
   const height = 330;
-  const projection = d3.geoEqualEarth().fitSize([width, height], { type: "Sphere" });
+  const maxR = 18;
+  const pad = maxR + 2; // keep the largest circle inside the viewBox at the map's edges
+  const projection = d3.geoEqualEarth().fitExtent([[pad, pad], [width - pad, height - pad]], { type: "Sphere" });
   const path = d3.geoPath(projection);
   if (!land) {
     const note = document.createElement("p");
@@ -25,9 +27,9 @@ export function createMap(el, { land, territories, onSelect }) {
     .map((t, i) => ({ ...t, i }))
     .filter((t) => t.lat !== null && t.lon !== null)
     .map((t) => ({ ...t, xy: projection([t.lon, t.lat]) }));
-  const radius = d3.scaleSqrt().range([0, 18]);
+  const radius = d3.scaleSqrt().range([0, maxR]);
   const dots = svg.append("g").attr("class", "dots");
-  const label = (t, n) => `${t.label}: ${n.toLocaleString()} records`;
+  const label = (t, n) => `${t.label}: ${n.toLocaleString()} ${n === 1 ? "record" : "records"}`;
 
   return {
     update({ data, idxNoTerritory, state }) {
@@ -35,7 +37,9 @@ export function createMap(el, { land, territories, onSelect }) {
       radius.domain([0, d3.max(placed, (t) => counts.get(t.i) || 0) || 1]);
       const shown = placed
         .filter((t) => counts.get(t.i))
-        .sort((a, b) => counts.get(b.i) - counts.get(a.i)); // small circles drawn last, on top
+        // small circles drawn last, on top; the selected one last of all. order() reorders in place,
+        // so a focused circle keeps keyboard focus.
+        .sort((a, b) => (state.territory === a.i) - (state.territory === b.i) || counts.get(b.i) - counts.get(a.i));
       dots.selectAll("circle")
         .data(shown, (t) => t.i)
         .join((enter) => enter.append("circle")
@@ -44,8 +48,8 @@ export function createMap(el, { land, territories, onSelect }) {
           .on("click", (_, t) => onSelect(t.i))
           .on("keydown", (event, t) => {
             if (event.key === "Enter" || event.key === " ") {
-              event.preventDefault();
-              onSelect(t.i);
+              event.preventDefault(); // Space would otherwise scroll the page
+              onSelect(t.i); // same toggle as a click
             }
           })
           .call((c) => c.append("title")))

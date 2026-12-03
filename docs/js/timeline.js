@@ -44,8 +44,9 @@ export function createTimeline(el, { minYear, maxYear, onBrush }) {
       shown = { from: state.from, to: state.to };
       const counts = countBy(data.year, idxNoYears);
       const value = (yr) => counts.get(yr) || 0;
-      y.domain([0, d3.max(years, value) || 1]).nice();
-      yAxis.call(d3.axisLeft(y).ticks(4).tickFormat(d3.format("~s")));
+      const max = d3.max(years, value) || 1;
+      y.domain([0, max]).nice();
+      yAxis.call(d3.axisLeft(y).ticks(Math.min(4, max)).tickFormat((v) => (Number.isInteger(v) ? d3.format(",d")(v) : "")));
       bars.selectAll("rect").data(years).join("rect")
         .attr("x", (yr) => x(yr))
         .attr("width", barWidth)

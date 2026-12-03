@@ -31,6 +31,8 @@ export function createRanking(el, { territories, onSelect, k = 15 }) {
         button.type = "button";
         button.className = `rank${it.muted ? " muted" : ""}${it.terr === selected ? " selected" : ""}`;
         button.setAttribute("aria-pressed", String(it.terr === selected));
+        button.title = it.label; // the visible label may be truncated
+        button.setAttribute("aria-label", `${it.label}: ${it.count.toLocaleString()} ${it.count === 1 ? "record" : "records"}`);
         const track = span("rank-track");
         const bar = span("rank-bar");
         bar.style.width = `${(100 * it.count) / max}%`;
