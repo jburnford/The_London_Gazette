@@ -1,10 +1,11 @@
-import { loadAll, loadEvidence } from "./data.js";
+import { loadAll, loadEvidence, decadeOf } from "./data.js";
 import { initialState, filterIndices } from "./state.js";
 // view imports: later tasks add one line each below this line
 import { createTimeline } from "./timeline.js";
 import { createMap } from "./map.js";
 import { createRanking } from "./ranking.js";
 import { createTable } from "./table.js";
+import { buildCSV, CSV_BOM } from "./csv.js";
 
 const $ = (id) => document.getElementById(id);
 const views = [];
@@ -99,6 +100,42 @@ function bindControls() {
   });
 }
 
+async function downloadCSV() {
+  flushText(); // include a search typed within the debounce window
+  const button = $("download");
+  const status = $("download-status");
+  const label = button.textContent;
+  const idx = current;
+  button.disabled = true;
+  button.textContent = "Preparing CSV…";
+  button.setAttribute("aria-busy", "true");
+  status.textContent = "";
+  try {
+    const decades = [...new Set(idx.map((i) => decadeOf(ctx.data.year[i])))];
+    const failed = [];
+    const loaded = await Promise.all(decades.map((d) =>
+      loadEvidence(d).then((ev) => [d, ev], () => { failed.push(`evidence_${d}.json`); return [d, {}]; })));
+    const csv = buildCSV(ctx.data, ctx.territories, idx, new Map(loaded));
+    const url = URL.createObjectURL(new Blob([CSV_BOM, csv], { type: "text/csv;charset=utf-8" }));
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `gazette-appointments-${new Date().toISOString().slice(0, 10)}-${idx.length}.csv`;
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    if (failed.length) {
+      status.textContent = `Couldn't load ${failed.sort().join(", ")}, so the evidence columns are blank for those decades.`;
+    }
+  } catch (e) {
+    showError(e.message);
+  } finally {
+    button.disabled = false;
+    button.textContent = label;
+    button.removeAttribute("aria-busy");
+  }
+}
+
 function createViews() {
   // Each view is { update(view) }; see render() for the fields of `view`.
   // views: later tasks add their views below this line
@@ -111,6 +148,7 @@ function createViews() {
   views.push(createMap($("map"), { land: ctx.land, territories: ctx.territories, onSelect: selectTerritory }));
   views.push(createRanking($("ranking"), { territories: ctx.territories, onSelect: selectTerritory }));
   views.push(createTable($("records"), $("pager"), $("sort-dir"), { territories: ctx.territories, loadEvidence }));
+  $("download").addEventListener("click", downloadCSV);
 }
 
 async function start() {
