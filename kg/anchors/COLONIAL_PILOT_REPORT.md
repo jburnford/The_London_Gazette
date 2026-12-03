@@ -13,7 +13,7 @@ would be the next step before publication.
 
 ## December 3 audit branch
 
-The appointment archive on this branch uses parser v1.1 and linker v2.3. It was rebuilt from all source notices underlying the published appointments, retrieved from Spark and replayed locally. A separate discovery run across the full corpus lost its SSH connection before its output could be checked. The pilot tables following this audit describe the earlier release.
+The appointment archive on this branch uses parser v1.1 and linker v2.3. A full parser run over all 31 notice shards on Spark reproduced the local rebuild byte-for-byte. Both the Spark output and the decompressed branch archive have SHA-256 `03426efd96ecdab720bfb1af32dad545df55c0c1e2a65ed970bbfafdfa470ba7`. The pilot tables following this audit describe the earlier release.
 
 | Audit | Result |
 |---|---|
