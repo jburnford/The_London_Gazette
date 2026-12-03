@@ -54,8 +54,9 @@
         <button type="button" id="sort-dir" aria-pressed="false">Oldest first</button>
         <button type="button" id="download">Download filtered CSV</button>
       </div>
-      <div class="table-wrap">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Records table">
         <table id="records">
+          <caption class="visually-hidden">Colonial appointment records, filtered</caption>
           <thead>
             <tr><th scope="col">Date</th><th scope="col">Appointee</th><th scope="col">Office</th>
               <th scope="col">Territory</th><th scope="col">Kind</th><th scope="col">KG link</th></tr>

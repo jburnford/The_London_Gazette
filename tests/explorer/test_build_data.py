@@ -183,6 +183,24 @@ def test_period_without_years():
     assert out["evidence_1850.json"]["1-1#0"]["period"] == "Colony of Jamaica"
 
 
+def test_open_ended_period_reads_from():
+    r = rec("1-1#0", period={"ee_name": "Bermuda", "ee_years": "1609-None"})
+    out = bd.build([r], {"1-1#0": "strong"}, COORDS, "v", "x")
+    assert out["evidence_1850.json"]["1-1#0"]["period"] == "Bermuda (from 1609)"
+    assert bd.period_text({"ee_name": "X", "ee_years": "None-1900"}, 1850) == ("X (to 1900)", False)
+
+
+def test_period_not_covering_the_year_is_dropped_and_counted():
+    from collections import Counter
+    r = rec("1-1#0", period={"ee_name": "Singapore", "ee_years": "1965-None"})
+    ok = rec("1-2#0", period={"ee_name": "Colony of Jamaica", "ee_years": "1655-1962"})
+    dropped = Counter()
+    out = bd.build([r, ok], {"1-1#0": "strong", "1-2#0": "strong"}, COORDS, "v", "x", dropped)
+    assert out["evidence_1850.json"]["1-1#0"]["period"] is None
+    assert out["evidence_1850.json"]["1-2#0"]["period"] == "Colony of Jamaica (1655-1962)"
+    assert dropped == {"Singapore": 1}
+
+
 def test_null_territory_and_null_norm():
     recs = [rec("1-1#0", terr=None, subtype="foreign_consular"), rec("1-2#0")]
     recs[1]["territory_norm"] = None

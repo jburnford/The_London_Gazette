@@ -73,9 +73,33 @@ def _num(s):
     return float(s) if s not in ("", None) else None
 
 
-def build(records, links, coords, linker_version, built):
+def period_text(tp, year):
+    """Return (text, dropped). ee_years is "YYYY-YYYY", "YYYY-None" (open end) or absent. An open end reads
+    "Name (from 1609)". If the years parse and the record's year is outside them, the period is wrong for this
+    record, so return (None, True)."""
+    name = tp.get("ee_name")
+    if not name:
+        return None, False
+    years = tp.get("ee_years")
+    parts = str(years).split("-") if years else []
+    if len(parts) != 2:
+        return (f"{name} ({years})" if years else name), False
+    lo, hi = (int(x) if x.strip().isdigit() else None for x in parts)
+    if lo is None and hi is None:
+        return name, False
+    if (lo is not None and year < lo) or (hi is not None and year > hi):
+        return None, True
+    if hi is None:
+        return f"{name} (from {lo})", False
+    if lo is None:
+        return f"{name} (to {hi})", False
+    return f"{name} ({lo}-{hi})", False
+
+
+def build(records, links, coords, linker_version, built, dropped=None):
     """Return {file name: JSON-serialisable object}. records: all source records, any subtype.
-    links: {record_id: linker status}. coords: {label: territory_coords.csv row}."""
+    links: {record_id: linker status}. coords: {label: territory_coords.csv row}.
+    dropped: optional Counter, incremented per period name omitted because it doesn't cover the record's year."""
     keep = sorted((r for r in records if r["subtype"] in SUBTYPES),
                   key=lambda r: (record_date(r)[0], r["record_id"]))
     labels = sorted({r["territory_norm"] for r in keep if r.get("territory_norm")})
@@ -104,11 +128,13 @@ def build(records, links, coords, linker_version, built):
         for c in COLUMNS:
             cols[c].append(values[c])
         tp = r.get("territory_period") or {}
+        period, was_dropped = period_text(tp, year)
+        if was_dropped and dropped is not None:
+            dropped[tp["ee_name"]] += 1
         evidence[f"evidence_{year // 10 * 10}.json"][r["record_id"]] = {
             "evidence": r.get("evidence"), "predecessor": r.get("predecessor"), "issue": r["issue"],
             "notice_id": r["notice_id"],
-            "period": ((f"{tp['ee_name']} ({tp['ee_years']})" if tp.get("ee_years") else tp["ee_name"])
-                       if tp.get("ee_name") else None)}
+            "period": period}
     territories = [{"label": lab, "qid": coords[lab]["qid"] or None, "lat": _num(coords[lab]["lat"]),
                     "lon": _num(coords[lab]["lon"])} for lab in labels]
     counts = collections.Counter(r["subtype"] for r in keep)
@@ -196,9 +222,10 @@ def main(argv=None):
     args = ap.parse_args(argv)
     records = read_jsonl(SRC / "colonial_appointments.jsonl.gz")
     links = {row["record_id"]: row["status"] for row in read_jsonl(SRC / "ickg_links.jsonl.gz")}
+    dropped = collections.Counter()
     try:
         outputs = build(records, links, read_coords(COORDS), args.linker_version,
-                        datetime.date.today().isoformat())
+                        datetime.date.today().isoformat(), dropped)
         check(outputs, records)
     except BuildError as e:
         print(f"build failed: {e}", file=sys.stderr)
@@ -208,6 +235,9 @@ def main(argv=None):
     if odd:
         print(f"warning: {len(odd)} records have a dateline year more than 1 year from the issue year: "
               + ", ".join(odd), file=sys.stderr)
+    if dropped:
+        print(f"warning: {sum(dropped.values())} territory periods omitted because they don't cover the record's "
+              "year: " + "; ".join(f"{k} x{v}" for k, v in sorted(dropped.items())), file=sys.stderr)
     meta = outputs["meta.json"]
     print(f"wrote {sum(meta['counts'].values()):,} records ({meta['counts']['imperial']:,} imperial, "
           f"{meta['counts']['foreign_consular']:,} consular), {len(outputs['territories.json'])} territories, "
