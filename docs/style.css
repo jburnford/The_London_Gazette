@@ -76,3 +76,22 @@ footer { border-top: 1px solid var(--border); margin-top: 2rem; padding-top: 1re
 .row-toggle:hover { background: none; }
 .detail-body { position: sticky; left: 0; max-width: calc(100vw - 3rem); box-sizing: border-box; }
 .detail-body .evidence { overflow-wrap: anywhere; }
+/* Site navigation and the issue archive page */
+.site-nav { display: flex; gap: 1rem; font-size: .9rem; margin-bottom: .75rem; }
+.site-nav [aria-current="page"] { color: var(--fg); font-weight: 600; text-decoration: none; }
+.archive-tools { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: end; padding: .75rem;
+  border: 1px solid var(--border); border-radius: 8px; }
+.archive-tools form, .year-picker { display: flex; gap: .5rem; align-items: end; }
+.archive-tools input[type=number] { width: 7rem; }
+.month h3 { font-size: 1rem; margin: 1.25rem 0 .25rem; }
+.month table { max-width: 40rem; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; }
+td.muted { color: var(--muted); }
+tr.highlight td { background: var(--accent-soft); }
+.month table { table-layout: fixed; }
+.month th:nth-child(1) { width: 32%; } .month th:nth-child(2) { width: 28%; }
+.month th:nth-child(3) { width: 16%; } .month th:nth-child(4) { width: 24%; }
+.month th:nth-child(3), .month th:nth-child(4) { text-align: right; }
+.archive-tools p { margin: 0; }
+td.nowrap { white-space: nowrap; }
+@media (max-width: 600px) { .month table { table-layout: auto; } .month th { width: auto !important; } }

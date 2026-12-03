@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>London Gazette issues, 1665–1960</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html">Colonial appointments</a>
+      <a href="archive.html" aria-current="page">Issue archive</a>
+    </nav>
+    <h1>London Gazette issues, 1665–1960</h1>
+    <p id="summary" aria-live="polite">Loading issues…</p>
+    <p class="note">Every issue of the London Gazette from the first, in 1665, to the end of 1960. Each link opens
+      the issue as a PDF on thegazette.co.uk. Dates are as printed: before 1752 the year began on 25 March, so
+      issues from January to March carry the previous year's number. "Last page" is the issue's last printed
+      page number, which runs on through the year. "Records" counts the appointment records from that issue in
+      the <a href="index.html">colonial appointments explorer</a>.</p>
+    <p id="error" class="error" role="alert" hidden></p>
+  </header>
+  <main>
+    <section class="archive-tools" aria-label="Choose issues">
+      <div class="year-picker">
+        <button type="button" id="prev-year" aria-label="Previous year">←</button>
+        <label>Year <select id="year"></select></label>
+        <button type="button" id="next-year" aria-label="Next year">→</button>
+      </div>
+      <form id="find">
+        <label>Issue number <input type="number" id="find-issue" min="1" step="1" inputmode="numeric"></label>
+        <button type="submit">Find</button>
+      </form>
+      <p id="find-status" class="error" role="status"></p>
+    </section>
+    <section aria-labelledby="year-summary">
+      <h2 id="year-summary"></h2>
+      <div id="issues"></div>
+    </section>
+  </main>
+  <footer>
+    <p>Source: The London Gazette (thegazette.co.uk). Contains public sector information licensed under the Open Government Licence v3.0.</p>
+    <p>Not endorsed by or affiliated with The Gazette, The Stationery Office or the Crown. Code: MIT licence.
+      Data: CC0 1.0.</p>
+    <p>Spotted a problem? <a href="https://github.com/jburnford/The_London_Gazette/issues">Open an issue</a>.</p>
+  </footer>
+  <script type="module" src="js/archive.js"></script>
+</body>
+</html>
