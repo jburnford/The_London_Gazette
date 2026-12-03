@@ -39,6 +39,21 @@ has the Neo4j loader.
 These are planned for a separate data deposit. The scripts expect them under `/mnt/data/gazette/`. Change those
 paths at the top of each script to match your machine.
 
+## Explorer
+
+A static explorer for the imperial and consular appointment records is in [`docs/`](docs/), published with
+GitHub Pages: a timeline, a map of territories, a territory ranking and a record table with the Gazette text
+of each notice. The issue links open the Gazette issue as a PDF. To rebuild its data after the records or
+links change:
+
+    python3 explorer/build_data.py --linker-version v2.2
+
+The build prints warnings, including a count of the records whose territorial period was dropped because it
+doesn't cover the record's date (with the periods concerned). Territory coordinates are in
+[`explorer/territory_coords.csv`](explorer/territory_coords.csv) (`explorer/fetch_coords.py` refreshes the
+Wikidata rows and keeps the manual ones). Tests: `python3 -m pytest tests/explorer` and `npm test`. To view
+it locally: `python3 -m http.server -d docs`.
+
 ## Accuracy
 
 The full method and evaluation are in
@@ -67,6 +82,8 @@ kg/anchors/        appointment parser, territory gazetteer, KG linker, merge int
   eval_merge/      person-cluster check
   *.frozen_*.py    frozen versions used for held-out scoring (score.py --parser loads them by path)
 kg/pilot_bankruptcy/  collection script for the bankruptcy pilot (1770–1869)
+explorer/          build scripts for the explorer: territory coordinates, data build, vendored libraries
+docs/              the explorer (GitHub Pages), its design spec and implementation plan
 data/              the datasets listed above
 ```
 
