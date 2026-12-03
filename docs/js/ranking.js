@@ -1,0 +1,46 @@
+import { countBy, topTerritories } from "./state.js";
+
+function span(className, text) {
+  const s = document.createElement("span");
+  s.className = className;
+  if (text !== undefined) s.textContent = text;
+  return s;
+}
+
+// The top k territories under every filter except territory, a muted "No territory" bar, and the selected
+// territory if it is not already listed. Each bar is a button that selects (or clears) its territory.
+export function createRanking(el, { territories, onSelect, k = 15 }) {
+  return {
+    update({ data, idxNoTerritory, state }) {
+      const counts = countBy(data.terr, idxNoTerritory);
+      const items = topTerritories(counts, k).map(({ terr, count }) => ({ terr, count, label: territories[terr].label }));
+      const none = counts.get(-1) || 0;
+      if (none) items.push({ terr: -1, count: none, label: "No territory", muted: true });
+      const selected = state.territory;
+      if (selected !== null && !items.some((it) => it.terr === selected)) {
+        items.push({
+          terr: selected,
+          count: counts.get(selected) || 0,
+          label: selected === -1 ? "No territory" : territories[selected].label,
+          muted: selected === -1,
+        });
+      }
+      const max = Math.max(1, ...items.map((it) => it.count));
+      el.replaceChildren(...items.map((it) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = `rank${it.muted ? " muted" : ""}${it.terr === selected ? " selected" : ""}`;
+        button.setAttribute("aria-pressed", String(it.terr === selected));
+        const track = span("rank-track");
+        const bar = span("rank-bar");
+        bar.style.width = `${(100 * it.count) / max}%`;
+        track.append(bar);
+        button.append(span("rank-label", it.label), track, span("rank-count", it.count.toLocaleString()));
+        button.addEventListener("click", () => onSelect(it.terr));
+        const li = document.createElement("li");
+        li.append(button);
+        return li;
+      }));
+    },
+  };
+}

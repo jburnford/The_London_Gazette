@@ -2,6 +2,8 @@ import { loadAll, loadEvidence } from "./data.js";
 import { initialState, filterIndices } from "./state.js";
 // view imports: later tasks add one line each below this line
 import { createTimeline } from "./timeline.js";
+import { createMap } from "./map.js";
+import { createRanking } from "./ranking.js";
 
 const $ = (id) => document.getElementById(id);
 const views = [];
@@ -104,6 +106,9 @@ function createViews() {
     maxYear: ctx.meta.years[1],
     onBrush: (from, to) => setState({ from, to }),
   }));
+  const selectTerritory = (i) => setState({ territory: ctx.state.territory === i ? null : i });
+  views.push(createMap($("map"), { land: ctx.land, territories: ctx.territories, onSelect: selectTerritory }));
+  views.push(createRanking($("ranking"), { territories: ctx.territories, onSelect: selectTerritory }));
 }
 
 async function start() {
