@@ -4,6 +4,7 @@ import { initialState, filterIndices } from "./state.js";
 import { createTimeline } from "./timeline.js";
 import { createMap } from "./map.js";
 import { createRanking } from "./ranking.js";
+import { createTable } from "./table.js";
 
 const $ = (id) => document.getElementById(id);
 const views = [];
@@ -109,6 +110,7 @@ function createViews() {
   const selectTerritory = (i) => setState({ territory: ctx.state.territory === i ? null : i });
   views.push(createMap($("map"), { land: ctx.land, territories: ctx.territories, onSelect: selectTerritory }));
   views.push(createRanking($("ranking"), { territories: ctx.territories, onSelect: selectTerritory }));
+  views.push(createTable($("records"), $("pager"), $("sort-dir"), { territories: ctx.territories, loadEvidence }));
 }
 
 async function start() {
