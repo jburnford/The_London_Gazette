@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Colonial appointments in the London Gazette, 1686–1960</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Colonial appointments in the London Gazette, 1686–1960</h1>
+    <p id="summary" aria-live="polite">Loading records…</p>
+    <p class="note">Each record was read from a Gazette appointment notice by a rule-based parser (imperial
+      records: F1 0.93 on held-out notices). The test sets were annotated by automated reviewers and haven't
+      yet been checked by a person.
+      <a href="https://github.com/jburnford/The_London_Gazette/blob/main/kg/anchors/COLONIAL_PILOT_REPORT.md">Read the method and evaluation</a>.</p>
+    <p id="error" class="error" role="alert" hidden></p>
+  </header>
+  <main>
+    <section class="filters" aria-label="Filters">
+      <fieldset>
+        <legend>Records</legend>
+        <label><input type="checkbox" id="f-imperial" checked> Imperial</label>
+        <label><input type="checkbox" id="f-consular"> Consular</label>
+      </fieldset>
+      <label>Territory <select id="f-territory"></select></label>
+      <label>Kind <select id="f-kind"></select></label>
+      <label>Name or office <input type="search" id="f-text" placeholder="Colonial Secretary"></label>
+      <button type="button" id="f-reset">Reset filters</button>
+    </section>
+    <section aria-labelledby="h-timeline">
+      <h2 id="h-timeline">Records per year</h2>
+      <p class="hint">Drag across the chart to choose years. Double-click it to clear them.</p>
+      <div id="timeline" class="chart"></div>
+      <div class="years">
+        <label>From <input type="number" id="f-from" step="1"></label>
+        <label>To <input type="number" id="f-to" step="1"></label>
+      </div>
+    </section>
+    <div class="geo">
+      <section aria-labelledby="h-map">
+        <h2 id="h-map">Map</h2>
+        <p class="hint">Select a circle to filter by territory. Select it again to clear.</p>
+        <div id="map" class="chart"></div>
+      </section>
+      <section aria-labelledby="h-ranking">
+        <h2 id="h-ranking">Territories with the most records</h2>
+        <ol id="ranking" class="ranking"></ol>
+      </section>
+    </div>
+    <section aria-labelledby="h-records">
+      <h2 id="h-records">Records</h2>
+      <div class="table-tools">
+        <button type="button" id="sort-dir" aria-pressed="false">Oldest first</button>
+        <button type="button" id="download">Download filtered CSV</button>
+      </div>
+      <div class="table-wrap">
+        <table id="records">
+          <thead>
+            <tr><th scope="col">Date</th><th scope="col">Appointee</th><th scope="col">Office</th>
+              <th scope="col">Territory</th><th scope="col">Kind</th><th scope="col">KG link</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <nav id="pager" class="pager" aria-label="Pages"></nav>
+    </section>
+  </main>
+  <footer>
+    <p>Source: The London Gazette (thegazette.co.uk). Contains public sector information licensed under the Open Government Licence v3.0.</p>
+    <p>Not endorsed by or affiliated with The Gazette, The Stationery Office or the Crown. Code: MIT licence.
+      Data: CC0 1.0. <span id="versions"></span></p>
+    <p>Spotted a wrong record, or want one removed?
+      <a href="https://github.com/jburnford/The_London_Gazette/issues">Open an issue</a>.</p>
+  </footer>
+  <script src="vendor/d3.min.js"></script>
+  <script src="vendor/topojson-client.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

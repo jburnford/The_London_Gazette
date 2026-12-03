@@ -1,0 +1,71 @@
+:root {
+  color-scheme: light dark;
+  --bg: #fdfcfa; --fg: #1f1e1c; --muted: #6b6a66; --border: #dedbd3; --panel: #f3f1ec;
+  --accent: #185fa5; --accent-soft: rgba(24, 95, 165, 0.35); --mark: #888780; --error: #a32d2d;
+  --land: #e7e4dc; --sea: #f6f5f1;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1a1a19; --fg: #ecebe7; --muted: #a3a29c; --border: #3a3936; --panel: #242422;
+    --accent: #85b7eb; --accent-soft: rgba(133, 183, 235, 0.35); --mark: #6f6e69; --error: #f09595;
+    --land: #34332f; --sea: #20201e;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 1100px; padding: 1.5rem 1rem 3rem; background: var(--bg); color: var(--fg);
+  font: 16px/1.6 system-ui, sans-serif; }
+h1 { font-size: 1.6rem; font-weight: 600; margin: 0 0 .25rem; }
+h2 { font-size: 1.1rem; margin: 0 0 .25rem; }
+a { color: var(--accent); }
+.note, .hint, footer { color: var(--muted); font-size: .9rem; }
+.hint { margin: 0 0 .5rem; }
+.error { color: var(--error); }
+section { margin: 1.5rem 0; }
+.filters { display: flex; flex-wrap: wrap; gap: .75rem 1rem; align-items: end; padding: .75rem;
+  border: 1px solid var(--border); border-radius: 8px; }
+.filters fieldset { border: 0; margin: 0; padding: 0; display: flex; gap: .75rem; }
+.filters legend { font-size: .85rem; color: var(--muted); }
+label { font-size: .9rem; }
+select, input[type=search], input[type=number], button { font: inherit; font-size: .9rem; padding: .3rem .5rem;
+  border: 1px solid var(--border); border-radius: 6px; background: var(--bg); color: var(--fg); }
+button { cursor: pointer; }
+button:hover { background: var(--panel); }
+button:disabled { cursor: default; color: var(--muted); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.chart svg { width: 100%; height: auto; display: block; }
+.bars rect { fill: var(--accent); }
+.bars rect.out { fill: var(--mark); opacity: .5; }
+.axis text { fill: var(--muted); font-size: 11px; }
+.axis path, .axis line { stroke: var(--border); }
+.brush .selection { fill: var(--accent-soft); stroke: var(--accent); }
+.years { display: flex; gap: 1rem; margin-top: .5rem; }
+.years input { width: 6rem; }
+.geo { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1.5rem; }
+@media (max-width: 760px) { .geo { grid-template-columns: minmax(0, 1fr); } }
+.sphere { fill: var(--sea); stroke: var(--border); }
+.land { fill: var(--land); }
+.dots circle { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1; cursor: pointer; }
+.dots circle.selected { fill: var(--accent); }
+.ranking { list-style: none; margin: 0; padding: 0; }
+.rank { display: grid; grid-template-columns: 9rem 1fr 4rem; gap: .5rem; align-items: center; width: 100%;
+  border: 0; background: none; padding: .15rem .25rem; text-align: left; }
+.rank-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rank-track { height: .6rem; background: var(--panel); border-radius: 3px; }
+.rank-bar { display: block; height: 100%; background: var(--accent); border-radius: 3px; }
+.rank.muted .rank-bar { background: var(--mark); }
+.rank.selected { background: var(--panel); font-weight: 600; }
+.rank-count { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+.table-tools { display: flex; gap: .5rem; margin-bottom: .5rem; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+th, td { text-align: left; padding: .4rem .5rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { color: var(--muted); font-weight: 500; }
+tr.rec { cursor: pointer; }
+tr.rec:hover { background: var(--panel); }
+td.date { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.printed { color: var(--muted); font-style: italic; }
+tr.detail td { background: var(--panel); }
+.evidence { font-family: Georgia, "Times New Roman", serif; margin: 0 0 .5rem; white-space: pre-wrap; }
+.facts { margin: 0; color: var(--muted); }
+.pager { display: flex; gap: .75rem; align-items: center; margin-top: .5rem; }
+footer { border-top: 1px solid var(--border); margin-top: 2rem; padding-top: 1rem; }

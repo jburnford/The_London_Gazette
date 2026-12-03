@@ -1,0 +1,120 @@
+import { loadAll, loadEvidence } from "./data.js";
+import { initialState, filterIndices } from "./state.js";
+// view imports: later tasks add one line each below this line
+
+const $ = (id) => document.getElementById(id);
+const views = [];
+let ctx = null;
+let current = []; // indices matching every filter, as last rendered
+
+function showError(message) {
+  const p = $("error");
+  p.textContent = p.hidden ? message : `${p.textContent} ${message}`;
+  p.hidden = false;
+}
+
+function fillSelect(select, options) {
+  select.replaceChildren(
+    ...options.map(([value, label]) => {
+      const o = document.createElement("option");
+      o.value = value;
+      o.textContent = label;
+      return o;
+    }),
+  );
+}
+
+const toIndex = (value) => (value === "" ? null : Number(value));
+
+function syncControls() {
+  const s = ctx.state;
+  $("f-imperial").checked = s.imperial;
+  $("f-consular").checked = s.consular;
+  $("f-territory").value = s.territory === null ? "" : String(s.territory);
+  $("f-kind").value = s.kind === null ? "" : String(s.kind);
+  if ($("f-text").value !== s.text) $("f-text").value = s.text;
+  $("f-from").value = s.from ?? "";
+  $("f-to").value = s.to ?? "";
+}
+
+function render() {
+  const { data, state, meta } = ctx;
+  const idx = filterIndices(data, state);
+  const idxNoYears = filterIndices(data, state, { ignoreYears: true });
+  const idxNoTerritory = filterIndices(data, state, { ignoreTerritory: true });
+  current = idx;
+  const [lo, hi] = meta.years;
+  $("summary").textContent =
+    `${idx.length.toLocaleString()} of ${data.n.toLocaleString()} records · ${state.from ?? lo}–${state.to ?? hi}`;
+  const view = { ...ctx, idx, idxNoYears, idxNoTerritory };
+  for (const v of views) v.update(view);
+}
+
+function setState(patch) {
+  Object.assign(ctx.state, patch);
+  syncControls();
+  render();
+}
+
+function readYear(input) {
+  if (input.value === "") return null;
+  const [lo, hi] = ctx.meta.years;
+  return Math.min(hi, Math.max(lo, Math.round(Number(input.value))));
+}
+
+function bindControls() {
+  $("f-imperial").addEventListener("change", (e) => setState({ imperial: e.target.checked }));
+  $("f-consular").addEventListener("change", (e) => setState({ consular: e.target.checked }));
+  $("f-territory").addEventListener("change", (e) => setState({ territory: toIndex(e.target.value) }));
+  $("f-kind").addEventListener("change", (e) => setState({ kind: toIndex(e.target.value) }));
+  let timer;
+  $("f-text").addEventListener("input", (e) => {
+    clearTimeout(timer);
+    timer = setTimeout(() => setState({ text: e.target.value }), 150);
+  });
+  const years = () => {
+    let from = readYear($("f-from"));
+    let to = readYear($("f-to"));
+    if (from !== null && to !== null && from > to) [from, to] = [to, from];
+    setState({ from, to });
+  };
+  $("f-from").addEventListener("change", years);
+  $("f-to").addEventListener("change", years);
+  $("f-reset").addEventListener("click", () => setState(initialState()));
+}
+
+function createViews() {
+  // Each view is { update(view) }; see render() for the fields of `view`.
+  // views: later tasks add their views below this line
+}
+
+async function start() {
+  try {
+    ctx = await loadAll();
+  } catch (e) {
+    $("summary").textContent = "";
+    showError(e.message);
+    return;
+  }
+  if (ctx.landError) showError(ctx.landError);
+  ctx.state = initialState();
+  fillSelect($("f-territory"), [
+    ["", "All territories"],
+    ["-1", "No territory"],
+    ...ctx.territories.map((t, i) => [String(i), t.label]),
+  ]);
+  fillSelect($("f-kind"), [["", "All kinds"], ...ctx.data.codes.kind.map((k, i) => [String(i), k])]);
+  const [lo, hi] = ctx.meta.years;
+  for (const id of ["f-from", "f-to"]) {
+    $(id).min = lo;
+    $(id).max = hi;
+  }
+  $("versions").textContent =
+    `Parser ${ctx.meta.parser_versions.join(", ")}, linker ${ctx.meta.linker_version}, built ${ctx.meta.built}.`;
+  bindControls();
+  createViews();
+  syncControls();
+  render();
+}
+
+start();
