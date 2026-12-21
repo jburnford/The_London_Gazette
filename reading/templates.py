@@ -8,7 +8,7 @@ import html
 import re
 from collections import OrderedDict
 
-from .sites import HUB, PERIODS, period_site
+from .sites import HUB, LAST_YEAR, PERIODS, period_site
 
 SITE_TITLE = "The London Gazette: a reading edition"
 CSS_FILENAME = "site.css"      # written by the builder to <hub>/assets/site.css
@@ -20,34 +20,43 @@ OCR_REPO_BLOB = "https://github.com/jburnford/ocr_11/blob/main/"
 CSS = r'''
 @font-face{font-family:"Atkinson Next";src:url("fonts/AtkinsonHyperlegibleNext-Regular.woff") format("woff");font-weight:400;font-display:swap}
 @font-face{font-family:"Atkinson Next";src:url("fonts/AtkinsonHyperlegibleNext-Bold.woff") format("woff");font-weight:700;font-display:swap}
-/* the design language of jimclifford.ca: its palette, type, dark mode, and lines with stations */
+/* the design language of jimclifford.ca: its palette, type, dark mode, and the site drawn as a line with stations.
+   The Gazette rides the rust "London" line of the home page's research map. */
 :root{--paper:#FDFCF9;--raised:#F6F4EE;--title:#22272B;--ink:#404040;--muted:#5C6166;--rule:#D9D5CB;--accent:#1F5F96;
---line:#2F8F4A;--line-t:#22753A;--station:#FDFCF9;--ring:#22272B;--mark:#F3E7C4;--field:#FFFFFF;
+--line:#A8462A;--station:#FDFCF9;--ring:#22272B;--mark:#F3E7C4;--field:#FFFFFF;
 --sans:"Atkinson Next","Atkinson Hyperlegible",Arial,sans-serif;--serif:var(--sans)}
 html.dark{--paper:#1C1B19;--raised:#24231F;--title:#E8DFCB;--ink:#C4C3C0;--muted:#9A9790;--rule:#3A3935;--accent:#6699D3;
---line:#6DBF7B;--line-t:#6DBF7B;--station:#1C1B19;--ring:#E8DFCB;--mark:#4A4230;--field:#24231F}
+--line:#DC7559;--station:#1C1B19;--ring:#E8DFCB;--mark:#4A4230;--field:#24231F}
 *{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--ink)}
 body{font:18px/1.55 var(--sans)}
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
 b,strong{color:var(--title);font-weight:700}
-header.site{padding:.8rem 1.6rem .7rem;display:flex;gap:.6rem 1.6rem;align-items:center;flex-wrap:wrap;font-size:.9rem;
-background:var(--paper);position:sticky;top:0;z-index:5;border-bottom:5px solid var(--line)}
-header.site .brand{display:flex;align-items:center;gap:.7rem;font-size:1.15rem;font-weight:700;color:var(--title);margin-right:auto}
-header.site .brand:hover{text-decoration:none}
-header.site .brand i{width:19px;height:19px;flex:none;border-radius:50%;background:var(--station);border:3px solid var(--ring)}
-header.site .brand small{display:block;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-header.site nav{display:flex;flex-wrap:wrap;gap:.2rem 1.2rem;align-items:center}
-header.site nav a{color:var(--muted);font-weight:700}
-header.site nav a:hover{color:var(--title);text-decoration:none}
-.mode{font:700 .72rem var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:none;
-border:2px solid var(--rule);border-radius:20px;padding:.3rem .8rem;cursor:pointer}
+.skip{position:absolute;left:-9999px}.skip:focus{position:static;display:inline-block;margin:8px;font-weight:700}
+/* the frame: a rail down the left, as on jimclifford.ca */
+.frame{display:grid;grid-template-columns:250px minmax(0,1fr);overflow-x:clip;max-width:1440px;margin:0 auto}
+.rail{position:sticky;top:0;height:100vh;padding:48px 28px 28px 40px;display:flex;flex-direction:column}
+.rail .me{font-size:22px;font-weight:700;color:var(--title);margin:0;line-height:1.2}
+.rail .me a{color:inherit}.rail .me a:hover{text-decoration:none}
+.rail .role{font-size:14px;color:var(--muted);margin:4px 0 34px;line-height:1.35}
+.stops-nav{list-style:none;margin:0;padding:0;position:relative}
+.stops-nav::before{content:"";position:absolute;left:7px;top:10px;bottom:10px;width:5px;border-radius:3px;background:var(--line)}
+.stops-nav li{position:relative}
+.stops-nav a{display:flex;align-items:center;gap:16px;padding:7px 0;color:var(--muted);font-size:16px;font-weight:700}
+.stops-nav a:hover{color:var(--title);text-decoration:none}
+.stops-nav i{width:19px;height:19px;flex:none;border-radius:50%;background:var(--station);border:3px solid var(--ring);position:relative;transition:transform .15s}
+.stops-nav a.on{color:var(--title)}
+.stops-nav a.on i{background:var(--ring);box-shadow:0 0 0 3px var(--station) inset;transform:scale(1.25)}
+.rail .foot{margin-top:auto;font-size:14px;color:var(--muted);line-height:1.5}
+.mode{margin-top:14px;font:700 13px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);
+background:none;border:2px solid var(--rule);border-radius:20px;padding:6px 14px;cursor:pointer}
 .mode:hover{color:var(--title);border-color:var(--title)}
-main.page{max-width:62rem;margin:0 auto;padding:2rem 1.6rem 5rem}
-h1{font-size:2.4rem;line-height:1.12;margin:.3rem 0 .8rem;font-weight:700;color:var(--title);letter-spacing:-.01em}
-h2{font-size:1.5rem;line-height:1.2;margin:2.4rem 0 .8rem;font-weight:700;color:var(--title)}
+.label{margin:0 0 6px;font-size:15px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+main.page{padding:56px 56px 120px 40px;min-width:0;max-width:66rem}
+h1{font-size:52px;line-height:1.05;margin:4px 0 18px;font-weight:700;color:var(--title);letter-spacing:-.015em}
+h2{font-size:32px;line-height:1.15;margin:56px 0 20px;font-weight:700;color:var(--title)}
 h3{font-size:1.05rem;margin:1.4rem 0 .4rem;font-weight:700;color:var(--title)}
 .meta,.small{font-size:.85rem;color:var(--muted)}
-.lede{font-size:1.15rem;color:var(--ink);margin-top:0;max-width:64ch}
+.lede{font-size:24px;line-height:1.3;color:var(--ink);margin-top:0;max-width:64ch}
 ul.plain{list-style:none;padding:0;margin:0}ul.ranked .rank{display:inline-block;min-width:3.2em;color:var(--muted,#666);font-variant-numeric:tabular-nums}ul.plain li{padding:.3rem 0;border-bottom:1px solid var(--rule)}
 /* calendar: each year a line, each issue a stop on it */
 .years{display:grid;grid-template-columns:repeat(auto-fill,minmax(16rem,1fr));gap:1.6rem 2rem;align-items:start}
@@ -80,7 +89,9 @@ background:var(--accent);border:0;border-radius:22px;padding:.5rem 1.1rem;cursor
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 /* issue text */
+.nw{white-space:nowrap}
 .text{max-width:46rem}
+.text h1{font-size:30px;margin:28px 0 12px}.text h2{font-size:24px;margin:28px 0 10px}.text h3,.text h4,.text h5,.text h6{font-size:19px;margin:22px 0 8px}
 .text p{margin:0 0 1rem}
 .text .table-wrap{overflow-x:auto;margin:1rem 0;-webkit-overflow-scrolling:touch}
 .text table{border-collapse:collapse;font-size:.85rem;line-height:1.35}
@@ -90,7 +101,18 @@ background:var(--accent);border:0;border-radius:22px;padding:.5rem 1.1rem;cursor
 .pager a{max-width:48%}.pager .next{margin-left:auto;text-align:right}
 .jump{display:flex;flex-wrap:wrap;gap:.2rem .8rem;margin:1rem 0 1.6rem;font-size:.9rem;font-weight:700}
 .periods{margin-top:2rem;font-size:.9rem;font-weight:700;display:flex;gap:1rem;justify-content:space-between;flex-wrap:wrap}
-@media (max-width:900px){header.site{position:static}main.page{padding:1.2rem}}
+@media (max-width:1100px){.frame{grid-template-columns:200px minmax(0,1fr)}.rail{padding:36px 16px 24px 24px}
+.rail .role{display:none}.rail .me{margin-bottom:26px;font-size:19px}main.page{padding:40px 28px 100px 16px}h1{font-size:44px}}
+@media (max-width:700px){.frame{grid-template-columns:50px minmax(0,1fr)}.rail{padding:22px 0 18px 14px;align-items:flex-start}
+.rail .me{display:none}.stops-nav a{padding:12px 14px 12px 0;min-width:44px}
+.stops-nav a span{position:absolute;left:34px;white-space:nowrap;background:var(--title);color:var(--paper);font-size:13px;
+padding:3px 9px;border-radius:12px;opacity:0;pointer-events:none;transition:opacity .15s;z-index:3}
+.stops-nav a:hover span,.stops-nav a:focus span{opacity:1}
+.rail .foot{font-size:0}.rail .foot a,.rail .foot br{display:none}
+.mode{font-size:0;width:32px;height:32px;padding:0;margin:0;border-radius:50%;border:3px solid var(--ring);
+background:linear-gradient(90deg,var(--ring) 50%,transparent 50%)}
+main.page{padding:28px 16px 80px 12px}h1{font-size:34px}.lede{font-size:20px}
+.details dt{float:none;width:auto}.details dd{margin:0 0 .5rem}.years{grid-template-columns:1fr}}
 '''
 
 # dark mode: the same stored choice (and "d" key) as jimclifford.ca, which is the same origin
@@ -134,10 +156,26 @@ def asset(name):
     return h("assets/" + name)
 
 
-def page(title, body, *, extra_head="", scripts=""):
-    nav = (f'<a href="{h("archive.html")}">Issues</a><a href="{h("search.html")}">Search</a>'
-           f'<a href="{h("index.html")}">Colonial appointments</a><a href="{h("about.html")}">About</a>'
-           '<button class="mode" id="mode" type="button" aria-pressed="false">Dark mode</button>')
+STOPS = [("issues", "archive.html", "Issues"), ("search", "search.html", "Search"),
+         ("appointments", "index.html", "Colonial appointments"), ("about", "about.html", "About")]
+
+
+def rail(current=None):
+    """The site as a line with stations, down the left, as on jimclifford.ca."""
+    on = ' class="on" aria-current="page"'
+    stops = "".join(
+        f'<li><a href="{h(href)}"{on if key == current else ""} aria-label="{label}">'
+        f'<i></i><span>{label}</span></a></li>' for key, href, label in STOPS)
+    return f'''<aside class="rail">
+<p class="me"><a href="{h('archive.html')}">The London Gazette</a></p>
+<p class="role">A reading edition, <span class="nw">1665–{LAST_YEAR}</span></p>
+<nav aria-label="Site"><ol class="stops-nav">{stops}</ol></nav>
+<div class="foot"><a href="https://jimclifford.ca/">jimclifford.ca</a><br>
+<button class="mode" id="mode" type="button" aria-pressed="false">Dark mode</button></div>
+</aside>'''
+
+
+def page(title, body, *, extra_head="", scripts="", current=None):
     return f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -146,9 +184,11 @@ def page(title, body, *, extra_head="", scripts=""):
 <link rel="stylesheet" href="{asset(CSS_FILENAME)}">{extra_head}
 <script>{MODE_HEAD_JS}</script>
 </head><body>
-<header class="site"><a class="brand" href="{h('archive.html')}"><i aria-hidden="true"></i><span>{esc(SITE_TITLE)}</span></a>
-<nav aria-label="Site">{nav}</nav></header>
+<a class="skip" href="#main">Skip to the text</a>
+<div class="frame">
+{rail(current)}
 {body}
+</div>
 <script src="{asset(MODE_FILENAME)}"></script>
 {scripts}
 </body></html>
@@ -187,6 +227,11 @@ def _pager_link(row, cls, label):
             f'<br><span class="small">{esc(row["title"])}</span></a>')
 
 
+def period_label(site):
+    s, e = site.rsplit("_", 2)[-2:]
+    return f"{s}–{e}"
+
+
 def issue_page(row, body_html, prev_row, next_row):
     title, date = row["title"], row["date"]
     note = (f'<dt>Date note</dt><dd>{esc(row["date_note"])}</dd>' if row.get("date_note") else "")
@@ -196,7 +241,7 @@ def issue_page(row, body_html, prev_row, next_row):
     iso = iso_date(row)
     sort = f'<span data-pagefind-sort="date:{esc(iso)}" hidden></span>' if iso else ""
     details = f'''<section class="details" data-pagefind-ignore aria-label="Issue details">
-<dl><dt>Issue</dt><dd>{esc(title)}</dd><dt>Date</dt><dd>{esc(date)}</dd>{note}
+<dl>{note}
 <dt>Pages</dt><dd>{esc(row["scan_pages"])} scan pages; last printed page {esc(row["last_printed_page"])}</dd>
 <dt>Sources</dt><dd><a href="{esc(src)}">PDF of the issue at thegazette.co.uk</a> ·
 <a href="{esc(text_url)}">OCR text file in ocr_11 on GitHub</a></dd>
@@ -207,10 +252,10 @@ def issue_page(row, body_html, prev_row, next_row):
             f'<span data-pagefind-filter="year:{esc(row["year"])}" hidden></span>{sort}')
     pager = (f'<nav class="pager" aria-label="Neighbouring issues">{_pager_link(prev_row, "prev", "← Previous issue")}'
              f'{_pager_link(next_row, "next", "Next issue →")}</nav>')
-    body = f'''<main class="page">
-<p class="meta"><a href="/{esc(row["site"])}/">All issues of this period</a></p>
-<h1>{esc(title)}</h1>
-<p class="lede">{esc(date)}</p>
+    body = f'''<main class="page" id="main">
+<p class="label"><a href="/{esc(row["site"])}/">{esc(period_label(row["site"]))}</a> · Issue {esc(row["issue"])}</p>
+<h1>{esc(date)}</h1>
+<p class="lede">{esc(title)}</p>
 {details}
 <article class="text" data-pagefind-body>
 {meta}
@@ -218,7 +263,7 @@ def issue_page(row, body_html, prev_row, next_row):
 </article>
 {pager}
 </main>'''
-    return page(title, body)
+    return page(f"{title}, {date}", body, current="issues")
 
 
 def calendar(rows):
@@ -256,18 +301,19 @@ def period_index(site, rows):
         return f'<a href="/{sites[j]}/">{label} {s}–{e}</a>'
     periods = (f'<nav class="periods" aria-label="Other periods">{other(i - 1, "← Earlier:")}'
                f'<a href="{h("archive.html")}">All issues</a>{other(i + 1, "Later:")}</nav>')
-    body = f'''<main class="page">
-<h1>The London Gazette, {start}–{end}</h1>
+    body = f'''<main class="page" id="main">
+<p class="label">The London Gazette</p>
+<h1>{start}–{end}</h1>
 <p class="lede">{len(rows)} issues. Choose a date to read the issue.</p>
 {jump}
 {calendar(rows)}
 {periods}
 </main>'''
-    return page(f"{start}–{end}", body)
+    return page(f"{start}–{end}", body, current="issues")
 
 
 def not_found():
-    body = f'''<main class="page"><h1>Page not found</h1>
+    body = f'''<main class="page" id="main"><h1>Page not found</h1>
 <p class="lede">There is no such page. Try the <a href="{h('archive.html')}">list of issues</a> or
 <a href="{h('search.html')}">search the text</a>.</p></main>'''
     return page("Page not found", body)

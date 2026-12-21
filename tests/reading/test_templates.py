@@ -148,3 +148,12 @@ def test_fixture_end_to_end():
     assert_links_ok(out)
     for site, rs in period_rows(rows).items():
         assert_links_ok(T.period_index(site, rs))
+
+
+def test_rail_marks_the_current_stop():
+    from reading.templates import page
+    out = page("x", "<main></main>", current="search")
+    assert '<ol class="stops-nav">' in out
+    assert out.count('aria-current="page"') == 1
+    assert 'href="/The_London_Gazette/search.html" class="on" aria-current="page"' in out
+    assert page("x", "<main></main>").count('aria-current') == 0

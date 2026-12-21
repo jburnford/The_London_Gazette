@@ -47,6 +47,7 @@ def write_atomic(path, data):
     try:
         with os.fdopen(fd, "wb") as f:
             f.write(data if isinstance(data, bytes) else data.encode("utf-8"))
+        os.chmod(tmp, 0o644)              # mkstemp makes files private; these are for publishing
         os.replace(tmp, path)
     except BaseException:
         if os.path.exists(tmp):
@@ -80,6 +81,7 @@ def build_period_site(site, rows, all_nbrs, ocr_root, out):
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
     tmp = Path(tempfile.mkdtemp(dir=out, prefix=f".{site}.new."))
+    os.chmod(tmp, 0o755)
     try:
         (tmp / "issues").mkdir()
         write_atomic(tmp / "index.html", T.period_index(site, rows))
@@ -114,17 +116,18 @@ def run_pagefind(binary, site, out):
 def search_page():
     newest_first = list(reversed(sites()))
     pf = f"/{newest_first[0]}{SEARCH_SUFFIX}/pagefind/"
-    body = f'''<main class="page"><h1>Search</h1>
+    body = f'''<main class="page" id="main"><h1>Search</h1>
 <p class="small">Searches the full text of every issue to {LAST_YEAR}, with a filter for year. Words are matched as the
 OCR read them: try other spellings, and check the PDF.</p>
 <div id="search" data-bundles="{T.esc(json.dumps(newest_first))}"></div>
 <noscript><p class="warn">Search needs JavaScript.</p></noscript></main>'''
     return T.page("Search", body, extra_head=f'\n<link rel="stylesheet" href="{pf}pagefind-ui.css">',
-                  scripts=f'<script src="{pf}pagefind-ui.js"></script><script src="{T.asset("search.js")}"></script>')
+                  scripts=f'<script src="{pf}pagefind-ui.js"></script><script src="{T.asset("search.js")}"></script>',
+                  current="search")
 
 
 def about_page():
-    body = f'''<main class="page"><h1>About this edition</h1>
+    body = f'''<main class="page" id="main"><h1>About this edition</h1>
 <p class="lede">The text of every issue of the London Gazette from no. 1 (7 November 1665) to the end of {LAST_YEAR},
 one page per issue, with full-text search.</p>
 <h2>Where the text comes from</h2>
@@ -156,7 +159,7 @@ may still be living.</p>
 </ul>
 <p class="small">Set in Atkinson Hyperlegible Next (Braille Institute,
 <a href="{T.asset('fonts/OFL.txt')}">SIL Open Font License</a>). Press <b>d</b> for dark mode.</p></main>'''
-    return T.page("About", body)
+    return T.page("About", body, current="about")
 
 
 def write_hub(hub_docs):
