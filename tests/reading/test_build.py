@@ -173,3 +173,19 @@ def test_check_allowlist(built, tmp_path):
 def test_main_exits_one_on_failure(tmp_path, monkeypatch):
     monkeypatch.setattr(b, "SIZE_LIMIT", 10)
     assert run(tmp_path)[0] == 1
+
+
+def test_pagefind_output_replaces_the_old_index(tmp_path):
+    import stat
+    from reading import build_reading_site as B
+    fake = tmp_path / "fake-pagefind"
+    fake.write_text('#!/bin/sh\n# args: --site S --output-path O\nmkdir -p "$4" && echo new > "$4/index_new.pf"\n')
+    fake.chmod(fake.stat().st_mode | stat.S_IEXEC)
+    out = tmp_path / "out"
+    (out / "s").mkdir(parents=True)
+    old = out / "s_search" / "pagefind"
+    old.mkdir(parents=True)
+    (old / "index_old.pf").write_text("stale")
+    B.run_pagefind(fake, "s", out)
+    assert sorted(p.name for p in (out / "s_search").iterdir()) == ["pagefind"]
+    assert sorted(p.name for p in old.iterdir()) == ["index_new.pf"]

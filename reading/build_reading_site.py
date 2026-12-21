@@ -107,7 +107,16 @@ def build_search_site(site, out):
 def run_pagefind(binary, site, out):
     t = time.time()
     dest = Path(out) / (site + SEARCH_SUFFIX) / "pagefind"
-    subprocess.run([str(binary), "--site", str(Path(out) / site), "--output-path", str(dest)], check=True)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    # Pagefind adds to an existing output directory and never prunes it, so index into a fresh one and swap it in.
+    tmp = Path(tempfile.mkdtemp(dir=dest.parent, prefix=".pagefind.new."))
+    os.chmod(tmp, 0o755)
+    try:
+        subprocess.run([str(binary), "--site", str(Path(out) / site), "--output-path", str(tmp)], check=True)
+        swap_in(tmp, dest)
+    except BaseException:
+        shutil.rmtree(tmp, ignore_errors=True)
+        raise
     print(f"pagefind {site}: {time.time() - t:.1f}s, index {dir_size(dest) / 1e6:.1f} MB")
 
 
