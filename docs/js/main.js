@@ -1,4 +1,5 @@
-import { loadAll, loadEvidence, decadeOf } from "./data.js";
+import { loadAll, loadEvidence, decadeOf, fetchJSON } from "./data.js";
+import { decodeIssues, findIssue, readingURL } from "./archive-data.js";
 import { initialState, filterIndices } from "./state.js";
 import { createTimeline } from "./timeline.js";
 import { createMap } from "./map.js";
@@ -146,7 +147,7 @@ function createViews() {
     })],
     ["map", () => createMap($("map"), { land: ctx.land, territories: ctx.territories, onSelect: selectTerritory })],
     ["ranking", () => createRanking($("ranking"), { territories: ctx.territories, onSelect: selectTerritory })],
-    ["table", () => createTable($("records"), $("pager"), $("sort-dir"), { territories: ctx.territories, loadEvidence })],
+    ["table", () => createTable($("records"), $("pager"), $("sort-dir"), { territories: ctx.territories, loadEvidence, readURL })],
   ];
   for (const [name, make] of makers) {
     try {
@@ -157,6 +158,14 @@ function createViews() {
   }
   $("download").addEventListener("click", downloadCSV);
 }
+
+// The reading edition is optional: if reading.json or issues.json fail to load there are no "Read the issue" links.
+let reading = null;
+let issueIndex = null;
+const readURL = (issue) => {
+  const i = issueIndex ? findIssue(issueIndex, Number(issue)) : -1;
+  return i < 0 ? null : readingURL(issue, issueIndex.year[i], reading);
+};
 
 async function start() {
   for (const [global, file] of [["d3", "vendor/d3.min.js"], ["topojson", "vendor/topojson-client.min.js"]]) {
@@ -174,6 +183,11 @@ async function start() {
     return;
   }
   if (ctx.landError) showError(ctx.landError);
+  try {
+    [reading, issueIndex] = await Promise.all([fetchJSON("data/reading.json"), fetchJSON("data/issues.json").then(decodeIssues)]);
+  } catch {
+    reading = issueIndex = null;
+  }
   ctx.state = initialState();
   fillSelect($("f-territory"), [
     ["", "All territories"],

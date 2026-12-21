@@ -52,3 +52,12 @@ export function longDate(iso) {
   const [y, m, d] = iso.split("-");
   return `${Number(d)} ${MONTHS[Number(m) - 1]} ${y}`;
 }
+
+// Reading-edition page for an issue printed in `year`, or null when the year is past reading.last_year or in no
+// period. `reading` is the parsed data/reading.json: {last_year, periods: [[start, end], ...], site_prefix}.
+export function readingURL(issue, year, reading) {
+  if (!reading || !Number.isInteger(year) || year > reading.last_year) return null;
+  const period = reading.periods.find(([start, end]) => year >= start && year <= end);
+  if (!period) return null;
+  return `/${reading.site_prefix}_${period[0]}_${period[1]}/issues/${issue}.html`;
+}

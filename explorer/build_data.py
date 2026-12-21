@@ -21,9 +21,18 @@ ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "data/colonial_appointments"
 COORDS = ROOT / "explorer/territory_coords.csv"
 ISSUES = ROOT / "data/issues/issues.csv"
-# Dates in issues.csv that are plainly wrong, with the correction. Issue 40511 sits between issues of
-# 10 and 17 June 1955 but is dated 1995.
-ISSUE_DATE_FIXES = {40511: "1955-06-14"}
+# Dates in issues.csv that are plainly wrong, with the correction. They come from the date_note in the
+# ocr_11 manifest (e.g. issue 40511 sits between issues of 10 and 17 June 1955 but is dated 1995).
+ISSUE_DATE_FIXES = {
+    1486: "1679-02-12",
+    1539: "1680-08-16",
+    1829: "1683-05-28",
+    19748: "1839-07-05",
+    20684: "1846-12-18",
+    25639: "1886-11-02",
+    27065: "1899-03-24",
+    40511: "1955-06-14",
+}
 OUT = ROOT / "docs/data"
 SUBTYPES = ["imperial", "foreign_consular"]
 BASES = ["dateline", "published"]

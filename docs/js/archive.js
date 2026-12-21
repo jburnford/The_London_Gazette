@@ -1,5 +1,5 @@
 import { fetchJSON, issueURL } from "./data.js";
-import { decodeIssues, issueYears, issuesInYear, monthRuns, findIssue, longDate } from "./archive-data.js";
+import { decodeIssues, issueYears, issuesInYear, monthRuns, findIssue, longDate, readingURL } from "./archive-data.js";
 
 const $ = (id) => document.getElementById(id);
 
@@ -17,6 +17,7 @@ function showError(message) {
 }
 
 let issues;
+let reading = null;
 let years;
 
 function showYear(year, highlight = -1) {
@@ -54,6 +55,14 @@ function showYear(year, highlight = -1) {
       link.rel = "noopener";
       const issueCell = el("td", undefined, "nowrap");
       issueCell.append(link);
+      const readHref = readingURL(issues.issue[i], issues.year[i], reading);
+      if (readHref) {
+        const read = el("a", "Read");
+        read.href = readHref;
+        read.className = "read-link";
+        read.setAttribute("aria-label", `Read issue ${issues.issue[i]}`);
+        issueCell.append(" · ", read);
+      }
       tr.append(el("td", longDate(issues.date[i]), "nowrap"), issueCell,
         el("td", issues.pages[i].toLocaleString(), "num"),
         el("td", issues.n[i] ? issues.n[i].toLocaleString() : "—", issues.n[i] ? "num" : "num muted"));
@@ -107,6 +116,8 @@ async function start() {
     showError(e.message);
     return;
   }
+  // The reading edition is optional: without reading.json the archive just has no Read links.
+  reading = await fetchJSON("data/reading.json").catch(() => null);
   years = issueYears(issues);
   $("summary").textContent = `${issues.issue.length.toLocaleString()} issues, ${years[0]}–${years.at(-1)}`;
   bind();

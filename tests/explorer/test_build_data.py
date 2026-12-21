@@ -330,9 +330,19 @@ def test_build_issues_columns_sorted_with_record_counts():
     assert out == {"issue": [21000, 21001], "date": ["1850-03-09", "1850-03-12"], "pages": [400, 10], "n": [2, 0]}
 
 
-def test_build_issues_applies_date_fix():
-    out = bd.build_issues([issue_row(40511, "14 June 1995")], [])
-    assert out["date"] == ["1955-06-14"]
+@pytest.mark.parametrize("issue,wrong,fixed", [
+    (1486, "12 February 1697", "1679-02-12"),
+    (1539, "16 August 1608", "1680-08-16"),
+    (1829, "28 May 1638", "1683-05-28"),
+    (19748, "5 July 1389", "1839-07-05"),
+    (20684, "18 December 1864", "1846-12-18"),
+    (25639, "2 November 1668", "1886-11-02"),
+    (27065, "24 March 1989", "1899-03-24"),
+    (40511, "14 June 1995", "1955-06-14"),
+])
+def test_build_issues_applies_date_fixes(issue, wrong, fixed):
+    out = bd.build_issues([issue_row(issue, wrong)], [])
+    assert out["date"] == [fixed]
 
 
 @pytest.mark.parametrize("rows", [

@@ -12,7 +12,7 @@ function el(tag, className, text) {
 
 // Paged table of the filtered records (records.json is already in date order). Selecting a row opens a detail
 // row with the verbatim Gazette text, loaded per decade on demand.
-export function createTable(table, pager, sortButton, { territories, loadEvidence }) {
+export function createTable(table, pager, sortButton, { territories, loadEvidence, readURL = () => null }) {
   const tbody = table.querySelector("tbody");
   const status = el("span", "page-status");
   status.setAttribute("aria-live", "polite");
@@ -75,6 +75,13 @@ export function createTable(table, pager, sortButton, { territories, loadEvidenc
     a.target = "_blank";
     a.rel = "noopener";
     source.append(a);
+    const readHref = readURL(ev.issue);
+    if (readHref) {
+      const read = el("a", null, "Read the issue");
+      read.href = readHref;
+      read.title = "Opens the issue's reading page";
+      source.append(" · ", read);
+    }
     body.append(source);
   }
 

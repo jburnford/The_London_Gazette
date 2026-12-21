@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { decodeIssues, issueYears, issuesInYear, monthRuns, findIssue, longDate } from "../../docs/js/archive-data.js";
+import { decodeIssues, issueYears, issuesInYear, monthRuns, findIssue, longDate, readingURL } from "../../docs/js/archive-data.js";
 
 const raw = {
   issue: [14, 15, 16, 21000, 21001],
@@ -32,4 +32,14 @@ test("findIssue finds by number and returns -1 when absent", () => {
 
 test("longDate", () => {
   assert.equal(longDate("1850-03-09"), "9 March 1850");
+});
+
+test("readingURL points at the period site, or null past last_year or outside every period", () => {
+  const reading = { last_year: 1925, site_prefix: "the_london_gazette", periods: [[1665, 1799], [1800, 1839], [1860, 1869], [1910, 1925]] };
+  assert.equal(readingURL(21000, 1860, reading), "/the_london_gazette_1860_1869/issues/21000.html");
+  assert.equal(readingURL(14, 1665, reading), "/the_london_gazette_1665_1799/issues/14.html");
+  assert.equal(readingURL(5, 1925, reading), "/the_london_gazette_1910_1925/issues/5.html");
+  assert.equal(readingURL(5, 1926, reading), null);
+  assert.equal(readingURL(5, 1845, reading), null);
+  assert.equal(readingURL(5, 1860, null), null);
 });
