@@ -50,7 +50,7 @@ def test_math_text_kept():
 
 def test_markdown_basics():
     out = markdown_to_html("# Title\n\nSome *emph* and **strong**.\n\nSecond para.")
-    assert "<h1>Title</h1>" in out
+    assert "<h2>Title</h2>" in out  # demoted below the page h1
     assert "<em>emph</em>" in out and "<strong>strong</strong>" in out
     assert out.count("<p>") == 2
 
@@ -96,3 +96,9 @@ def test_falls_back_when_still_too_deep(monkeypatch):
     monkeypatch.setattr(R, "_convert", boom)
     out = R.markdown_to_html("a <b>&\n\nb")
     assert len(calls) == 2 and out == "<p>a &lt;b&gt;&amp;</p><p>b</p>"
+
+
+def test_ocr_headings_sit_below_the_page_h1():
+    out = markdown_to_html("# The London Gazette.\n\n## Whitehall\n\ntext\n\n<h1>x</h1><h6>y</h6>")
+    assert "<h1>" not in out and "<h2>The London Gazette.</h2>" in out and "<h3>Whitehall</h3>" in out
+    assert "<h2>x</h2>" in out and "<h6>y</h6>" in out

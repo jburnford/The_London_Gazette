@@ -94,7 +94,7 @@ def test_pagefind_attributes():
     names = {k: v for _, d in attrs for k, v in d.items()}
     assert "data-pagefind-body" in names and "data-pagefind-ignore" in names
     assert names["data-pagefind-meta"] == "date:3 January 1860"
-    assert names["data-pagefind-filter"] == "year:1860"
+    assert names["data-pagefind-filter"] == "decade:1860s"
     assert names["data-pagefind-sort"] == "date:1860-01-03"
     # the details block (title, citation, warning) is outside the indexed body
     ignore_pos, body_pos = out.index("data-pagefind-ignore"), out.index("data-pagefind-body")

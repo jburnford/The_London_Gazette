@@ -117,7 +117,7 @@ def search_page():
     newest_first = list(reversed(sites()))
     pf = f"/{newest_first[0]}{SEARCH_SUFFIX}/pagefind/"
     body = f'''<main class="page" id="main"><h1>Search</h1>
-<p class="small">Searches the full text of every issue to {LAST_YEAR}, with a filter for year. Words are matched as the
+<p class="small">Searches the full text of every issue to {LAST_YEAR}, with a filter for decade. Words are matched as the
 OCR read them: try other spellings, and check the PDF.</p>
 <div id="search" data-bundles="{T.esc(json.dumps(newest_first))}"></div>
 <noscript><p class="warn">Search needs JavaScript.</p></noscript></main>'''

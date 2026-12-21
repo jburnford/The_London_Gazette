@@ -249,7 +249,7 @@ def issue_page(row, body_html, prev_row, next_row):
 <p class="warn">This text is machine OCR, uncorrected. Tables in particular may slip, so check anything that matters against the PDF.</p>
 </section>'''
     meta = (f'<span data-pagefind-meta="date:{esc(date)}" hidden></span>'
-            f'<span data-pagefind-filter="year:{esc(row["year"])}" hidden></span>{sort}')
+            f'<span data-pagefind-filter="decade:{row["year"] // 10 * 10}s" hidden></span>{sort}')
     pager = (f'<nav class="pager" aria-label="Neighbouring issues">{_pager_link(prev_row, "prev", "← Previous issue")}'
              f'{_pager_link(next_row, "next", "Next issue →")}</nav>')
     body = f'''<main class="page" id="main">

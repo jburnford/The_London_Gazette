@@ -12,6 +12,8 @@ ALLOWED = frozenset(
 VOID = frozenset({"br", "hr"})
 ATTRS = frozenset({"colspan", "rowspan"})
 
+# The issue page has its own h1 (the date); the OCR's headings sit one level below it.
+_DEMOTE = {"h1": "h2", "h2": "h3", "h3": "h4", "h4": "h5", "h5": "h6"}
 _IMAGE = re.compile(r"!\[([^\]]*)\]\([^)]*\)")
 
 
@@ -22,6 +24,7 @@ class _Sanitizer(HTMLParser):
         self.stack = []
 
     def _start(self, tag, attrs):
+        tag = _DEMOTE.get(tag, tag)
         if tag == "math":
             return
         if tag not in ALLOWED:
@@ -45,6 +48,7 @@ class _Sanitizer(HTMLParser):
             self._start(tag, attrs)
 
     def handle_endtag(self, tag):
+        tag = _DEMOTE.get(tag, tag)
         if tag == "math":
             return
         if tag not in ALLOWED:
