@@ -4,16 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Colonial appointments in the London Gazette, 1686–1960</title>
+  <link rel="preload" href="assets/fonts/AtkinsonHyperlegibleNext-Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
   <link rel="stylesheet" href="style.css">
+  <script>(function(){var s=null;try{s=localStorage.getItem('tube-mode')}catch(e){}if(s==='dark'||(!s&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')})();</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to the content</a>
+<div class="frame">
+<aside class="rail">
+<p class="me"><a href="/The_London_Gazette/archive.html">The London Gazette</a></p>
+<p class="role">A reading edition, <span class="nw">1665–1925</span></p>
+<nav aria-label="Site"><ol class="stops-nav"><li><a href="/The_London_Gazette/archive.html" aria-label="Issues"><i></i><span>Issues</span></a></li><li><a href="/The_London_Gazette/search.html" aria-label="Search"><i></i><span>Search</span></a></li><li><a href="/The_London_Gazette/index.html" class="on" aria-current="page" aria-label="Colonial appointments"><i></i><span>Colonial appointments</span></a></li><li><a href="/The_London_Gazette/about.html" aria-label="About"><i></i><span>About</span></a></li></ol></nav>
+<div class="foot"><a href="https://jimclifford.ca/">jimclifford.ca</a><br>
+<button class="mode" id="mode" type="button" aria-pressed="false">Dark mode</button></div>
+</aside>
+<div class="page-col">
   <header>
-    <nav class="site-nav" aria-label="Site">
-      <a href="archive.html">Issues</a>
-      <a href="search.html">Search</a>
-      <a href="index.html" aria-current="page">Colonial appointments</a>
-      <a href="about.html">About</a>
-    </nav>
+    <p class="label">Colonial appointments</p>
     <h1>Colonial appointments in the London Gazette, 1686–1960</h1>
     <p id="summary" aria-live="polite">Loading records…</p>
     <p class="note">Each record was read from a Gazette appointment notice by a rule-based parser (imperial
@@ -22,7 +30,7 @@
       <a href="https://github.com/jburnford/The_London_Gazette/blob/main/kg/anchors/COLONIAL_PILOT_REPORT.md">Read the method and evaluation</a>.</p>
     <p id="error" class="error" role="alert" hidden></p>
   </header>
-  <main>
+  <main id="main">
     <section class="filters" aria-label="Filters">
       <fieldset>
         <legend>Records</legend>
@@ -38,7 +46,7 @@
       <h2 id="h-timeline">Records per year</h2>
       <p class="hint">Drag across the chart to choose years. Double-click it to clear them.</p>
       <div id="timeline" class="chart"></div>
-      <div class="years">
+      <div class="year-range">
         <label>From <input type="number" id="f-from" step="1"></label>
         <label>To <input type="number" id="f-to" step="1"></label>
       </div>
@@ -81,6 +89,9 @@
     <p>Spotted a wrong record, or want one removed?
       <a href="https://github.com/jburnford/The_London_Gazette/issues">Open an issue</a>.</p>
   </footer>
+</div>
+</div>
+  <script src="assets/mode.js"></script>
   <script src="vendor/d3.min.js"></script>
   <script src="vendor/topojson-client.min.js"></script>
   <script type="module" src="js/main.js"></script>

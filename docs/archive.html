@@ -4,16 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>London Gazette issues, 1665–1960</title>
+  <link rel="preload" href="assets/fonts/AtkinsonHyperlegibleNext-Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
   <link rel="stylesheet" href="style.css">
+  <script>(function(){var s=null;try{s=localStorage.getItem('tube-mode')}catch(e){}if(s==='dark'||(!s&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')})();</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to the content</a>
+<div class="frame">
+<aside class="rail">
+<p class="me"><a href="/The_London_Gazette/archive.html">The London Gazette</a></p>
+<p class="role">A reading edition, <span class="nw">1665–1925</span></p>
+<nav aria-label="Site"><ol class="stops-nav"><li><a href="/The_London_Gazette/archive.html" class="on" aria-current="page" aria-label="Issues"><i></i><span>Issues</span></a></li><li><a href="/The_London_Gazette/search.html" aria-label="Search"><i></i><span>Search</span></a></li><li><a href="/The_London_Gazette/index.html" aria-label="Colonial appointments"><i></i><span>Colonial appointments</span></a></li><li><a href="/The_London_Gazette/about.html" aria-label="About"><i></i><span>About</span></a></li></ol></nav>
+<div class="foot"><a href="https://jimclifford.ca/">jimclifford.ca</a><br>
+<button class="mode" id="mode" type="button" aria-pressed="false">Dark mode</button></div>
+</aside>
+<div class="page-col">
   <header>
-    <nav class="site-nav" aria-label="Site">
-      <a href="archive.html" aria-current="page">Issues</a>
-      <a href="search.html">Search</a>
-      <a href="index.html">Colonial appointments</a>
-      <a href="about.html">About</a>
-    </nav>
+    <p class="label">Issues</p>
     <h1>London Gazette issues, 1665–1960</h1>
     <p id="summary" aria-live="polite">Loading issues…</p>
     <p class="note">Every issue of the London Gazette from the first, in 1665, to the end of 1960. The issue number
@@ -24,7 +32,7 @@
       the <a href="index.html">colonial appointments explorer</a>.</p>
     <p id="error" class="error" role="alert" hidden></p>
   </header>
-  <main>
+  <main id="main">
     <section class="archive-tools" aria-label="Choose issues">
       <div class="year-picker">
         <button type="button" id="prev-year" aria-label="Previous year">←</button>
@@ -48,6 +56,9 @@
       Data: CC0 1.0.</p>
     <p>Spotted a problem? <a href="https://github.com/jburnford/The_London_Gazette/issues">Open an issue</a>.</p>
   </footer>
+</div>
+</div>
+  <script src="assets/mode.js"></script>
   <script type="module" src="js/archive.js"></script>
 </body>
 </html>
