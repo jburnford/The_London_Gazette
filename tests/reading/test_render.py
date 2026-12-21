@@ -1,0 +1,75 @@
+from reading.render import markdown_to_html, sanitize
+
+
+def test_allowed_tags_survive():
+    html = "<table><thead><tr><th>A</th></tr></thead><tbody><tr><td>1<br>2</td></tr></tbody></table>"
+    assert sanitize(html) == html
+    assert sanitize("<b>x</b><i>y</i><sup>1</sup><sub>2</sub><del>d</del>") == "<b>x</b><i>y</i><sup>1</sup><sub>2</sub><del>d</del>"
+
+
+def test_attributes_filtered():
+    out = sanitize('<td colspan="2" style="x" onclick="y">c</td>')
+    assert out == '<td colspan="2">c</td>'
+
+
+def test_non_digit_span_dropped():
+    assert sanitize('<td colspan="2x" rowspan="3">c</td>') == '<td rowspan="3">c</td>'
+
+
+def test_disallowed_tags_escaped():
+    for src in ['<script>alert(1)</script>', '<img src="x">', '<a href="http://e">l</a>', '<iframe src="x"></iframe>']:
+        out = sanitize(src)
+        assert "<script" not in out and "<img" not in out and "<a " not in out and "<iframe" not in out
+        assert "&lt;" in out
+    assert sanitize("<a href=\"u\">l</a>") == '&lt;a href="u"&gt;l&lt;/a&gt;'
+
+
+def test_script_and_style_contents_inert():
+    out = sanitize("<style>body{display:none}</style><script>alert(1)</script>")
+    assert "<style" not in out and "<script" not in out
+    assert out == "&lt;style&gt;body{display:none}&lt;/style&gt;&lt;script&gt;alert(1)&lt;/script&gt;"
+
+
+def test_unbalanced_tags_closed_and_stray_dropped():
+    assert sanitize("<b>x<i>y") == "<b>x<i>y</i></b>"
+    assert sanitize("x</b>y</td>") == "xy"
+
+
+def test_image_substitution():
+    assert "<em>[Image: Royal Arms]</em>" in markdown_to_html("![Royal Arms](x.webp)")
+    assert "<em>[Image]</em>" in markdown_to_html("![](x.webp)")
+    assert "<img" not in markdown_to_html("![a](x.webp)")
+
+
+def test_math_text_kept():
+    assert sanitize("<math>x^2 &lt; 1</math>") == "x^2 &lt; 1"
+    assert sanitize("<math>a<b</math>") .startswith("a")
+    assert "<math" not in markdown_to_html("<math>x^2</math>")
+    assert "x^2" in markdown_to_html("<math>x^2</math>")
+
+
+def test_markdown_basics():
+    out = markdown_to_html("# Title\n\nSome *emph* and **strong**.\n\nSecond para.")
+    assert "<h1>Title</h1>" in out
+    assert "<em>emph</em>" in out and "<strong>strong</strong>" in out
+    assert out.count("<p>") == 2
+
+
+def test_html_table_in_markdown_keeps_rows():
+    out = markdown_to_html("Intro\n\n<table><tr><td>a</td></tr><tr><td>b</td></tr></table>\n\nOutro")
+    assert out.count("<tr>") == 2 and "<td>a</td>" in out and "<td>b</td>" in out
+
+
+def test_markdown_pipe_table():
+    out = markdown_to_html("| a | b |\n|---|---|\n| 1 | 2 |\n")
+    assert "<table>" in out and "<td>1</td>" in out
+
+
+def test_entities_kept():
+    assert "&amp;" in markdown_to_html("Smith &amp; Sons")
+    assert sanitize("a &amp; b &#8212; c") == "a &amp; b &#8212; c"
+
+
+def test_script_in_markdown_escaped():
+    out = markdown_to_html("<script>alert(1)</script>")
+    assert "<script" not in out
