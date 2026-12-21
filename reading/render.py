@@ -97,7 +97,34 @@ def _image(m):
     return f"*[Image: {alt}]*" if alt else "*[Image]*"
 
 
+# OCR runs of numbers or bullets ("1893. 10. 11. 12. ...", "- - 1. ...") read as lists nested one inside the
+# next, and Python-Markdown recurses once per level. Escape a list marker that is followed straight away by
+# another, so the run stays one line of text.
+_CHAINED_MARKER = re.compile(r"^(\s*)(\d+)\.(?=[ \t]+(?:\d+\.|[-*+])(?:[ \t]|$))|^(\s*)([-*+])(?=[ \t]+\d+\.(?:[ \t]|$))",
+                             re.M)
+_ANY_MARKER = re.compile(r"^(\s*)(?:(\d+)\.|([-*+]))(?=[ \t])", re.M)
+
+
+def _unchain(m):
+    if m.group(2) is not None:
+        return f"{m.group(1)}{m.group(2)}\\."
+    return f"{m.group(3)}\\{m.group(4)}"
+
+
+def _convert(text):
+    return sanitize(markdown.Markdown(extensions=["tables"]).convert(text))
+
+
 def markdown_to_html(text: str) -> str:
     text = _IMAGE.sub(_image, text)
-    md = markdown.Markdown(extensions=["tables"])
-    return sanitize(md.convert(text))
+    text = _CHAINED_MARKER.sub(_unchain, text)
+    try:
+        return _convert(text)
+    except RecursionError:
+        pass
+    # Still too deep: give up on lists altogether for this issue, then on Markdown.
+    flat = _ANY_MARKER.sub(lambda m: m.group(1) + (f"{m.group(2)}\\." if m.group(2) else f"\\{m.group(3)}"), text)
+    try:
+        return _convert(flat)
+    except RecursionError:
+        return "".join(f"<p>{escape(p, quote=False)}</p>" for p in text.split("\n\n") if p.strip())

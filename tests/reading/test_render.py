@@ -73,3 +73,26 @@ def test_entities_kept():
 def test_script_in_markdown_escaped():
     out = markdown_to_html("<script>alert(1)</script>")
     assert "<script" not in out
+
+
+def test_chained_numbers_do_not_recurse():
+    # issue 26457 (1893): a long OCR run of numbers reads as hundreds of nested lists
+    line = "1893. " + " ".join(f"{n}." for n in range(10, 1200))
+    out = markdown_to_html(line)
+    assert "<ol>" not in out and "1893. 10. 11." in out and "1199." in out
+
+
+def test_ordinary_lists_still_render():
+    assert markdown_to_html("1. first\n2. second").count("<li>") == 2
+    assert "<ul>" in markdown_to_html("- a\n- b") and "<ol>" in markdown_to_html("10. ten\n11. eleven")
+
+
+def test_falls_back_when_still_too_deep(monkeypatch):
+    import reading.render as R
+    calls = []
+    def boom(text):
+        calls.append(text)
+        raise RecursionError
+    monkeypatch.setattr(R, "_convert", boom)
+    out = R.markdown_to_html("a <b>&\n\nb")
+    assert len(calls) == 2 and out == "<p>a &lt;b&gt;&amp;</p><p>b</p>"
