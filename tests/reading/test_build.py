@@ -189,3 +189,17 @@ def test_pagefind_output_replaces_the_old_index(tmp_path):
     B.run_pagefind(fake, "s", out)
     assert sorted(p.name for p in (out / "s_search").iterdir()) == ["pagefind"]
     assert sorted(p.name for p in old.iterdir()) == ["index_new.pf"]
+
+
+def test_swap_in_keeps_the_published_repository(tmp_path):
+    from reading.build_reading_site import swap_in
+    final = tmp_path / "site"
+    (final / ".git").mkdir(parents=True)
+    (final / ".git" / "HEAD").write_text("ref: refs/heads/main\n")
+    (final / "old.html").write_text("old")
+    new = tmp_path / "new"
+    new.mkdir()
+    (new / "index.html").write_text("new")
+    swap_in(new, final)
+    assert (final / ".git" / "HEAD").read_text() == "ref: refs/heads/main\n"
+    assert (final / "index.html").is_file() and not (final / "old.html").exists()

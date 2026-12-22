@@ -66,6 +66,13 @@ background:var(--accent);border:0;border-radius:22px;padding:.5rem 1.1rem;cursor
 #search{--pagefind-ui-primary:var(--accent);--pagefind-ui-text:var(--ink);--pagefind-ui-background:var(--field);
 --pagefind-ui-border:var(--rule);--pagefind-ui-tag:var(--raised);--pagefind-ui-font:var(--sans);--pagefind-ui-border-radius:22px;margin-top:1rem}
 #search mark{background:var(--mark);color:inherit}
+.passage{margin:.4rem 0 0;padding:.1rem 0 .1rem .9rem;border-left:4px solid var(--rule);font-size:.88rem;line-height:1.5;max-width:46rem}
+ol.notices{list-style:none;padding:0;margin:0}ol.notices>li{padding:.9rem 0;border-bottom:1px solid var(--rule)}
+ol.notices p{margin:0}
+.controls{display:flex;gap:.6rem 1rem;flex-wrap:wrap;align-items:center;margin:1rem 0;font-size:.9rem}
+.controls select{font:inherit;padding:.3rem .6rem;border:2px solid var(--rule);border-radius:16px;background:var(--field);color:var(--title)}
+.more{font:700 .85rem var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);background:none;
+border:2px solid var(--rule);border-radius:22px;padding:.5rem 1.1rem;margin-top:1rem;cursor:pointer}
 .warn{font-size:.85rem;background:var(--raised);border-left:5px solid #C99700;padding:.55rem .9rem;border-radius:3px}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
@@ -92,5 +99,5 @@ padding:3px 9px;border-radius:12px;opacity:0;pointer-events:none;transition:opac
 .rail .foot{font-size:0}.rail .foot a,.rail .foot br{display:none}
 .mode{font-size:0;width:32px;height:32px;padding:0;margin:0;border-radius:50%;border:3px solid var(--ring);
 background:linear-gradient(90deg,var(--ring) 50%,transparent 50%)}
-main.page{padding:28px 16px 80px 12px}h1{font-size:34px}.lede{font-size:20px}
+main.page{padding:28px 16px 80px 12px}h1{font-size:34px}.lede{font-size:20px}ul.ranked .rank{min-width:2.2em}
 .details dt{float:none;width:auto}.details dd{margin:0 0 .5rem}.years{grid-template-columns:1fr}}

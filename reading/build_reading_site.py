@@ -56,9 +56,11 @@ def write_atomic(path, data):
 
 
 def swap_in(tmp_dir, final):
-    """Replace directory `final` with `tmp_dir`, keeping the old one until the new one is in place."""
+    """Replace directory `final` with `tmp_dir`, keeping the old one until the new one is in place, and its .git."""
     final = Path(final)
     old = None
+    if (final / ".git").is_dir() and not (Path(tmp_dir) / ".git").exists():
+        os.rename(final / ".git", Path(tmp_dir) / ".git")      # a published site keeps its repository
     if final.exists():
         old = Path(tempfile.mkdtemp(dir=final.parent, prefix=f".{final.name}.old."))
         os.rmdir(old)
@@ -152,6 +154,12 @@ with the wrong year, and for those the date printed on the issue is used.</p>
 <p><a href="https://www.thegazette.co.uk/">thegazette.co.uk</a> already serves the twentieth century well, with
 its own search. This edition covers the earlier years, where the Gazette's own text is thin. The OCR for the later
 issues, to 1960, is in ocr_11.</p>
+<h2>Firms and companies</h2>
+<p><a href="{T.biz('firms.html')}">Firms</a> lists the partnerships whose dissolution notices the Gazette printed,
+1789–1914, as read and linked for the <a href="https://jimclifford.ca/the_economist/firms.html">Economist site</a>.
+<a href="{T.biz('companies.html')}">Companies</a> lists the companies whose winding-up it printed, to {LAST_YEAR}:
+petitions, orders, liquidators, creditors' meetings and final meetings, each given the company it names. Both are read
+by rule, not by hand. Each notice links to its issue here, at the notice.</p>
 <h2>How to cite</h2>
 <p>Cite the notice in the form The Gazette suggests: <span class="cite">Recorded in The Gazette (London Gazette), issue
 N, D</span>, for example &ldquo;issue 42230, 27 December 1960&rdquo;. Every issue page shows its own line.</p>
@@ -178,6 +186,7 @@ def write_hub(hub_docs):
     write_atomic(hub / "assets" / T.CSS_FILENAME, T.CSS)
     write_atomic(hub / "assets" / T.MODE_FILENAME, T.MODE_JS)
     write_atomic(hub / "assets" / "search.js", T.SEARCH_JS)
+    write_atomic(hub / "assets" / "rank.js", T.RANK_JS)
     for f in sorted(FONTS.iterdir()):
         if f.is_file():
             write_atomic(hub / "assets" / "fonts" / f.name, f.read_bytes())
@@ -246,7 +255,9 @@ def check_site(out, site, rows, built):
         if resolves(out, href):
             continue
         target = href.lstrip("/").split("/", 1)[0]
-        if target in sites() and target not in built:
+        # the firms and companies site is built on its own (reading.business_site); checked there when present
+        if (target in sites() and target not in built) or \
+                (target == T.BUSINESS_SITE and not (Path(out) / T.BUSINESS_SITE).is_dir()):
             skipped.add(href)
             continue
         raise BuildError(f"{site}: link {href} does not resolve")

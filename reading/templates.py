@@ -8,7 +8,7 @@ import html
 import re
 from collections import OrderedDict
 
-from .sites import HUB, LAST_YEAR, PERIODS, period_site
+from .sites import HUB, LAST_YEAR, PERIODS, SITE_PREFIX, period_site
 
 SITE_TITLE = "The London Gazette: a reading edition"
 CSS_FILENAME = "site.css"      # written by the builder to <hub>/assets/site.css
@@ -85,6 +85,13 @@ background:var(--accent);border:0;border-radius:22px;padding:.5rem 1.1rem;cursor
 #search{--pagefind-ui-primary:var(--accent);--pagefind-ui-text:var(--ink);--pagefind-ui-background:var(--field);
 --pagefind-ui-border:var(--rule);--pagefind-ui-tag:var(--raised);--pagefind-ui-font:var(--sans);--pagefind-ui-border-radius:22px;margin-top:1rem}
 #search mark{background:var(--mark);color:inherit}
+.passage{margin:.4rem 0 0;padding:.1rem 0 .1rem .9rem;border-left:4px solid var(--rule);font-size:.88rem;line-height:1.5;max-width:46rem}
+ol.notices{list-style:none;padding:0;margin:0}ol.notices>li{padding:.9rem 0;border-bottom:1px solid var(--rule)}
+ol.notices p{margin:0}
+.controls{display:flex;gap:.6rem 1rem;flex-wrap:wrap;align-items:center;margin:1rem 0;font-size:.9rem}
+.controls select{font:inherit;padding:.3rem .6rem;border:2px solid var(--rule);border-radius:16px;background:var(--field);color:var(--title)}
+.more{font:700 .85rem var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);background:none;
+border:2px solid var(--rule);border-radius:22px;padding:.5rem 1.1rem;margin-top:1rem;cursor:pointer}
 .warn{font-size:.85rem;background:var(--raised);border-left:5px solid #C99700;padding:.55rem .9rem;border-radius:3px}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
@@ -111,7 +118,7 @@ padding:3px 9px;border-radius:12px;opacity:0;pointer-events:none;transition:opac
 .rail .foot{font-size:0}.rail .foot a,.rail .foot br{display:none}
 .mode{font-size:0;width:32px;height:32px;padding:0;margin:0;border-radius:50%;border:3px solid var(--ring);
 background:linear-gradient(90deg,var(--ring) 50%,transparent 50%)}
-main.page{padding:28px 16px 80px 12px}h1{font-size:34px}.lede{font-size:20px}
+main.page{padding:28px 16px 80px 12px}h1{font-size:34px}.lede{font-size:20px}ul.ranked .rank{min-width:2.2em}
 .details dt{float:none;width:auto}.details dd{margin:0 0 .5rem}.years{grid-template-columns:1fr}}
 '''
 
@@ -143,6 +150,47 @@ SEARCH_JS = r'''
 '''
 
 
+# the ranked lists of firms and companies: every row comes from a JSON file, sorted, filtered and shown 200 at a time;
+# the page itself holds the first 200 for readers without JavaScript
+RANK_JS = r'''
+(function(){
+  const box=document.getElementById('ranked'); if(!box) return;
+  const q=document.getElementById('filter'), by=document.getElementById('rank-by'), dec=document.getElementById('decade'),
+        more=document.getElementById('more'), count=document.getElementById('count'), ul=box.querySelector('ul');
+  const unit=box.dataset.unit||'notice';
+  fetch(box.dataset.src).then(r=>r.json()).then(d=>{
+    const rows=d.rows, base=d.base;           // row: [id, name, notices, first year, last year, place]
+    const span=r=>r[4]-r[3], name=(a,b)=>a[1].localeCompare(b[1]);
+    const sorters={n:(a,b)=>b[2]-a[2]||span(b)-span(a)||name(a,b), span:(a,b)=>span(b)-span(a)||b[2]-a[2]||name(a,b),
+      first:(a,b)=>a[3]-b[3]||b[2]-a[2]||name(a,b), name:name};
+    let view=rows, shown=200;
+    function li(r,k){
+      const el=document.createElement('li'), rank=document.createElement('span'), a=document.createElement('a'), s=document.createElement('span');
+      rank.className='rank'; rank.textContent=(k+1)+'.'; a.href=base+r[0]+'.html'; a.textContent=r[1]; s.className='small';
+      const yrs=r[3]===r[4]?String(r[3]):r[3]+'–'+r[4];
+      s.textContent=' '+r[2]+' '+unit+(r[2]===1?'':'s')+(r[5]?' · '+r[5]:'')+' · '+yrs;
+      el.append(rank,' ',a,s); return el;
+    }
+    function render(){
+      ul.replaceChildren(...view.slice(0,shown).map(li));
+      more.hidden=view.length<=shown;
+      count.textContent=view.length===rows.length?rows.length.toLocaleString()+' in all':
+        view.length.toLocaleString()+' of '+rows.length.toLocaleString();
+    }
+    function apply(){
+      const t=q.value.trim().toLowerCase(), d0=dec.value===''?null:+dec.value;
+      view=rows.filter(r=>(!t||r[1].toLowerCase().includes(t)||(r[5]||'').toLowerCase().includes(t))&&
+                          (d0===null||(r[3]<=d0+9&&r[4]>=d0)));
+      view.sort(sorters[by.value]); shown=200; render();
+    }
+    q.addEventListener('input',apply); by.addEventListener('change',apply); dec.addEventListener('change',apply);
+    more.addEventListener('click',()=>{shown+=500; render();});
+    box.querySelector('.controls').hidden=false; apply();
+  }).catch(()=>{});
+})();
+'''
+
+
 def esc(s):
     return html.escape("" if s is None else str(s), quote=True)
 
@@ -156,15 +204,24 @@ def asset(name):
     return h("assets/" + name)
 
 
-STOPS = [("issues", "archive.html", "Issues"), ("search", "search.html", "Search"),
-         ("appointments", "index.html", "Colonial appointments"), ("about", "about.html", "About")]
+BUSINESS_SITE = f"{SITE_PREFIX}_firms"     # the firms and companies, a Pages site of its own
+
+
+def biz(path=""):
+    """Root-relative address of a page on the firms and companies site."""
+    return f"/{BUSINESS_SITE}/{path}"
+
+
+STOPS = [("issues", h("archive.html"), "Issues"), ("search", h("search.html"), "Search"),
+         ("firms", biz("firms.html"), "Firms"), ("companies", biz("companies.html"), "Companies"),
+         ("appointments", h("index.html"), "Colonial appointments"), ("about", h("about.html"), "About")]
 
 
 def rail(current=None):
     """The site as a line with stations, down the left, as on jimclifford.ca."""
     on = ' class="on" aria-current="page"'
     stops = "".join(
-        f'<li><a href="{h(href)}"{on if key == current else ""} aria-label="{label}">'
+        f'<li><a href="{href}"{on if key == current else ""} aria-label="{label}">'
         f'<i></i><span>{label}</span></a></li>' for key, href, label in STOPS)
     return f'''<aside class="rail">
 <p class="me"><a href="{h('archive.html')}">The London Gazette</a></p>
