@@ -221,7 +221,7 @@ def check_site(out, site, rows, built):
     base = Path(out) / site
     expected = {str(r["issue"]) for r in rows}
     found, hrefs = set(), set()
-    allowed_top = {"index.html", "404.html", ".nojekyll", "issues"}
+    allowed_top = {"index.html", "404.html", ".nojekyll", "issues", ".git"}   # .git: a published site's repository
     for entry in sorted(os.listdir(base)):
         if entry not in allowed_top:
             raise BuildError(f"{site}: stray file {entry}")

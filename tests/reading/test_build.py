@@ -203,3 +203,11 @@ def test_swap_in_keeps_the_published_repository(tmp_path):
     swap_in(new, final)
     assert (final / ".git" / "HEAD").read_text() == "ref: refs/heads/main\n"
     assert (final / "index.html").is_file() and not (final / "old.html").exists()
+
+
+def test_checks_accept_a_published_sites_repository(tmp_path):
+    rc, out, hub = run(tmp_path)
+    assert rc == 0
+    (out / S1860 / ".git").mkdir()
+    rc, out, hub = run(tmp_path)
+    assert rc == 0 and (out / S1860 / ".git").is_dir()
